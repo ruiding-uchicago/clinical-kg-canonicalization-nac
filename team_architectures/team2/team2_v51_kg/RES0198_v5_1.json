@@ -1,0 +1,498 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "nasal congestion",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] I've had the stuffy nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] as well as a runny nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "absent cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-4] No",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_004",
+      "text": "absent fevers",
+      "type": "SYMPTOM",
+      "evidence": "[P-7] No",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "[P-7] No",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_006",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "[P-7] No",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_007",
+      "text": "absent sore throat",
+      "type": "SYMPTOM",
+      "evidence": "[P-7] No",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_008",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] A little bit",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_009",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] Nope, nothing like that",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_010",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] Nope, nothing like that",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_011",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] Nope, nothing like that",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_012",
+      "text": "absent loss of taste",
+      "type": "SYMPTOM",
+      "evidence": "[P-16] Um. No, um not that I've noticed",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_013",
+      "text": "absent loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "[P-16] Um. No, um not that I've noticed",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_014",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-17] No",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_015",
+      "text": "absent racing heart",
+      "type": "SYMPTOM",
+      "evidence": "[P-17] No",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_016",
+      "text": "absent bowel changes",
+      "type": "SYMPTOM",
+      "evidence": "[P-18] No",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_017",
+      "text": "absent urinary difficulties",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] Um no",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_018",
+      "text": "absent weight change",
+      "type": "SYMPTOM",
+      "evidence": "[P-21] No, no, no, nothing like that",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_019",
+      "text": "history of cold",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-9] I've had a cold before",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_020",
+      "text": "type 1 diabetes",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-23] I have type one diabetes",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_021",
+      "text": "insulin",
+      "type": "TREATMENT",
+      "evidence": "[P-25] your insulin medication",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_022",
+      "text": "lives with nephew",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-11] a nephew who I live with who goes to daycare",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_023",
+      "text": "decongestants",
+      "type": "TREATMENT",
+      "evidence": "[P-10] tried like decongestants",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_024",
+      "text": "edible marijuana",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-34] Uh no, not OK so not frequently, but maybe like once a month I'll have an edible",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_025",
+      "text": "common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "[D-39] viral infection like the common cold",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_026",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "[D-39] symptoms can also be seen in covid patients",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_027",
+      "text": "supportive care",
+      "type": "TREATMENT",
+      "evidence": "[D-39] nothing that we can do besides supportive care",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_028",
+      "text": "hydration",
+      "type": "TREATMENT",
+      "evidence": "[D-39] stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_029",
+      "text": "Tylenol",
+      "type": "TREATMENT",
+      "evidence": "[D-39] Tylenol cold",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_030",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "[D-39] get a swab done for you today",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_031",
+      "text": "lab result pending",
+      "type": "LAB_RESULT",
+      "evidence": "[D-39] results back by 48 hours",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_032",
+      "text": "isolation",
+      "type": "TREATMENT",
+      "evidence": "[D-39] stay isolated in your own home",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_033",
+      "text": "Tylenol cold",
+      "type": "TREATMENT",
+      "evidence": "[D-39] Tylenol cold",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_034",
+      "text": "public health guidance",
+      "type": "PROCEDURE",
+      "evidence": "[D-39] instructions from public health",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_035",
+      "text": "clear nasal drainage",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] It's mostly clear",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_036",
+      "text": "absent vision changes",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] nothing like that",
+      "turn_id": "P-14"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: ... just a stuffy nose in the runny nose it seems like it's most likely a viral infection like the common cold.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: ... just a stuffy nose in the runny nose it seems like it's most likely a viral infection like the common cold.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-4] P: No.",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-7] P: No.",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-7] P: No.",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-7] P: No.",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-7] P: No.",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[P-15] P: A little bit.",
+      "turn_id": "P-15"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-14] P: Nope, nothing like that.",
+      "turn_id": "P-14"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-14] P: Nope.",
+      "turn_id": "P-14"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-14] P: Nope.",
+      "turn_id": "P-14"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-16] P: Um. No, um not that I've noticed.",
+      "turn_id": "P-16"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-16] P: Um. No, um not that I've noticed.",
+      "turn_id": "P-16"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-17] P: No.",
+      "turn_id": "P-17"
+    },
+    {
+      "source_id": "N_015",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-17] P: No.",
+      "turn_id": "P-17"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-18] P: No.",
+      "turn_id": "P-18"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-19] P: Um no.",
+      "turn_id": "P-19"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_026",
+      "type": "RULES_OUT",
+      "evidence": "[P-21] P: No, no, no, nothing like that.",
+      "turn_id": "P-21"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[P-9] P: No, well, actually I've had I've had a cold before but not recently. Maybe like five years ago.",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_021",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-25] P: Yes.",
+      "turn_id": "P-25"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_026",
+      "type": "CAUSES",
+      "evidence": "[P-11] P: I have um a nephew who I live with who goes to daycare.",
+      "turn_id": "P-11"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-10] P: Um I've tried like decongestants",
+      "turn_id": "P-10"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_025",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-10] P: Um I've tried like decongestants",
+      "turn_id": "P-10"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: ... there's not much that we can do besides supportive care",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: make sure you get you stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_032",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: stay isolated in your own home and not see anyone else.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_033",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: ... use over the counter medications uh like Tylenol cold",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_030",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: ... we will also get a swab done for you today",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_025",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-39] D: ... make sure you get you stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_025",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-39] D: ... use over the counter medications uh like Tylenol cold",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_026",
+      "type": "CONFIRMS",
+      "evidence": "[D-39] D: ... we will also get a swab done for you today",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_033",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-39] D: ... use over the counter medications uh like Tylenol cold",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_035",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[P-5] P: It's mostly clear.",
+      "turn_id": "P-5"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 24547,
+    "completion_tokens": 50222
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

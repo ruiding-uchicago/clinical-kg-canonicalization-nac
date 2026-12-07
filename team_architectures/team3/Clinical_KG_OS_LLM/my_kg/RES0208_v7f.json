@@ -1,0 +1,371 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "Just been feeling really short of breath",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_002",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "evidence": "Really rundown... super tired",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_003",
+      "text": "feeling hot",
+      "type": "SYMPTOM",
+      "evidence": "Felt really hot",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_004",
+      "text": "loss of taste",
+      "type": "SYMPTOM",
+      "evidence": "Couldn't really taste my breakfast",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_005",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "Not able to smell well",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_006",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "Feels dry like it's on its way",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_007",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "Starting to feel a little bit like that",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_008",
+      "text": "muscle ache",
+      "type": "SYMPTOM",
+      "evidence": "Overall achy",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_009",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "No chest pain",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_010",
+      "text": "absent palpitations",
+      "type": "SYMPTOM",
+      "evidence": "No heart's beating really fast",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_011",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "No nausea",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_012",
+      "text": "absent urinary symptoms",
+      "type": "SYMPTOM",
+      "evidence": "No urinary symptoms",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_013",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "Sounds like... infection... covid",
+      "turn_id": "D-36"
+    },
+    {
+      "id": "N_014",
+      "text": "infection",
+      "type": "DIAGNOSIS",
+      "evidence": "Sounds like you have some sort of an infection",
+      "turn_id": "D-36"
+    },
+    {
+      "id": "N_015",
+      "text": "avodart",
+      "type": "TREATMENT",
+      "evidence": "I take avodart",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_016",
+      "text": "tums",
+      "type": "TREATMENT",
+      "evidence": "I take a tums here and there",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_017",
+      "text": "stopped reflux medication",
+      "type": "TREATMENT",
+      "evidence": "Used to be on medication but stopped",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_018",
+      "text": "self-isolation",
+      "type": "TREATMENT",
+      "evidence": "stay away from everyone",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_019",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "covid swab",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_020",
+      "text": "chest X-ray",
+      "type": "PROCEDURE",
+      "evidence": "chest X Ray",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_021",
+      "text": "reflux",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Have some like reflux that I see my doctor for",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_022",
+      "text": "enlarged prostate",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Prostate's a little big",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_023",
+      "text": "daycare exposure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Grandson has a cold. Goes to daycare.",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_024",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_025",
+      "text": "no drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_026",
+      "text": "former smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "maybe like three years in my 20s",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_027",
+      "text": "difficulty urinating",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "urinating a little bit",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_028",
+      "text": "stress headache",
+      "type": "DIAGNOSIS",
+      "evidence": "kind of difficult stress headache",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_029",
+      "text": "alcohol use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "whiskey or two on the weekends",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_030",
+      "text": "marijuana use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No marijuana",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_031",
+      "text": "common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "grandson has a cold",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_032",
+      "text": "loss of appetite",
+      "type": "SYMPTOM",
+      "evidence": "haven't been eating a lot",
+      "turn_id": "P-4"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient reports shortness of breath",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient feels very tired",
+      "turn_id": "P-2"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient felt really hot yesterday",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient can't taste breakfast",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient has dry cough",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient starting sore throat",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Patient overall achy",
+      "turn_id": "P-20"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Shortness indicates infection",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Fatigue indicates infection",
+      "turn_id": "P-2"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Cough indicates infection",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_024",
+      "type": "LOCATED_AT",
+      "evidence": "Chest pain located chest",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_015",
+      "target_id": "N_022",
+      "type": "TAKEN_FOR",
+      "evidence": "Avodart treats enlarged prostate",
+      "turn_id": "P-26"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_021",
+      "type": "TAKEN_FOR",
+      "evidence": "Tums treat reflux",
+      "turn_id": "P-27"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "Self-isolation for COVID",
+      "turn_id": "D-37"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_013",
+      "type": "RULES_OUT",
+      "evidence": "COVID swab rules out COVID",
+      "turn_id": "D-37"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_014",
+      "type": "RULES_OUT",
+      "evidence": "Chest Xray rules out infection",
+      "turn_id": "D-37"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_014",
+      "type": "CAUSES",
+      "evidence": "Daycare exposure causes infection",
+      "turn_id": "P-23"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 25,
+    "pass2_nodes": 7,
+    "edges_raw": 18,
+    "final_nodes": 32,
+    "final_edges": 17
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 3737,
+      "completion_tokens": 9545
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 3076,
+      "completion_tokens": 7590
+    },
+    "pass3_relations": {
+      "prompt_tokens": 2855,
+      "completion_tokens": 3590
+    }
+  }
+}

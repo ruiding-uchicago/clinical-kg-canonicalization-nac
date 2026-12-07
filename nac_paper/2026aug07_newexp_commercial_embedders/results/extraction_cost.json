@@ -1,0 +1,82 @@
+{
+  "measured": "one probe call per model with real billed usage; extrapolated x20",
+  "n_transcripts": 20,
+  "price_table_date": "2026-08-08 list prices, USD per 1M tokens",
+  "note": "Open-weight models are treated as $0 marginal cost: they run on hardware already in the lab, so their cost is fixed, not per-token.",
+  "per_model": {
+    "gpt-5.2": {
+      "tier": "commercial",
+      "input_tokens_per_call": 1982,
+      "output_tokens_per_call": 2457,
+      "reasoning_tokens_per_call": 0,
+      "usd_per_call": 0.02705,
+      "usd_per_20_transcripts": 0.541,
+      "price_in_per_mtok": 1.25,
+      "price_out_per_mtok": 10.0,
+      "pricing_basis": "list API price, 2026-08-08"
+    },
+    "claude-sonnet-4-5": {
+      "tier": "commercial",
+      "input_tokens_per_call": 2271,
+      "output_tokens_per_call": 2634,
+      "reasoning_tokens_per_call": null,
+      "usd_per_call": 0.04632,
+      "usd_per_20_transcripts": 0.9265,
+      "price_in_per_mtok": 3.0,
+      "price_out_per_mtok": 15.0,
+      "pricing_basis": "list API price, 2026-08-08"
+    },
+    "gemini-3-flash": {
+      "tier": "commercial",
+      "input_tokens_per_call": 2267,
+      "output_tokens_per_call": 2741,
+      "reasoning_tokens_per_call": null,
+      "usd_per_call": 0.00753,
+      "usd_per_20_transcripts": 0.1507,
+      "price_in_per_mtok": 0.3,
+      "price_out_per_mtok": 2.5,
+      "pricing_basis": "list API price, 2026-08-08"
+    },
+    "grok-4-1": {
+      "tier": "commercial",
+      "input_tokens_per_call": 2128,
+      "output_tokens_per_call": 1309,
+      "reasoning_tokens_per_call": 582,
+      "usd_per_call": 0.00108,
+      "usd_per_20_transcripts": 0.0216,
+      "price_in_per_mtok": 0.2,
+      "price_out_per_mtok": 0.5,
+      "pricing_basis": "list API price, 2026-08-08"
+    },
+    "glm-4.7-flash": {
+      "tier": "open-weight",
+      "input_tokens_per_call": 2013,
+      "output_tokens_per_call": 5612,
+      "reasoning_tokens_per_call": 3053,
+      "usd_per_call": 0.0,
+      "usd_per_20_transcripts": 0.0,
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0,
+      "pricing_basis": "self-hosted; marginal cost 0"
+    },
+    "qwen3-14b": {
+      "tier": "open-weight",
+      "input_tokens_per_call": 2089,
+      "output_tokens_per_call": 6491,
+      "reasoning_tokens_per_call": 4110,
+      "usd_per_call": 0.0,
+      "usd_per_20_transcripts": 0.0,
+      "price_in_per_mtok": 0.0,
+      "price_out_per_mtok": 0.0,
+      "pricing_basis": "self-hosted; marginal cost 0"
+    }
+  },
+  "commercial_range_usd": [
+    0.0216,
+    0.9265
+  ],
+  "open_weight_range_usd": [
+    0.0,
+    0.0
+  ]
+}

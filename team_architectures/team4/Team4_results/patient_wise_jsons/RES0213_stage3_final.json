@@ -1,0 +1,230 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "chest pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "Chest pain"
+    },
+    {
+      "id": "N_001",
+      "text": "dyspnea",
+      "type": "SYMPTOM",
+      "turn_id": "P-3, P-19",
+      "evidence": "Sharp, strong pain when taking a deep breath; Difficult deep breath"
+    },
+    {
+      "id": "N_002",
+      "text": "Chest",
+      "type": "LOCATION",
+      "turn_id": "P-1",
+      "evidence": "Chest"
+    },
+    {
+      "id": "N_003",
+      "text": "pleuritic chest pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-3",
+      "evidence": "Sharp, strong pain when taking a deep breath"
+    },
+    {
+      "id": "N_004",
+      "text": "activity-related chest pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-4",
+      "evidence": "Walking trigger"
+    },
+    {
+      "id": "N_005",
+      "text": "emotional stress-related chest pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "Alone trigger, Studying alone trigger"
+    },
+    {
+      "id": "N_006",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-12",
+      "evidence": "Absent fever"
+    },
+    {
+      "id": "N_007",
+      "text": "No sick contact exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-27",
+      "evidence": "No sick contact exposure"
+    },
+    {
+      "id": "N_008",
+      "text": "Family history of myocardial infarction",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-8",
+      "evidence": "Family history heart attack"
+    },
+    {
+      "id": "N_009",
+      "text": "Advil",
+      "type": "TREATMENT",
+      "turn_id": "P-6",
+      "evidence": "Advil"
+    },
+    {
+      "id": "N_010",
+      "text": "Tylenol",
+      "type": "TREATMENT",
+      "turn_id": "P-6",
+      "evidence": "Tylenol"
+    },
+    {
+      "id": "N_011",
+      "text": "Alka-Seltzer",
+      "type": "TREATMENT",
+      "turn_id": "P-6",
+      "evidence": "Alka-Seltzer"
+    },
+    {
+      "id": "N_012",
+      "text": "Tobacco use",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "",
+      "evidence": "Tobacco use"
+    },
+    {
+      "id": "N_013",
+      "text": "stress",
+      "type": "SYMPTOM",
+      "turn_id": "",
+      "evidence": "Stress"
+    },
+    {
+      "id": "N_014",
+      "text": "Anxiety",
+      "type": "DIAGNOSIS",
+      "turn_id": "",
+      "evidence": "Anxiety attacks"
+    },
+    {
+      "id": "N_015",
+      "text": "Exercise",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "",
+      "evidence": "Exercise regimen"
+    },
+    {
+      "id": "N_016",
+      "text": "Multi-vitamin",
+      "type": "TREATMENT",
+      "turn_id": "P-25",
+      "evidence": "Multi-vitamin"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_009",
+      "target_id": "N_000",
+      "type": "TAKEN_FOR",
+      "evidence": "Advil used for pain"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_010",
+      "target_id": "N_000",
+      "type": "TAKEN_FOR",
+      "evidence": "Tylenol used for pain"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_011",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "Alka-Seltzer used for stress"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_016",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR",
+      "evidence": "Multi-vitamin for exercise"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_013",
+      "target_id": "N_014",
+      "type": "CAUSES",
+      "evidence": "Stress causing anxiety"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_012",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "Smoking leads to chest pain"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_000",
+      "target_id": "N_002",
+      "type": "LOCATED_AT",
+      "evidence": "chest pain located in chest"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_003",
+      "target_id": "N_002",
+      "type": "LOCATED_AT",
+      "evidence": "pleuritic chest pain located in chest"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_004",
+      "target_id": "N_002",
+      "type": "LOCATED_AT",
+      "evidence": "activity-related chest pain located in chest"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_005",
+      "target_id": "N_002",
+      "type": "LOCATED_AT",
+      "evidence": "emotional stress-related chest pain located in chest"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_005",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "emotional stress-related chest pain indicates anxiety"
+    },
+    {
+      "id": "E_011",
+      "source_id": "N_013",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "stress indicates anxiety"
+    },
+    {
+      "id": "E_012",
+      "source_id": "N_001",
+      "target_id": "N_002",
+      "type": "LOCATED_AT",
+      "evidence": "dyspnea located in chest"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 8968,
+      "completion_tokens": 4759
+    },
+    "stage2": {
+      "prompt_tokens": 2837,
+      "completion_tokens": 2120
+    },
+    "stage3": {
+      "prompt_tokens": 2310,
+      "completion_tokens": 7599
+    }
+  }
+}

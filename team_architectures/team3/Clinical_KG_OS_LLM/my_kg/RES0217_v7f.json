@@ -1,0 +1,80 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "High cholesterol",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "just for my cholesterol",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_002",
+      "text": "Statin",
+      "type": "TREATMENT",
+      "evidence": "I take a statin",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_003",
+      "text": "Lyme disease",
+      "type": "DIAGNOSIS",
+      "evidence": "disease called Lyme disease",
+      "turn_id": "D-5"
+    },
+    {
+      "id": "N_004",
+      "text": "Antibiotics",
+      "type": "TREATMENT",
+      "evidence": "put you on antibiotics just as kind of a prophylactic",
+      "turn_id": "D-6"
+    },
+    {
+      "id": "N_005",
+      "text": "Strathroy",
+      "type": "LOCATION",
+      "evidence": "We were uh in Strathroy along the creek",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_006",
+      "text": "Deer tick",
+      "type": "DIAGNOSIS",
+      "evidence": "called a deer tick",
+      "turn_id": "D-5"
+    },
+    {
+      "id": "N_007",
+      "text": "Target rash",
+      "type": "SYMPTOM",
+      "evidence": "kind of target rash thing",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_008",
+      "text": "Soreness",
+      "type": "SYMPTOM",
+      "evidence": "feel a bit sore",
+      "turn_id": "P-1"
+    }
+  ],
+  "edges": [],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 0,
+    "pass2_nodes": 8,
+    "edges_raw": 0,
+    "final_nodes": 8,
+    "final_edges": 0
+  },
+  "_usage": {
+    "pass1_entities": null,
+    "pass2_enrichment": {
+      "prompt_tokens": 2685,
+      "completion_tokens": 5157
+    },
+    "pass3_relations": {
+      "prompt_tokens": 2486,
+      "completion_tokens": 507
+    }
+  }
+}

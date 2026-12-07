@@ -1,0 +1,55 @@
+{
+  "patient_id": "RES0215",
+  "most_likely_diagnosis": "Asthma Exacerbation",
+  "summary": "The patient presents with symptoms of cough, shortness of breath, wheezy, and out of breath, which are consistent with an asthma exacerbation. The presence of frequent urination and trouble falling asleep may indicate underlying anxiety or stress contributing to the exacerbation.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Asthma Exacerbation",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms of wheezing and shortness of breath are classic for an asthma exacerbation, especially given their history of seasonal allergies and recurrent infections.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath",
+        "wheezy"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Viral Illness",
+      "probability": 0.25,
+      "reasoning": "The patient's symptoms could also be consistent with a viral illness, but the presence of wheezing and shortness of breath makes asthma more likely.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath"
+      ],
+      "against_evidence": [
+        "no fever"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Anxiety Disorder",
+      "probability": 0.2,
+      "reasoning": "The patient's symptoms of frequent urination and trouble falling asleep may indicate underlying anxiety or stress, which could be contributing to the exacerbation.",
+      "supporting_evidence": [
+        "frequent urination",
+        "trouble falling asleep"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a physical exam to assess lung function and look for signs of asthma",
+    "Conduct spirometry or peak flow monitoring to confirm the diagnosis",
+    "Consider prescribing inhaled corticosteroids or bronchodilators"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "The patient's symptoms and medical history provide strong evidence for an asthma exacerbation, but further testing may be needed to confirm the diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.3,
+    "kg_nodes_used": 27
+  }
+}

@@ -1,0 +1,301 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "fever",
+      "turn_id": "P-1",
+      "evidence": "terrible fever for the past three days"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "nasal congestion",
+      "turn_id": "P-1",
+      "evidence": "stuffy nose"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "throat",
+      "turn_id": "P-1",
+      "evidence": "sore throat"
+    },
+    {
+      "id": "N_004",
+      "type": "MEDICAL_HISTORY",
+      "text": "checking glucose levels",
+      "turn_id": "P-33",
+      "evidence": "I'm pre diabetic, so I've been checking my glucose levels"
+    },
+    {
+      "id": "N_005",
+      "type": "MEDICAL_HISTORY",
+      "text": "penicillin allergy",
+      "turn_id": "P-37",
+      "evidence": "Penicillin... I get a rash"
+    },
+    {
+      "id": "N_006",
+      "type": "MEDICAL_HISTORY",
+      "text": "digital marketing agent",
+      "turn_id": "P-42",
+      "evidence": "work from home as a digital marketing agent"
+    },
+    {
+      "id": "N_007",
+      "type": "MEDICAL_HISTORY",
+      "text": "computer programmer",
+      "turn_id": "P-42",
+      "evidence": "husband is a computer programmer"
+    },
+    {
+      "id": "N_008",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-43",
+      "evidence": "No"
+    },
+    {
+      "id": "N_009",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-44",
+      "evidence": "I drink once once in a while"
+    },
+    {
+      "id": "N_010",
+      "type": "MEDICAL_HISTORY",
+      "text": "marijuana use",
+      "turn_id": "P-47",
+      "evidence": "tried marijuana before, just like edibles"
+    },
+    {
+      "id": "N_011",
+      "type": "MEDICAL_HISTORY",
+      "text": "hiking exposure",
+      "turn_id": "P-18",
+      "evidence": "did go hiking... passed some people on the hiking trail"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "sick contact exposure",
+      "turn_id": "P-19",
+      "evidence": "husband has also been experiencing similar symptoms"
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "cholecystectomy",
+      "turn_id": "P-30",
+      "evidence": "gallbladder taken out five years ago"
+    },
+    {
+      "id": "N_014",
+      "type": "TREATMENT",
+      "text": "multivitamins",
+      "turn_id": "P-40",
+      "evidence": "just take multivitamins"
+    },
+    {
+      "id": "N_015",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-53",
+      "evidence": "have you and your husband self isolate"
+    },
+    {
+      "id": "N_016",
+      "type": "TREATMENT",
+      "text": "missed flu shot",
+      "turn_id": "D-53",
+      "evidence": "No, I haven't"
+    },
+    {
+      "id": "N_017",
+      "type": "DIAGNOSIS",
+      "text": "COVID-19",
+      "turn_id": "D-53",
+      "evidence": "sounds like if your husband got it... covid would be our first thing"
+    },
+    {
+      "id": "N_018",
+      "type": "DIAGNOSIS",
+      "text": "influenza",
+      "turn_id": "D-54",
+      "evidence": "it's also a possibility it might be influenza"
+    },
+    {
+      "id": "N_019",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-53",
+      "evidence": "ordering a covid swab"
+    },
+    {
+      "id": "N_020",
+      "type": "LOCATION",
+      "text": "nose",
+      "turn_id": "P-2",
+      "evidence": "stuffy nose"
+    },
+    {
+      "id": "N_021",
+      "type": "SYMPTOM",
+      "text": "absent nausea",
+      "turn_id": "P-5",
+      "evidence": "No"
+    },
+    {
+      "id": "N_022",
+      "type": "SYMPTOM",
+      "text": "absent vomiting",
+      "turn_id": "P-5",
+      "evidence": "No"
+    },
+    {
+      "id": "N_023",
+      "type": "SYMPTOM",
+      "text": "absent neck stiffness",
+      "turn_id": "P-7",
+      "evidence": "No"
+    },
+    {
+      "id": "N_024",
+      "type": "SYMPTOM",
+      "text": "absent headache",
+      "turn_id": "P-8",
+      "evidence": "Um no, no headaches"
+    },
+    {
+      "id": "N_025",
+      "type": "SYMPTOM",
+      "text": "absent cough",
+      "turn_id": "P-10",
+      "evidence": "No cough"
+    },
+    {
+      "id": "N_026",
+      "type": "SYMPTOM",
+      "text": "absent abdominal pain",
+      "turn_id": "P-11",
+      "evidence": "Um no"
+    },
+    {
+      "id": "N_027",
+      "type": "SYMPTOM",
+      "text": "muscle ache",
+      "turn_id": "P-13",
+      "evidence": "there has been some muscle ache"
+    },
+    {
+      "id": "N_028",
+      "type": "SYMPTOM",
+      "text": "rash",
+      "turn_id": "P-38",
+      "evidence": "I get a rash"
+    },
+    {
+      "id": "N_029",
+      "type": "SYMPTOM",
+      "text": "absent difficulty breathing",
+      "turn_id": "P-39",
+      "evidence": "No"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_017",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_018",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_017",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_018",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_017",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_018",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_017",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_018",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_015",
+      "target_id": "N_017",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_017",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_018",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_017",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_018",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_018",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_020",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_017",
+      "type": "RULES_OUT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 29,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 20817,
+    "completion_tokens": 16549
+  }
+}

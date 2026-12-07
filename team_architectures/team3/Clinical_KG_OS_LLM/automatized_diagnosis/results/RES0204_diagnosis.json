@@ -1,0 +1,57 @@
+{
+  "patient_id": "RES0204",
+  "most_likely_diagnosis": "Acute Viral Upper Respiratory Tract Infection (URTI)",
+  "summary": "The patient presents with symptoms of a common cold, including runny nose, cough, and clear nasal discharge. The absence of fever, shortness of breath, and other systemic symptoms suggests a viral etiology rather than a bacterial infection.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Acute Viral Upper Respiratory Tract Infection (URTI)",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms of runny nose, cough, and clear nasal discharge are consistent with a viral URTI. The absence of fever and other systemic symptoms further supports this diagnosis.",
+      "supporting_evidence": [
+        "runny nose",
+        "cough",
+        "clear nasal discharge"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Acute Bronchitis",
+      "probability": 0.25,
+      "reasoning": "The patient's cough and clear nasal discharge could be consistent with acute bronchitis, but the absence of fever and other systemic symptoms makes this diagnosis less likely.",
+      "supporting_evidence": [
+        "cough",
+        "clear nasal discharge"
+      ],
+      "against_evidence": [
+        "absence of fever"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Asthma Exacerbation",
+      "probability": 0.2,
+      "reasoning": "The patient's family history of asthma and previous workup for asthma make this diagnosis possible, but the absence of other typical symptoms such as wheezing or shortness of breath makes it less likely.",
+      "supporting_evidence": [
+        "family history of asthma",
+        "previous asthma workup"
+      ],
+      "against_evidence": [
+        "absence of wheezing or shortness of breath"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform COVID-19 swab to rule out SARS-CoV-2 infection",
+    "Obtain chest X-ray to evaluate for any underlying lung abnormalities",
+    "Consider prescribing symptomatic relief medication such as acetaminophen or antihistamines"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms and medical history, but further testing may be necessary to confirm the diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.8,
+    "kg_nodes_used": 12
+  }
+}

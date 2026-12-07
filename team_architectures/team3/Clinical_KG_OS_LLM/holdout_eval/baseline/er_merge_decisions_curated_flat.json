@@ -1,0 +1,73 @@
+{
+  "method": "embedding_similarity",
+  "embedding_model": "BAAI/bge-m3",
+  "similarity_threshold": 0.85,
+  "total_raw_entities": 187,
+  "unique_before": 137,
+  "unique_after": 132,
+  "pass1_totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "pass2_totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "merge_decisions": [
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent chest pain",
+        "absent joint pain"
+      ],
+      "canonical_name": "absent chest pain",
+      "similarities": {
+        "absent joint pain": 0.8517
+      }
+    },
+    {
+      "entity_type": "LOCATION",
+      "cluster": [
+        "chest",
+        "right chest"
+      ],
+      "canonical_name": "chest",
+      "similarities": {
+        "right chest": 0.8844
+      }
+    },
+    {
+      "entity_type": "DIAGNOSIS",
+      "cluster": [
+        "anxiety-related chest pain",
+        "anxiety-related chest tightness"
+      ],
+      "canonical_name": "anxiety-related chest pain",
+      "similarities": {
+        "anxiety-related chest tightness": 0.9018
+      }
+    },
+    {
+      "entity_type": "DIAGNOSIS",
+      "cluster": [
+        "asthma flare",
+        "possible asthma flare"
+      ],
+      "canonical_name": "asthma flare",
+      "similarities": {
+        "possible asthma flare": 0.8885
+      }
+    },
+    {
+      "entity_type": "PROCEDURE",
+      "cluster": [
+        "blood glucose",
+        "blood sugar"
+      ],
+      "canonical_name": "blood sugar",
+      "similarities": {
+        "blood sugar": 0.8734
+      }
+    }
+  ]
+}

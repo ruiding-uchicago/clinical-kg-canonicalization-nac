@@ -1,0 +1,21 @@
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lll@{\hskip 4pt}c}
+\toprule
+Mention & Chosen KB label & Δ MeSH & cos \\
+\midrule
+\textit{cardiac disease} & \textit{cardiovascular disease} & D006331 → D002318 & 0.93 \\
+\textit{chronic renal failure} & \textit{renal failure} & D007676 → D051437 & 0.89 \\
+\textit{hypertrophic cardiomyopathy} & \textit{cardiac hypertrophy} & D002312 → D006332 & 0.87 \\
+\textit{cardiac diseases} & \textit{cardiovascular disease} & D006331 → D002318 & 0.87 \\
+\textit{arterial dysfunction} & \textit{cardiac dysfunction} & D018754 → D006331 & 0.87 \\
+\textit{renal disease} & \textit{renal failure} & D007674 → D051437 & 0.86 \\
+\textit{renal dysfunction} & \textit{renal failure} & D007674 → D051437 & 0.85 \\
+\textit{cutaneous lupus erythematosus} & \textit{systemic lupus erythematosus} & D008178 → D008180 & 0.85 \\
+\textit{cardiac dysrhythmias} & \textit{cardiac dysfunction} & D001145 → D006331 & 0.85 \\
+\textit{cardiovascular depression} & \textit{respiratory and cardiovascular depression} & D002318 → D012140 & 0.83 \\
+\bottomrule
+\end{tabular}
+\caption{Concrete cosine canonicalization failures from BC5CDR test set (threshold $\geq$ 0.70, wrong MeSH ID).}
+\label{tab:failures}
+\end{table}

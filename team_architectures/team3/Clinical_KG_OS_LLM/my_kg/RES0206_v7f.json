@@ -1,0 +1,357 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "green yellowy sputum",
+      "type": "SYMPTOM",
+      "evidence": "patient reports producing green yellowy sputum",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "a little bit of blood",
+      "type": "SYMPTOM",
+      "evidence": "patient reports blood with coughing",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "harder to breathe",
+      "type": "SYMPTOM",
+      "evidence": "patient reports breathing has gotten harder",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "coughing more often",
+      "type": "SYMPTOM",
+      "evidence": "patient reports increased frequency of coughing",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_005",
+      "text": "pressure in sinus area",
+      "type": "SYMPTOM",
+      "evidence": "patient reports pressure in sinus area",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_006",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "evidence": "patient reports feeling hot and may have had fever",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_007",
+      "text": "absent sore throat",
+      "type": "SYMPTOM",
+      "evidence": "patient denies sore throat",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_008",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "patient denies headache",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_009",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "patient denies nausea",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_010",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "patient denies vomiting",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_011",
+      "text": "absent abdominal pain",
+      "type": "SYMPTOM",
+      "evidence": "patient denies abdominal pain",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_012",
+      "text": "absent night sweats",
+      "type": "SYMPTOM",
+      "evidence": "patient denies night sweats",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_013",
+      "text": "absent muscle aches",
+      "type": "SYMPTOM",
+      "evidence": "patient denies muscle aches",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_014",
+      "text": "COPD exacerbation",
+      "type": "DIAGNOSIS",
+      "evidence": "doctor suspects COPD exacerbation",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_015",
+      "text": "infection",
+      "type": "DIAGNOSIS",
+      "evidence": "doctor suggests infection as cause",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_016",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "doctor mentions ruling out COVID-19",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_017",
+      "text": "COPD",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient states they have COPD",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_018",
+      "text": "high blood pressure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient reports history of high blood pressure",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_019",
+      "text": "smoking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient history of smoking 1/2 pack a day",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_020",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient confirms they quit smoking",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_021",
+      "text": "emergency department visits",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient reports visits to emergency department",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_022",
+      "text": "sinus",
+      "type": "LOCATION",
+      "evidence": "patient describes pressure in sinus area",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_023",
+      "text": "puffers",
+      "type": "TREATMENT",
+      "evidence": "patient mentions use of puffers",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_024",
+      "text": "physical exam",
+      "type": "PROCEDURE",
+      "evidence": "doctor states they will perform physical exam",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_025",
+      "text": "covid swab",
+      "type": "PROCEDURE",
+      "evidence": "doctor orders covid swab",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_026",
+      "text": "temperature check",
+      "type": "PROCEDURE",
+      "evidence": "doctor checks patient temperature",
+      "turn_id": "D-11"
+    },
+    {
+      "id": "N_027",
+      "text": "former smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I used to. I quit once they said I have COPD.",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_028",
+      "text": "half pack a day",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "smoked 1/2 pack a day for probably 20 years.",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_029",
+      "text": "20 pack years",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "smoked 1/2 pack a day for probably 20 years.",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_030",
+      "text": "stopped taking blood pressure medication",
+      "type": "TREATMENT",
+      "evidence": "decided to try to change my lifestyle... I'm not taking any medications.",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_031",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "evidence": "Uhm? Maybe a little bit, yeah.",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_032",
+      "text": "daily puffer",
+      "type": "TREATMENT",
+      "evidence": "I have the one that I use every day. That I'm supposed to just use no matter what.",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_033",
+      "text": "as needed puffer",
+      "type": "TREATMENT",
+      "evidence": "the one that I use when kind of just when I need it.",
+      "turn_id": "P-26"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "green yellow sputum",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "blood in sputum",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "harder to breathe",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "coughing more often",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "fever",
+      "turn_id": "D-9"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_022",
+      "type": "LOCATED_AT",
+      "evidence": "pressure in sinus area",
+      "turn_id": "D-12"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "sinus pressure",
+      "turn_id": "D-12"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_017",
+      "type": "CAUSES",
+      "evidence": "used to smoke",
+      "turn_id": "D-40"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_017",
+      "type": "TAKEN_FOR",
+      "evidence": "puffers for COPD",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "puffers for exacerbation",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_016",
+      "type": "RULES_OUT",
+      "evidence": "rule out covid",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_016",
+      "type": "INDICATES",
+      "evidence": "fever",
+      "turn_id": "D-9"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_016",
+      "type": "INDICATES",
+      "evidence": "cough",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_014",
+      "type": "CAUSES",
+      "evidence": "COPD exacerbation",
+      "turn_id": "D-43"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 26,
+    "pass2_nodes": 7,
+    "edges_raw": 14,
+    "final_nodes": 33,
+    "final_edges": 14
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 3883,
+      "completion_tokens": 9892
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 3244,
+      "completion_tokens": 7363
+    },
+    "pass3_relations": {
+      "prompt_tokens": 3026,
+      "completion_tokens": 3519
+    }
+  }
+}

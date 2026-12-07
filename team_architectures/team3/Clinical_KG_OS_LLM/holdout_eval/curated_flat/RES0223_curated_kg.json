@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "witnessed shaking",
+      "type": "SYMPTOM",
+      "evidence": "They said I stiffened up and shook for maybe a minute",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_002",
+      "text": "post-event confusion",
+      "type": "SYMPTOM",
+      "evidence": "I was confused afterward",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_003",
+      "text": "tongue soreness",
+      "type": "SYMPTOM",
+      "evidence": "My tongue is sore on the side",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_004",
+      "text": "mild headache",
+      "type": "SYMPTOM",
+      "evidence": "I have a mild headache",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "No fever",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_006",
+      "text": "no prior seizure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No, never",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_007",
+      "text": "missed meal",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No, I had not eaten yet",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_008",
+      "text": "seizure",
+      "type": "DIAGNOSIS",
+      "evidence": "The shaking and post-event confusion make seizure likely",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_009",
+      "text": "hypoglycemia",
+      "type": "DIAGNOSIS",
+      "evidence": "low blood sugar",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_010",
+      "text": "electrolyte abnormality",
+      "type": "DIAGNOSIS",
+      "evidence": "electrolyte problems",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_011",
+      "text": "arrhythmia",
+      "type": "DIAGNOSIS",
+      "evidence": "a heart rhythm issue",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_012",
+      "text": "blood sugar",
+      "type": "PROCEDURE",
+      "evidence": "check your blood sugar",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_013",
+      "text": "electrolytes",
+      "type": "PROCEDURE",
+      "evidence": "and electrolytes",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_014",
+      "text": "ECG",
+      "type": "PROCEDURE",
+      "evidence": "I want an ECG",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_015",
+      "text": "brain imaging",
+      "type": "PROCEDURE",
+      "evidence": "I would also arrange brain imaging",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_016",
+      "text": "seizure-safety counseling",
+      "type": "TREATMENT",
+      "evidence": "No driving for now",
+      "turn_id": "D-20"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "The shaking and post-event confusion make seizure likely",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "The shaking and post-event confusion make seizure likely",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "My tongue is sore on the side",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "No, I had not eaten yet",
+      "turn_id": "P-15"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_009",
+      "type": "RULES_OUT",
+      "evidence": "rule out things like low blood sugar",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_010",
+      "type": "RULES_OUT",
+      "evidence": "rule out things like low blood sugar, electrolyte problems",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_011",
+      "type": "RULES_OUT",
+      "evidence": "a heart rhythm issue",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR",
+      "evidence": "No driving for now. We need you to follow local seizure-safety rules",
+      "turn_id": "D-20"
+    }
+  ]
+}

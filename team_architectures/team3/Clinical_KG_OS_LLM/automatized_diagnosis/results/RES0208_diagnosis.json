@@ -1,0 +1,53 @@
+{
+  "patient_id": "RES0208",
+  "most_likely_diagnosis": "Community-Acquired Pneumonia (CAP)",
+  "summary": "The patient presents with a combination of respiratory and systemic symptoms, including cough, shortness of breath, fever, fatigue, and muscle ache. The presence of these symptoms, particularly in the context of recent exposure to cold, raises concern for CAP. Further investigation is needed to confirm the diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Community-Acquired Pneumonia (CAP)",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms of cough, shortness of breath, fever, fatigue, and muscle ache are consistent with CAP. The recent exposure to cold may have triggered the illness.",
+      "supporting_evidence": [
+        "shortness of breath",
+        "fever",
+        "cough"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Acute Bronchitis",
+      "probability": 0.25,
+      "reasoning": "The patient's symptoms of cough and sore throat are also consistent with acute bronchitis, although the presence of fever and muscle ache suggests a more severe illness.",
+      "supporting_evidence": [
+        "cough",
+        "sore throat"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Common Cold",
+      "probability": 0.2,
+      "reasoning": "The patient's symptoms of cough and sore throat could also be consistent with a common cold, although the presence of fever and muscle ache suggests a more severe illness.",
+      "supporting_evidence": [
+        "cough",
+        "sore throat"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform chest X-ray to evaluate for pneumonia",
+    "Consider ordering blood work (e.g., complete blood count, inflammatory markers) to assess for infection or inflammation",
+    "Continue to monitor the patient's symptoms and vital signs"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on a combination of the patient's symptoms and medical history. However, further investigation is needed to confirm the diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.4,
+    "kg_nodes_used": 21
+  }
+}

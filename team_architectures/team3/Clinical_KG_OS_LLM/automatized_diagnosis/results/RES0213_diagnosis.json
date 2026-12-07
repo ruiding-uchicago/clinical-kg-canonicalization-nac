@@ -1,0 +1,57 @@
+{
+  "patient_id": "RES0213",
+  "most_likely_diagnosis": "Chest Pain",
+  "summary": "The patient presents with acute chest pain, shortness of breath, and rapid breathing, which suggests a possible cardiac origin. The family history of heart attack and the grandfather's accidental death also raise concern for a potential heart condition.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Chest Pain",
+      "probability": 0.579,
+      "reasoning": "The patient's symptoms of chest pain, sharp pain, and discomfort are strongly linked to the diagnosis of chest pain. The symptom \u2192 diagnosis links also support this conclusion.",
+      "supporting_evidence": [
+        "chest pain",
+        "sharp pain",
+        "discomfort"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Anxiety Attack",
+      "probability": 0.263,
+      "reasoning": "The patient's history of anxiety and the presence of stress symptoms could suggest an anxiety attack. However, the acute nature of the chest pain and shortness of breath makes this less likely.",
+      "supporting_evidence": [
+        "anxiety history",
+        "stress"
+      ],
+      "against_evidence": [
+        "acute chest pain"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Panic Attack",
+      "probability": 0.158,
+      "reasoning": "The patient's symptoms of rapid breathing and heart flutter could be indicative of a panic attack. However, the presence of chest pain and shortness of breath makes this less likely.",
+      "supporting_evidence": [
+        "breathing faster",
+        "heart flutter"
+      ],
+      "against_evidence": [
+        "chest pain"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform an electrocardiogram (ECG) to rule out cardiac conditions",
+    "Conduct a physical examination to assess for signs of cardiac distress",
+    "Order laboratory tests, such as troponin and creatine kinase, to evaluate cardiac damage"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms and medical history. However, further testing and evaluation are needed to confirm or rule out these conditions.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.4,
+    "kg_nodes_used": 25
+  }
+}

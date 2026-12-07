@@ -1,0 +1,58 @@
+{
+  "patient_id": "RES0205",
+  "most_likely_diagnosis": "Acute Viral Pharyngitis",
+  "summary": "The patient's symptoms of runny nose, cough, sore throat, and whitish clear mucus are consistent with an upper respiratory tract infection. The absence of fever and shortness of breath reduces the likelihood of a more severe condition.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Acute Viral Pharyngitis",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms are typical for an upper respiratory tract infection, and the negative COVID-19 test result reduces the likelihood of a viral pneumonia.",
+      "supporting_evidence": [
+        "runny nose",
+        "cough",
+        "sore throat"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Acid Reflux (Gastroesophageal Reflux Disease)",
+      "probability": 0.25,
+      "reasoning": "The patient's history of reflux and chest soreness may suggest acid reflux, but the absence of typical symptoms such as heartburn reduces its likelihood.",
+      "supporting_evidence": [
+        "chest soreness",
+        "reflux"
+      ],
+      "against_evidence": [
+        "absence of heartburn"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Allergic Rhinitis",
+      "probability": 0.2,
+      "reasoning": "The patient's history of hay fever and symptoms such as runny nose may suggest allergic rhinitis, but the presence of a cough and sore throat reduces its likelihood.",
+      "supporting_evidence": [
+        "hay fever",
+        "runny nose"
+      ],
+      "against_evidence": [
+        "cough",
+        "sore throat"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a physical examination to assess for signs of pharyngitis",
+    "Order a complete blood count (CBC) to rule out an underlying infection",
+    "Consider prescribing antibiotics if the diagnosis is confirmed"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnoses are based on the patient's symptoms and medical history, but further testing may be needed to confirm the diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.3,
+    "kg_nodes_used": 20
+  }
+}

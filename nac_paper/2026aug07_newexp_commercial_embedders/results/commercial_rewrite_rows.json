@@ -1,0 +1,3116 @@
+[
+ {
+  "node_id": "E_0002",
+  "type": "SYMPTOM",
+  "text_original": "difficulty swallowing food",
+  "text_canonical": "difficulty swallowing",
+  "cosine": 0.9563,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0006",
+  "type": "SYMPTOM",
+  "text_original": "worsening difficulty breathing",
+  "text_canonical": "worsening cough",
+  "cosine": 0.8874,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0007",
+  "type": "SYMPTOM",
+  "text_original": "absent cough",
+  "text_canonical": "absent nausea",
+  "cosine": 0.8611,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0010",
+  "type": "SYMPTOM",
+  "text_original": "absent pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.9146,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0012",
+  "type": "SYMPTOM",
+  "text_original": "absent loss of smell",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.9158,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "A"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0015",
+  "type": "SYMPTOM",
+  "text_original": "absent night sweats",
+  "text_canonical": "absent chills/night sweats",
+  "cosine": 0.8756,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0017",
+  "type": "SYMPTOM",
+  "text_original": "muscle aches",
+  "text_canonical": "muscle ache",
+  "cosine": 0.9464,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0031",
+  "type": "SYMPTOM",
+  "text_original": "absent trouble breathing",
+  "text_canonical": "absent shortness of breath",
+  "cosine": 0.881,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0033",
+  "type": "SYMPTOM",
+  "text_original": "absent bloating",
+  "text_canonical": "absent vomiting",
+  "cosine": 0.8862,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0034",
+  "type": "DIAGNOSIS",
+  "text_original": "viral infection (common cold)",
+  "text_canonical": "viral infection / common cold",
+  "cosine": 0.8615,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0039",
+  "type": "TREATMENT",
+  "text_original": "self-isolation",
+  "text_canonical": "isolation",
+  "cosine": 0.937,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0047",
+  "type": "SYMPTOM",
+  "text_original": "absent wheeze",
+  "text_canonical": "absent wheezing",
+  "cosine": 0.8893,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0055",
+  "type": "TREATMENT",
+  "text_original": "isolation for 14 days",
+  "text_canonical": "14-day isolation",
+  "cosine": 0.9523,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0064",
+  "type": "SYMPTOM",
+  "text_original": "absent muscle ache or general weakness",
+  "text_canonical": "absent muscle ache",
+  "cosine": 0.886,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "C"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0074",
+  "type": "SYMPTOM",
+  "text_original": "absent muscle aches",
+  "text_canonical": "absent muscle ache",
+  "cosine": 0.9681,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0081",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of asthma (cousin)",
+  "text_canonical": "family history of asthma",
+  "cosine": 0.8648,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0088",
+  "type": "SYMPTOM",
+  "text_original": "chest discomfort with coughing",
+  "text_canonical": "chest pain with coughing",
+  "cosine": 0.9047,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "D",
+  "wrong": true,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0097",
+  "type": "SYMPTOM",
+  "text_original": "absent smell/taste changes",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.8796,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0102",
+  "type": "DIAGNOSIS",
+  "text_original": "suspected copd exacerbation",
+  "text_canonical": "copd exacerbation",
+  "cosine": 0.8785,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "A"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0106",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of lung cancer (father)",
+  "text_canonical": "family history lung cancer",
+  "cosine": 0.8715,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0112",
+  "type": "PROCEDURE",
+  "text_original": "kidney function tests",
+  "text_canonical": "kidney function test",
+  "cosine": 0.976,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0117",
+  "type": "TREATMENT",
+  "text_original": "systemic steroids",
+  "text_canonical": "steroids",
+  "cosine": 0.8701,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0135",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "limited marijuana use (tried a couple times)",
+  "text_canonical": "tried marijuana once",
+  "cosine": 0.8503,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0155",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "acid reflux",
+  "text_canonical": "reflux",
+  "cosine": 0.8906,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0164",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "works at hospital",
+  "text_canonical": "hospital worker",
+  "cosine": 0.9053,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0165",
+  "type": "PROCEDURE",
+  "text_original": "covid-19 test",
+  "text_canonical": "covid test",
+  "cosine": 0.9155,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0176",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of epilepsy (mother)",
+  "text_canonical": "family history of epilepsy",
+  "cosine": 0.8965,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "B",
+  "wrong": false,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0200",
+  "type": "SYMPTOM",
+  "text_original": "chest pain worse with coughing",
+  "text_canonical": "chest pain with coughing",
+  "cosine": 0.9139,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0219",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "exposure to sick contact",
+  "text_canonical": "sick contact exposure",
+  "cosine": 0.9533,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0225",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "no medication allergies",
+  "text_canonical": "no drug allergies",
+  "cosine": 0.866,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0235",
+  "type": "SYMPTOM",
+  "text_original": "difficulty taking deep breaths",
+  "text_canonical": "difficulty deep breathing",
+  "cosine": 0.9648,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0236",
+  "type": "SYMPTOM",
+  "text_original": "reduced sense of smell",
+  "text_canonical": "loss of smell",
+  "cosine": 0.8658,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0256",
+  "type": "SYMPTOM",
+  "text_original": "absent joint aches",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.934,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0259",
+  "type": "TREATMENT",
+  "text_original": "allergy immunotherapy shots",
+  "text_canonical": "allergy shots",
+  "cosine": 0.9053,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0261",
+  "type": "SYMPTOM",
+  "text_original": "post-nasal drip",
+  "text_canonical": "post nasal drip",
+  "cosine": 0.9731,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0263",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "absent asthma (patient)",
+  "text_canonical": "absent asthma",
+  "cosine": 0.8886,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0265",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "sick contact: brother had cold a few weeks ago",
+  "text_canonical": "brother had cold",
+  "cosine": 0.8585,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "B",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "C"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0326",
+  "type": "TREATMENT",
+  "text_original": "multivitamins",
+  "text_canonical": "multivitamin",
+  "cosine": 0.9668,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0357",
+  "type": "LOCATION",
+  "text_original": "behind left knee (popliteal area)",
+  "text_canonical": "behind left knee",
+  "cosine": 0.8688,
+  "arm": "gpt-5.2",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0002",
+  "type": "SYMPTOM",
+  "text_original": "difficulty swallowing food",
+  "text_canonical": "difficulty swallowing",
+  "cosine": 0.9563,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0005",
+  "type": "SYMPTOM",
+  "text_original": "labored breathing",
+  "text_canonical": "difficulty breathing",
+  "cosine": 0.8677,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0006",
+  "type": "SYMPTOM",
+  "text_original": "absent cough",
+  "text_canonical": "absent nausea",
+  "cosine": 0.8611,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0009",
+  "type": "SYMPTOM",
+  "text_original": "absent pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.9146,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0022",
+  "type": "PROCEDURE",
+  "text_original": "chest xray",
+  "text_canonical": "chest x-ray",
+  "cosine": 0.9673,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0027",
+  "type": "LAB_RESULT",
+  "text_original": "temperature 101f",
+  "text_canonical": "temperature ~101 f",
+  "cosine": 0.9141,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0038",
+  "type": "SYMPTOM",
+  "text_original": "absent bloating",
+  "text_canonical": "absent vomiting",
+  "cosine": 0.8862,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0046",
+  "type": "TREATMENT",
+  "text_original": "isolation for 14 days",
+  "text_canonical": "14-day isolation",
+  "cosine": 0.9523,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0054",
+  "type": "SYMPTOM",
+  "text_original": "absent loss of taste",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.929,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "A"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0055",
+  "type": "SYMPTOM",
+  "text_original": "absent loss of smell",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.9158,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "A"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0057",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "type one diabetes",
+  "text_canonical": "type 1 diabetes",
+  "cosine": 0.9486,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0063",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "marijuana use",
+  "text_canonical": "cannabis use",
+  "cosine": 0.9117,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0070",
+  "type": "PROCEDURE",
+  "text_original": "covid-19 test",
+  "text_canonical": "covid test",
+  "cosine": 0.9155,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0077",
+  "type": "SYMPTOM",
+  "text_original": "exertional dyspnea",
+  "text_canonical": "dyspnea on exertion",
+  "cosine": 0.8561,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0083",
+  "type": "SYMPTOM",
+  "text_original": "chest discomfort with coughing",
+  "text_canonical": "chest pain with coughing",
+  "cosine": 0.9047,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0087",
+  "type": "SYMPTOM",
+  "text_original": "absent nausea or vomiting",
+  "text_canonical": "absent vomiting",
+  "cosine": 0.8898,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "C"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0100",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of lung cancer",
+  "text_canonical": "family history lung cancer",
+  "cosine": 0.9782,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0104",
+  "type": "PROCEDURE",
+  "text_original": "kidney function tests",
+  "text_canonical": "kidney function test",
+  "cosine": 0.976,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0137",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "acid reflux",
+  "text_canonical": "reflux",
+  "cosine": 0.8906,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0142",
+  "type": "LAB_RESULT",
+  "text_original": "temperature 37.4",
+  "text_canonical": "temperature 37.4 c",
+  "cosine": 0.983,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0156",
+  "type": "TREATMENT",
+  "text_original": "inhaled maintenance therapy",
+  "text_canonical": "maintenance inhaler",
+  "cosine": 0.8737,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0166",
+  "type": "LOCATION",
+  "text_original": "right-sided chest",
+  "text_canonical": "right chest",
+  "cosine": 0.9239,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0175",
+  "type": "SYMPTOM",
+  "text_original": "nocturnal symptoms",
+  "text_canonical": "nighttime symptoms",
+  "cosine": 0.9212,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0204",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "sick contact - brother with cold",
+  "text_canonical": "brother had cold",
+  "cosine": 0.8502,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0214",
+  "type": "SYMPTOM",
+  "text_original": "pain with coughing",
+  "text_canonical": "chest pain with coughing",
+  "cosine": 0.9043,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0215",
+  "type": "SYMPTOM",
+  "text_original": "greenish sputum",
+  "text_canonical": "green sputum",
+  "cosine": 0.9302,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0219",
+  "type": "TREATMENT",
+  "text_original": "moisturizing cream",
+  "text_canonical": "moisturizing creams",
+  "cosine": 0.9565,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0221",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "cat allergy",
+  "text_canonical": "possible cat allergy",
+  "cosine": 0.8783,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0251",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "up to date immunizations",
+  "text_canonical": "immunizations up to date",
+  "cosine": 0.9546,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0262",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "new carpets in home",
+  "text_canonical": "carpets in home",
+  "cosine": 0.9037,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0266",
+  "type": "LOCATION",
+  "text_original": "left knee posterior",
+  "text_canonical": "behind left knee",
+  "cosine": 0.8893,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0275",
+  "type": "PROCEDURE",
+  "text_original": "lyme disease serology",
+  "text_canonical": "lyme serology",
+  "cosine": 0.9682,
+  "arm": "claude-sonnet-4-5",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0001",
+  "type": "SYMPTOM",
+  "text_original": "short of breath",
+  "text_canonical": "shortness of breath",
+  "cosine": 0.9498,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0013",
+  "type": "SYMPTOM",
+  "text_original": "absent calf pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.8511,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0021",
+  "type": "PROCEDURE",
+  "text_original": "chest xray",
+  "text_canonical": "chest x-ray",
+  "cosine": 0.9673,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0035",
+  "type": "SYMPTOM",
+  "text_original": "absent trouble breathing",
+  "text_canonical": "absent shortness of breath",
+  "cosine": 0.881,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0037",
+  "type": "SYMPTOM",
+  "text_original": "absent pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.9146,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0039",
+  "type": "SYMPTOM",
+  "text_original": "tired",
+  "text_canonical": "fatigue",
+  "cosine": 0.87,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0041",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "no longstanding medical conditions",
+  "text_canonical": "no chronic conditions",
+  "cosine": 0.8821,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0043",
+  "type": "DIAGNOSIS",
+  "text_original": "covid",
+  "text_canonical": "covid-19",
+  "cosine": 0.8977,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0048",
+  "type": "SYMPTOM",
+  "text_original": "absent cough",
+  "text_canonical": "absent nausea",
+  "cosine": 0.8611,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0053",
+  "type": "SYMPTOM",
+  "text_original": "absent headaches",
+  "text_canonical": "absent headache",
+  "cosine": 0.9683,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0055",
+  "type": "SYMPTOM",
+  "text_original": "absent loss of smell",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.9158,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "A"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0067",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "no smoking",
+  "text_canonical": "non-smoker",
+  "cosine": 0.8544,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0074",
+  "type": "SYMPTOM",
+  "text_original": "absent night sweats",
+  "text_canonical": "absent chills/night sweats",
+  "cosine": 0.8756,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0077",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "absent chronic conditions",
+  "text_canonical": "no chronic conditions",
+  "cosine": 0.8665,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0081",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "occasional alcohol use",
+  "text_canonical": "alcohol use",
+  "cosine": 0.8539,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0089",
+  "type": "TREATMENT",
+  "text_original": "isolation for 14 days",
+  "text_canonical": "14-day isolation",
+  "cosine": 0.9523,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0092",
+  "type": "SYMPTOM",
+  "text_original": "difficulty swallowing food",
+  "text_canonical": "difficulty swallowing",
+  "cosine": 0.9563,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0100",
+  "type": "SYMPTOM",
+  "text_original": "absent colds",
+  "text_canonical": "absent chills",
+  "cosine": 0.8815,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0116",
+  "type": "SYMPTOM",
+  "text_original": "wheezy",
+  "text_canonical": "wheezing",
+  "cosine": 0.8727,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0124",
+  "type": "LOCATION",
+  "text_original": "sinus",
+  "text_canonical": "sinuses",
+  "cosine": 0.9422,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0126",
+  "type": "TREATMENT",
+  "text_original": "lifestyle change",
+  "text_canonical": "lifestyle modifications",
+  "cosine": 0.9471,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0130",
+  "type": "SYMPTOM",
+  "text_original": "yellow custard sputum",
+  "text_canonical": "yellow sputum",
+  "cosine": 0.8916,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "B",
+  "wrong": false,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0134",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of lung cancer",
+  "text_canonical": "family history lung cancer",
+  "cosine": 0.9782,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0136",
+  "type": "SYMPTOM",
+  "text_original": "weak",
+  "text_canonical": "weakness",
+  "cosine": 0.8748,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0149",
+  "type": "SYMPTOM",
+  "text_original": "flu symptoms",
+  "text_canonical": "flu-like symptoms",
+  "cosine": 0.9063,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0176",
+  "type": "SYMPTOM",
+  "text_original": "sharp pain on deep breath",
+  "text_canonical": "sharp pain with deep breath",
+  "cosine": 0.9637,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0182",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of heart attack",
+  "text_canonical": "family history heart attack",
+  "cosine": 0.9787,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0184",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "absent arrhythmias",
+  "text_canonical": "absent arrhythmia",
+  "cosine": 0.9889,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0186",
+  "type": "SYMPTOM",
+  "text_original": "pain when coughing",
+  "text_canonical": "chest pain with coughing",
+  "cosine": 0.8581,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "C"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0191",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "cat allergy",
+  "text_canonical": "possible cat allergy",
+  "cosine": 0.8783,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0192",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "vaping marijuana",
+  "text_canonical": "marijuana vaping",
+  "cosine": 0.9778,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0202",
+  "type": "TREATMENT",
+  "text_original": "rescue puffers",
+  "text_canonical": "rescue puffer",
+  "cosine": 0.9612,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0227",
+  "type": "SYMPTOM",
+  "text_original": "wheeziness at night",
+  "text_canonical": "nocturnal wheezing",
+  "cosine": 0.8818,
+  "arm": "gemini-3-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0003",
+  "type": "SYMPTOM",
+  "text_original": "absent cough",
+  "text_canonical": "absent nausea",
+  "cosine": 0.8611,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0008",
+  "type": "SYMPTOM",
+  "text_original": "tired",
+  "text_canonical": "fatigue",
+  "cosine": 0.87,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0009",
+  "type": "SYMPTOM",
+  "text_original": "absent loss of taste or smell",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.9511,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0010",
+  "type": "SYMPTOM",
+  "text_original": "absent pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.9146,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0011",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "type one diabetes",
+  "text_canonical": "type 1 diabetes",
+  "cosine": 0.9486,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0019",
+  "type": "SYMPTOM",
+  "text_original": "difficulty swallowing food",
+  "text_canonical": "difficulty swallowing",
+  "cosine": 0.9563,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0023",
+  "type": "SYMPTOM",
+  "text_original": "reduced sense of taste",
+  "text_canonical": "loss of taste",
+  "cosine": 0.8636,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0036",
+  "type": "SYMPTOM",
+  "text_original": "possible loss of taste",
+  "text_canonical": "loss of taste",
+  "cosine": 0.899,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "B",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "D",
+  "wrong": true,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0075",
+  "type": "SYMPTOM",
+  "text_original": "absent night sweats",
+  "text_canonical": "absent chills/night sweats",
+  "cosine": 0.8756,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0085",
+  "type": "SYMPTOM",
+  "text_original": "green-yellow sputum",
+  "text_canonical": "green sputum",
+  "cosine": 0.8818,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0092",
+  "type": "DIAGNOSIS",
+  "text_original": "possible infection",
+  "text_canonical": "suspected infection",
+  "cosine": 0.8583,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0120",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of lung cancer",
+  "text_canonical": "family history lung cancer",
+  "cosine": 0.9782,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0135",
+  "type": "SYMPTOM",
+  "text_original": "sharp pain on deep breath",
+  "text_canonical": "sharp pain with deep breath",
+  "cosine": 0.9637,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0156",
+  "type": "SYMPTOM",
+  "text_original": "skin soreness",
+  "text_canonical": "soreness",
+  "cosine": 0.8777,
+  "arm": "grok-4-1",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0001",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "type one diabetes",
+  "text_canonical": "type 1 diabetes",
+  "cosine": 0.9486,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0006",
+  "type": "SYMPTOM",
+  "text_original": "absent cough",
+  "text_canonical": "absent nausea",
+  "cosine": 0.8611,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0011",
+  "type": "SYMPTOM",
+  "text_original": "absent pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.9146,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0013",
+  "type": "SYMPTOM",
+  "text_original": "absent nausea or vomiting",
+  "text_canonical": "absent vomiting",
+  "cosine": 0.8898,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "C"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0014",
+  "type": "SYMPTOM",
+  "text_original": "absent loss of sense of taste or smell",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.9129,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0016",
+  "type": "DIAGNOSIS",
+  "text_original": "covid",
+  "text_canonical": "covid-19",
+  "cosine": 0.8977,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0032",
+  "type": "SYMPTOM",
+  "text_original": "absent joint aches",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.934,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0052",
+  "type": "PROCEDURE",
+  "text_original": "chest xray",
+  "text_canonical": "chest x-ray",
+  "cosine": 0.9673,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0065",
+  "type": "SYMPTOM",
+  "text_original": "difficulty swallowing food",
+  "text_canonical": "difficulty swallowing",
+  "cosine": 0.9563,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0068",
+  "type": "SYMPTOM",
+  "text_original": "harder to breathe",
+  "text_canonical": "difficulty breathing",
+  "cosine": 0.8665,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0079",
+  "type": "SYMPTOM",
+  "text_original": "short of breath",
+  "text_canonical": "shortness of breath",
+  "cosine": 0.9498,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0085",
+  "type": "TREATMENT",
+  "text_original": "lifestyle change",
+  "text_canonical": "lifestyle modifications",
+  "cosine": 0.9471,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0087",
+  "type": "LOCATION",
+  "text_original": "sinus",
+  "text_canonical": "sinuses",
+  "cosine": 0.9422,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0092",
+  "type": "LAB_RESULT",
+  "text_original": "temperature 37.4",
+  "text_canonical": "temperature 37.4 c",
+  "cosine": 0.983,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0098",
+  "type": "SYMPTOM",
+  "text_original": "wheezy",
+  "text_canonical": "wheezing",
+  "cosine": 0.8727,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0109",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "cholesterol",
+  "text_canonical": "high cholesterol",
+  "cosine": 0.8845,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "C",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0113",
+  "type": "SYMPTOM",
+  "text_original": "absent chest pain history",
+  "text_canonical": "absent chest pain",
+  "cosine": 0.8766,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0157",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "marijuana use",
+  "text_canonical": "cannabis use",
+  "cosine": 0.9117,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0158",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "vaping",
+  "text_canonical": "marijuana vaping",
+  "cosine": 0.8983,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "C",
+   "gemini": "B",
+   "grok": "C"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0172",
+  "type": "SYMPTOM",
+  "text_original": "absent pain elsewhere",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.8572,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0186",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of heart attack",
+  "text_canonical": "family history heart attack",
+  "cosine": 0.9787,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0188",
+  "type": "TREATMENT",
+  "text_original": "multi-vitamin",
+  "text_canonical": "multivitamin",
+  "cosine": 0.9626,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0194",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "prostate enlargement",
+  "text_canonical": "enlarged prostate",
+  "cosine": 0.9351,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0207",
+  "type": "LOCATION",
+  "text_original": "back of knee",
+  "text_canonical": "behind left knee",
+  "cosine": 0.8517,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0223",
+  "type": "TREATMENT",
+  "text_original": "rescue puffers",
+  "text_canonical": "rescue puffer",
+  "cosine": 0.9612,
+  "arm": "glm-4.7-flash",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0003",
+  "type": "SYMPTOM",
+  "text_original": "reduced sense of taste",
+  "text_canonical": "loss of taste",
+  "cosine": 0.8636,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0004",
+  "type": "SYMPTOM",
+  "text_original": "absent cough",
+  "text_canonical": "absent nausea",
+  "cosine": 0.8611,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0006",
+  "type": "SYMPTOM",
+  "text_original": "absent pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.9146,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0009",
+  "type": "SYMPTOM",
+  "text_original": "absent night sweats",
+  "text_canonical": "absent chills/night sweats",
+  "cosine": 0.8756,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "B",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0010",
+  "type": "SYMPTOM",
+  "text_original": "muscle aches",
+  "text_canonical": "muscle ache",
+  "cosine": 0.9464,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0013",
+  "type": "TREATMENT",
+  "text_original": "long-acting beta agonist",
+  "text_canonical": "long acting beta agonist",
+  "cosine": 0.9343,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0025",
+  "type": "SYMPTOM",
+  "text_original": "absent trouble breathing",
+  "text_canonical": "absent shortness of breath",
+  "cosine": 0.881,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0034",
+  "type": "SYMPTOM",
+  "text_original": "absent back/muscle pain",
+  "text_canonical": "absent back or muscle pain",
+  "cosine": 0.9275,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0035",
+  "type": "SYMPTOM",
+  "text_original": "absent bloating",
+  "text_canonical": "absent vomiting",
+  "cosine": 0.8862,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0038",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "absent allergies",
+  "text_canonical": "absent asthma",
+  "cosine": 0.8637,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0053",
+  "type": "DIAGNOSIS",
+  "text_original": "viral infection (common cold)",
+  "text_canonical": "viral infection / common cold",
+  "cosine": 0.8615,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0065",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "asthma in family history",
+  "text_canonical": "family history of asthma",
+  "cosine": 0.9625,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0068",
+  "type": "DIAGNOSIS",
+  "text_original": "viral infection",
+  "text_canonical": "viral illness",
+  "cosine": 0.8526,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0072",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "up to date immunizations",
+  "text_canonical": "immunizations up to date",
+  "cosine": 0.9546,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0087",
+  "type": "PROCEDURE",
+  "text_original": "kidney function tests",
+  "text_canonical": "kidney function test",
+  "cosine": 0.976,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0094",
+  "type": "SYMPTOM",
+  "text_original": "absent calf pain",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.8511,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0100",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of lung cancer",
+  "text_canonical": "family history lung cancer",
+  "cosine": 0.9782,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0106",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "acid reflux",
+  "text_canonical": "reflux",
+  "cosine": 0.8906,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0110",
+  "type": "SYMPTOM",
+  "text_original": "loss of appetite",
+  "text_canonical": "decreased appetite",
+  "cosine": 0.9044,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0116",
+  "type": "SYMPTOM",
+  "text_original": "green-yellow sputum",
+  "text_canonical": "green sputum",
+  "cosine": 0.8818,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0135",
+  "type": "SYMPTOM",
+  "text_original": "absent taste/smell",
+  "text_canonical": "absent loss of taste/smell",
+  "cosine": 0.9049,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "A",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0138",
+  "type": "LAB_RESULT",
+  "text_original": "temperature 37.4\u00b0c",
+  "text_canonical": "temperature 37.4 c",
+  "cosine": 0.9694,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0153",
+  "type": "SYMPTOM",
+  "text_original": "greenish sputum",
+  "text_canonical": "green sputum",
+  "cosine": 0.9302,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0165",
+  "type": "SYMPTOM",
+  "text_original": "chest pain (right side)",
+  "text_canonical": "chest pain",
+  "cosine": 0.8575,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "B",
+   "claude": "B",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0170",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "family history of heart disease",
+  "text_canonical": "family history heart attack",
+  "cosine": 0.889,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "B",
+   "claude": "C",
+   "gemini": "B",
+   "grok": "B"
+  },
+  "majority": "B",
+  "majority_leave_one_out": "B",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0173",
+  "type": "MEDICAL_HISTORY",
+  "text_original": "asthma (absent)",
+  "text_canonical": "absent asthma",
+  "cosine": 0.8805,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0174",
+  "type": "SYMPTOM",
+  "text_original": "absent pain elsewhere",
+  "text_canonical": "absent joint pain",
+  "cosine": 0.8572,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "A",
+   "claude": "A",
+   "gemini": "B",
+   "grok": "A"
+  },
+  "majority": "A",
+  "majority_leave_one_out": "A",
+  "wrong": true,
+  "wrong_loo": true
+ },
+ {
+  "node_id": "E_0181",
+  "type": "TREATMENT",
+  "text_original": "multivitamins",
+  "text_canonical": "multivitamin",
+  "cosine": 0.9668,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0182",
+  "type": "TREATMENT",
+  "text_original": "self-isolation",
+  "text_canonical": "isolation",
+  "cosine": 0.937,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "B"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ },
+ {
+  "node_id": "E_0197",
+  "type": "TREATMENT",
+  "text_original": "antibiotics (prophylactic)",
+  "text_canonical": "prophylactic antibiotics",
+  "cosine": 0.8748,
+  "arm": "qwen3-14b",
+  "votes": {
+   "gpt": "D",
+   "claude": "D",
+   "gemini": "D",
+   "grok": "D"
+  },
+  "majority": "D",
+  "majority_leave_one_out": "D",
+  "wrong": false,
+  "wrong_loo": false
+ }
+]

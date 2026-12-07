@@ -1,0 +1,3002 @@
+[
+  {
+    "seq": 1,
+    "condition": "LCGT",
+    "res_id": "RES0205",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "Gets reflux + anxiety, mentions avoiding acidic foods, ok. Misses the headline though: pt is on no current prescribed meds. Calling 'medication for anxiety' a current tx is wrong, that was stopped 2-3 yrs ago.",
+        "completeness": "Skips most of the gold list. No mention of: no current rx, anxiety med d/c'd, no reflux pharmacotx, hay fever tx unaddressed, no cough med rx'd, and the bottom line of zero meds across all conditions.",
+        "faithfulness": "Some claims are in transcript. The 'knowledge graph' framing isn't, and it keeps using it to scaffold tx claims. Anxiety med line is technically defensible if read as historical but the answer doesn't make that clear.",
+        "relevance": "Sort of on topic for reflux/anxiety meds, drifts into PPE/COVID workplace stuff that nobody asked about. Doesn't really land on the actual question."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 3
+      },
+      "average_score": 2.75,
+      "summary": "Catches a sliver of the med picture, misses that pt is on nothing currently."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 3
+    },
+    "note": "Catches a sliver of the med picture, misses that pt is on nothing currently."
+  },
+  {
+    "seq": 2,
+    "condition": "team6_orig",
+    "res_id": "RES0216",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "Lands the main idea: asthma flare, exertional chest tightness/dyspnea in known asthmatic. Pretty solid. Small slips, says pt stopped asthma med when really she just skipped the evening dose and had no rescue inhaler. Also leans on phys exam confirming dx more than the rescue puffer trial does.",
+        "completeness": "Hits asthma hx, exertional tightness, can't take a full breath, med context. Doesn't get to the no-new-trigger piece, the 'felt different but maybe related' patient line, lack of cardiac red flags lowering alternatives, or the rescue puffer therapeutic trial.",
+        "faithfulness": "Mostly grounded. The knowledge graph reference and the 'stopped med' framing aren't supported. D-34 citation for asthma dx is sloppy, that came from pt hx directly.",
+        "relevance": "On point, addresses sx + hx + reasoning toward asthma flare as top ddx. Throat-location detail and KG framing are minor distractions, doesn't really pull off-topic."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 4
+      },
+      "average_score": 3.75,
+      "summary": "Gets the asthma-flare reasoning right but med details are off and a few key supporting points are missing."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 4
+    },
+    "note": "Gets the asthma-flare reasoning right but med details are off and a few key supporting points are missing."
+  },
+  {
+    "seq": 3,
+    "condition": "team6_orig",
+    "res_id": "RES0210",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "Timeline is messy. Misses Friday raspy cough onset, puts cough progression on Wed wrongly, and walks back the yellow sputum that the pt clearly described. Chills aren't dated to the right window either. Does get Sun blood-tinged sputum + Mon fever right, partial credit for R-sided pleuritic pain.",
+        "completeness": "Catches Sunday sputum/red spots, Mon fever, some Wed sx. Skips: resolved runny nose ~1 wk prior, Fri raspy cough, Sun cough worsening, continued blood-tinged sputum Mon, correct Tue-Wed chills, and the full Wed picture.",
+        "faithfulness": "Inferring chills from Tylenol via a 'knowledge graph link' is invented, transcript doesn't say that. Also misrepresents the yellow sputum, the pt literally called it custard-like.",
+        "relevance": "Structured as a timeline, which is what was asked. Off-dating + the hallucinated KG bit chip away at it but it's still trying to do the right task."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.75,
+      "summary": "Right shape for the answer, wrong dates and missing chunks plus some made-up KG reasoning."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "Right shape for the answer, wrong dates and missing chunks plus some made-up KG reasoning."
+  },
+  {
+    "seq": 4,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0206",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "Solid. Phys exam, vitals, chest auscult, COVID swab, labs, attending consult, dispo decision are all there and match. Tiny stuff: says labs will 'confirm infection' which is overreach, and lists phys exam as a dispo criterion when gold leans on labs + vitals.",
+        "completeness": "Most major plan elements are covered: exam, tests, consult, admit vs d/c criteria. Doesn't break out temp under vitals, doesn't note that the unnamed labs beyond COVID aren't specified, and the COPD-flare-likely-from-infection impression is only implicit. Pretty thorough overall.",
+        "faithfulness": "Most claims tie back to D-43. The 'labs will confirm infection' line and the KG reference aren't in the transcript. Phys exam as dispo criterion isn't really supported either.",
+        "relevance": "Directly answers the question, stays on the doc's end-of-visit plan. KG mention is the only off-topic bit and it's brief."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 5,
+        "faithfulness": 3,
+        "relevance": 5
+      },
+      "average_score": 4.5,
+      "summary": "Strong on the plan, just a couple of overstated/unsupported lines around labs and the KG."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 5,
+      "faithfulness": 3,
+      "relevance": 5
+    },
+    "note": "Strong on the plan, just a couple of overstated/unsupported lines around labs and the KG."
+  },
+  {
+    "seq": 5,
+    "condition": "team6_orig",
+    "res_id": "RES0217",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "Gets the current statin and proposed prophylactic abx for Lyme risk. KG reference is unsupported, misattributes part of the abx quote to [D-5], and overstates that the tick was confirmed as a deer tick rather than just identified to species.",
+        "completeness": "Hits the two big-ticket items (statin + prophylactic abx) and not much else. Skips: statin name unknown, NKDA, prior abx after earlier bullseye rash, no specific abx/dose/duration, MD consult before finalizing, environmental insecticide suggestion. Thin.",
+        "faithfulness": "Most clinical claims are in the transcript. KG content isn't. Tick-id-confirms-deer-tick framing is stronger than what was actually said.",
+        "relevance": "On topic for meds/tx from the visit. KG aside is a bit irrelevant and the answer doesn't fully wrap around the question, drifts a touch."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 2,
+        "faithfulness": 3,
+        "relevance": 2
+      },
+      "average_score": 2.5,
+      "summary": "Statin + abx are right, lots of treatment context missing, plus the KG stuff again."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 2,
+      "faithfulness": 3,
+      "relevance": 2
+    },
+    "note": "Statin + abx are right, lots of treatment context missing, plus the KG stuff again."
+  },
+  {
+    "seq": 6,
+    "condition": "LCGT",
+    "res_id": "RES0215",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "4-5 day onset and the activity-related fluctuating pattern are right. Misses the playing-tag trigger, says the cough started concurrently which it didn't, and falsely claims no nocturnal episode was mentioned.",
+        "completeness": "Only partial timeline. Skips initial trigger, earliest deep-breath difficulty, delayed nonproductive cough, the single nighttime wheeze episode w/ trouble falling asleep, and the pertinent negatives.",
+        "faithfulness": "Denying the nocturnal episode is just wrong, transcript has it. Knowledge graph reference also invented. A handful of cited claims are fine but the contradictions hurt a lot.",
+        "relevance": "Tries to do the temporal progression task and stays mostly on topic, but mishandling the requested elements drags it down. Still trying to answer the asked question though."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 1,
+        "relevance": 1
+      },
+      "average_score": 1.5,
+      "summary": "Misses the trigger, gets cough timing wrong, denies the nocturnal episode that's clearly in the transcript."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 1,
+      "relevance": 1
+    },
+    "note": "Misses the trigger, gets cough timing wrong, denies the nocturnal episode that's clearly in the transcript."
+  },
+  {
+    "seq": 7,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0215",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "Reaches asthma broadly, ok, but misses the more specific pediatric asthma w/ EIB call. Then says the transcript doesn't list activity, cold weather, or spontaneous resolution, which is just wrong, all three are right there in the dialog and central to the dx.",
+        "completeness": "Tiny slice of the supporting evidence: wheeze, cough, SOB, seasonal allergies. Missing the exercise trigger, recurrent activity-related pattern, resolution w/ rest, cold-weather worsening, multiple settings, the nocturnal episode, and infectious negatives.",
+        "faithfulness": "Sx + allergies are grounded. Claiming the triggers and spontaneous resolution aren't in the transcript directly contradicts multiple turns. That kills faithfulness even with some accurate citations.",
+        "relevance": "Focused on respiratory dx and findings, addresses the asked question. Doesn't fully reason through it and waves off transcript features it should have used. Still on topic though."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 1,
+        "relevance": 3
+      },
+      "average_score": 2.0,
+      "summary": "Lands asthma in broad strokes but undersupports it and denies transcript content that's clearly there."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 1,
+      "relevance": 3
+    },
+    "note": "Lands asthma in broad strokes but undersupports it and denies transcript content that's clearly there."
+  },
+  {
+    "seq": 8,
+    "condition": "team6_orig",
+    "res_id": "RES0208",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "Big factual miss: claims the transcript didn't document denials of CP, palpitations, runny nose, or nausea, when all four were directly asked and negated. Some of the clinical implications it mentions about absent CP/palps/runny nose are reasonable but the opening contradiction undermines it.",
+        "completeness": "Decent partial coverage. Misses vision/hearing changes, vomiting, abd pain, urinary sx, numbness/tingling. Differential discussion is incomplete, doesn't fully tie the negatives to COVID vs cardiac vs GI vs cold-like vs neuro causes. Still gets more than nothing on the implications side.",
+        "faithfulness": "Several lines unfaithful, especially the assertion that the denials weren't explicitly confirmed. Some downstream discussion is clinically plausible and partly grounded but the misrepresentation of transcript evidence is a real problem.",
+        "relevance": "On topic, addresses respiratory infection / COVID and some ddx reasoning. Stays relevant to the question even if it doesn't accurately answer which sx were asked + denied. Decent enough on topic-fit."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 5
+      },
+      "average_score": 3.0,
+      "summary": "Falsely denies documented pertinent negatives but does engage with the diagnostic implications somewhat."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 5
+    },
+    "note": "Falsely denies documented pertinent negatives but does engage with the diagnostic implications somewhat."
+  },
+  {
+    "seq": 9,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0199",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "Wrong on a lot. Says cough type, diarrhea frequency, vomit count, and headache severity weren't documented when all four are explicitly in the transcript. Misses several other resp + GI positives and negatives. Bumping a hair because it does at least name the right symptom categories.",
+        "completeness": "Almost none of the gold detail makes it in. Dry cough, no sputum/blood, diarrhea 5-6x/day, two vomit episodes, food contents, no blood, HA 7/10, related negatives, all denied or omitted.",
+        "faithfulness": "Poorly grounded, contradicts the transcript by claiming reported details were absent. Drops in 'Knowledge Graph Information' that isn't part of the source.",
+        "relevance": "Tries to address the requested sx categories which is the right framing. The COVID/KG tangent isn't great but the overall topic-fit to a sx summary task is fine, mostly answers the right question even if the answers themselves are wrong."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 2,
+        "relevance": 5
+      },
+      "average_score": 2.5,
+      "summary": "Right topic but denies clearly documented sx detail and adds invented KG content."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 2,
+      "relevance": 5
+    },
+    "note": "Right topic but denies clearly documented sx detail and adds invented KG content."
+  },
+  {
+    "seq": 10,
+    "condition": "team6_orig",
+    "res_id": "RES0211",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "Misses the doc's actual D-58 recap and wrongly says Jessica's goal isn't there, P-60 has her literally asking whether she needs medicine. Partial credit for headache, scratchy throat is mentioned but wasn't part of the doc's end-of-visit recap.",
+        "completeness": "Misses a lot but does touch on a couple of the sx anchors. Skips the 3-4 day dry cough, fever, no sputum, no asthma, med status, brother's recent cold, doc's framing of next steps, Jessica's medicine question, her wanting to rest. Some pieces present, most absent.",
+        "faithfulness": "A few sx details from P-1 are grounded. The KG reliance is invented, and saying the segment doesn't include Jessica's goal is just false. Real grounding problem.",
+        "relevance": "Tries to address findings + goal but pulls from the wrong segment of the transcript so it never quite lands the answer. Topic-fit is okay, execution is off."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.5,
+      "summary": "Mostly off-target on the doc's recap and Jessica's goal but does pick up scattered findings."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "Mostly off-target on the doc's recap and Jessica's goal but does pick up scattered findings."
+  },
+  {
+    "seq": 11,
+    "condition": "LCGT",
+    "res_id": "RES0215",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "gets the broad idea (ruling out infection vs allergy) but the framing is off. runny nose pulled into allergic rhinitis bucket when really it's URI/post-viral wheeze territory. rashes handled too vaguely. partial credit, 3 feels right.",
+        "completeness": "barely scratches the surface. no mention of sick contacts, travel, phlegm, pain, the kid looking otherwise well, or the prior-viral-no-abx thread. only the obvious symptoms make it in. a 1.",
+        "faithfulness": "some of it tracks w/ the transcript (wheeze, cough, sob, allergies). but invents '[DIAGNOSIS] chronic infection' placeholders and leans on a 'Knowledge Graph' that isn't in the prompt. mixed.",
+        "relevance": "on topic in the loose sense, but spends real estate on KG mappings and allergy framing instead of just listing what was ruled out and what the pt denied. ok-ish."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 1,
+        "faithfulness": 3,
+        "relevance": 3
+      },
+      "average_score": 2.5,
+      "summary": "kind of sees the differential but misses most of the actual screening details and pads w/ KG fluff."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 1,
+      "faithfulness": 3,
+      "relevance": 3
+    },
+    "note": "kind of sees the differential but misses most of the actual screening details and pads w/ KG fluff."
+  },
+  {
+    "seq": 12,
+    "condition": "LCGT",
+    "res_id": "RES0204",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "gets the asthma family hx link, the prior workup, and the lack of sob/wheeze on activity. slightly muddles who said what (mother vs pt) and overreaches w/ 'doesn't meet clinical criteria for asthma' which the transcript doesn't actually say.",
+        "completeness": "core thread is there but missing chunks: the doc explicitly bringing the mother in, the doc summarizing 'asthma in the family', and the dry nonproductive cough w/ clear rhinorrhea pieces that separate this episode from the familial pattern.",
+        "faithfulness": "mostly grounded. drops a 'knowledge graph' reference and frames things as formal clinical criteria which isn't in the source. minor stuff but it adds up.",
+        "relevance": "on the question, no wandering. clean."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.5,
+      "summary": "decent on the family-hx angle, just thin on the current-episode specifics that actually distinguish this kid."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "decent on the family-hx angle, just thin on the current-episode specifics that actually distinguish this kid."
+  },
+  {
+    "seq": 13,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0200",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "smoking + dad's lung CA link is there. but flat-out wrong saying smoking quantity isn't in the transcript (it's half a pack now, prior 1-2 packs). also undersells the COPD timeline as 'a couple years' when it was clarified ~5y. 3.",
+        "completeness": "misses a lot: current half-pack, prior heavier use, doc acknowledging cessation efforts/resources, ~10y chronic cough, COPD dx ~5y ago, healthy mom, no other recreational drugs. thin.",
+        "faithfulness": "leans on an external KG and contradicts the transcript on the smoking quantity bit. some family hx pieces are grounded. only partly faithful.",
+        "relevance": "addresses smoking/family hx/COPD as asked. small detour into the current exacerbation but ok."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.5,
+      "summary": "broad-strokes right on smoking-COPD but contradicts the transcript on the actual numbers."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "broad-strokes right on smoking-COPD but contradicts the transcript on the actual numbers."
+  },
+  {
+    "seq": 14,
+    "condition": "LCGT",
+    "res_id": "RES0217",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "what's there is correct: no headache, no bullseye/target, tick species ID. tight on what it covers.",
+        "completeness": "huge gaps. no joint pain, no fever/systemic sx, pt feels well, no other bites, the physical exam, Lyme serology/titers, MD consult. only a sliver of the gold.",
+        "faithfulness": "claims included are supported. the bullseye denial would be cleaner from the explicit 'no larger circle rash' line later. answer also looks truncated.",
+        "relevance": "stays on Lyme features and testing, on point even when sparse."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 1,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.0,
+      "summary": "accurate for what it says but cuts off before covering most of the screening and workup."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 1,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "accurate for what it says but cuts off before covering most of the screening and workup."
+  },
+  {
+    "seq": 15,
+    "condition": "medspaCy",
+    "res_id": "RES0206",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "lists the right exacerbation features (more cough/sputum, purulent, hemoptysis w/ coughing, dyspnea, COPD+infection impression). but flat wrong on fever, pt actually said they felt hot and would call it a fever.",
+        "completeness": "misses decreased exercise tolerance, possible fever, sinus pressure, mild HA, sick contact, the prior pattern of COPD flaring w/ illness, and the excluded triggers (dust/smoke, med nonadherence).",
+        "faithfulness": "symptom claims mostly grounded. but the 'KG says green-yellow sputum = blood' line is unsupported and the fever piece contradicts the transcript.",
+        "relevance": "addresses dual COPD+infection, just weakened by the omissions and the KG tangent."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 1,
+        "faithfulness": 4,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "broadly right on COPD+infection but botches the fever evidence and skips a lot of the infectious clues."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 1,
+      "faithfulness": 4,
+      "relevance": 4
+    },
+    "note": "broadly right on COPD+infection but botches the fever evidence and skips a lot of the infectious clues."
+  },
+  {
+    "seq": 16,
+    "condition": "team1_orig",
+    "res_id": "RES0200",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "gets sob, increased cough, no hemoptysis. but plain wrong saying sputum character isn't given (clear/white -> yellow is right there). also wrongly says no screening for orthopnea/PND/palpitations/fever-chills. multiple errors. 2.",
+        "completeness": "covers maybe a quarter of the relevant pos/neg sx. missing the sputum change, exertional dyspnea details, increased ventolin, chest discomfort, chills, most of the pertinent negatives. 2.",
+        "faithfulness": "denial section has unsupported and contradicted lines. weird citation linking palpitations to hemoptysis. some grounding but mostly shaky. 2.",
+        "relevance": "tries to answer the symptom recall, just gets the meat wrong."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.5,
+      "summary": "names a few sx but contradicts the transcript on what was actually asked and reported."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "names a few sx but contradicts the transcript on what was actually asked and reported."
+  },
+  {
+    "seq": 17,
+    "condition": "LCGT",
+    "res_id": "RES0209",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "spots the asthma cluster + bronchodilator increase. but the specifics are missing: dry cough, wheeze, chest tightness, the jump from q2wk to 5-6x/wk. and the 'no cough rules out infection' bit is just wrong. still, headline is right enough for a 4.",
+        "completeness": "misses the actual bronchodilator escalation numbers, the wheeze>BD frequency note, nighttime sx, exercise/cold triggers, and most of the infectious negatives. thin. 2.",
+        "faithfulness": "leans on a knowledge graph instead of the transcript, and the no-cough-rules-out-infection claim isn't supported. 2.",
+        "relevance": "topic-wise on track (asthma worsening vs infection), even if the support is weak. 4."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "right direction on asthma flare but skips the concrete escalation evidence and leans on KG over transcript."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "right direction on asthma flare but skips the concrete escalation evidence and leans on KG over transcript."
+  },
+  {
+    "seq": 18,
+    "condition": "medspaCy",
+    "res_id": "RES0205",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "plan is captured accurately: heart/lung auscultation, quick exam, supervisor consult, review, return w/ next steps. clean. 5.",
+        "completeness": "all the major pieces are there. nothing material missing. 5.",
+        "faithfulness": "every element traces to the transcript, esp the closing plan. 5.",
+        "relevance": "tightly scoped to the doc's end-of-visit plan. no drift."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 5.0,
+      "summary": "clean, accurate, on point. nothing to nitpick."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 5,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "clean, accurate, on point. nothing to nitpick."
+  },
+  {
+    "seq": 19,
+    "condition": "team1_orig",
+    "res_id": "RES0202",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "gets the triad (dry cough, fever ~100, possible taste change) and the doc's lean toward COVID/infection over asthma. small overreach treating taste change as confirmed and 101 as definitive when parent was hedging 100.1 vs 101. 3.",
+        "completeness": "covers the main reasoning + COVID swab/isolation + infection vs asthma. misses fatigue, decreased appetite, the acute 3-day worsening, broader viral framing. 4.",
+        "faithfulness": "mostly grounded. the KG citation isn't from the transcript, and temp/taste are slightly overstated. 4.",
+        "relevance": "directly on the symptom combo and how the doc used it. clean."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.0,
+      "summary": "mostly right and on topic, just slightly overstates temp/taste and misses some context."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "mostly right and on topic, just slightly overstates temp/taste and misses some context."
+  },
+  {
+    "seq": 20,
+    "condition": "team6_orig",
+    "res_id": "RES0198",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "wrong. the transcript does have the exposure source (nephew in daycare), the URI sx, and the T1DM hx. the answer just doesn't recognize any of it. 1.",
+        "completeness": "almost nothing from the gold makes it in: nephew/daycare exposure, nephew not currently sick, viral URI framing, dx age 7, insulin + endo, no explicit DM-infection risk talk. 3 only because it gestures at the topic.",
+        "faithfulness": "claims the relevant transcript evidence is missing, which is just false. 1.",
+        "relevance": "names the topic but punts instead of actually answering. 3."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 4,
+        "faithfulness": 1,
+        "relevance": 3
+      },
+      "average_score": 2.25,
+      "summary": "punts on the question by wrongly claiming the transcript doesn't have the evidence."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 4,
+      "faithfulness": 1,
+      "relevance": 3
+    },
+    "note": "punts on the question by wrongly claiming the transcript doesn't have the evidence."
+  },
+  {
+    "seq": 21,
+    "condition": "team6_orig",
+    "res_id": "RES0206",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "Mostly right on the COPD exacerbation picture and infectious clues. Yeah the green-yellow sputum interpretation is a bit off (it's more an infection signal than a COPD-vs-not signal) but otherwise the core read tracks with gold. Bumping up because the main dx reasoning is solid.",
+        "completeness": "Hits the cough, dyspnea, sputum, fever, sick contact, exertional drop. Misses sinus pressure, mild headache, the negative dust/smoke triggers, inhaler adherence, and the lack of objective findings. Solid middle.",
+        "faithfulness": "Symptom claims map to transcript ok. The Knowledge Graph references keep showing up though and aren't backed by the transcript itself, that drags it down a bit.",
+        "relevance": "Stays on topic the whole way through, infection plus exacerbation, no real tangents."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 4
+      },
+      "average_score": 3.5,
+      "summary": "decent grasp of the exacerbation w/ infection picture, sputum interpretation is the weak link."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 4
+    },
+    "note": "decent grasp of the exacerbation w/ infection picture, sputum interpretation is the weak link."
+  },
+  {
+    "seq": 22,
+    "condition": "team6_orig",
+    "res_id": "RES0205",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "Plan is captured (heart/lung exam, supervisor consult, return to discuss). Doesn't quite nail the framing about no dx or meds being given, so I knocked one off the top.",
+        "completeness": "Gets the end-of-visit plan but skips the early foreshadowing, pt agreement, and the explicit 'no dx yet' piece. A bit thin but covers the core.",
+        "faithfulness": "All grounded in D-37, no hallucinations I can find. Clean.",
+        "relevance": "Focused, on point about plan and process."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "faithfulness": 5,
+        "relevance": 4
+      },
+      "average_score": 4.25,
+      "summary": "solid capture of the plan, minor stuff missed around the framing/agreement."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 4,
+      "faithfulness": 5,
+      "relevance": 4
+    },
+    "note": "solid capture of the plan, minor stuff missed around the framing/agreement."
+  },
+  {
+    "seq": 23,
+    "condition": "team1_orig",
+    "res_id": "RES0217",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "Outdoor exposure, >72h attachment, prior bullseye hx, prophylaxis despite no current rash, all there. Drops the geographic/Ontario Lyme map piece which was a big driver of the doc's reasoning.",
+        "completeness": "Covers exposure, duration, prior hx. Misses Strathroy/creek detail, the Ontario Lyme map, pt's uncertainty about source, that local ticks could carry Lyme, and sending the tick to lab.",
+        "faithfulness": "Mostly grounded but the prior bullseye attribution is loose and the geographic risk gets generalized away from what's in transcript.",
+        "relevance": "Directly on the prophylaxis question."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 3.25,
+      "summary": "right on the main prophylaxis rationale, geographic Lyme reasoning gets glossed over."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "right on the main prophylaxis rationale, geographic Lyme reasoning gets glossed over."
+  },
+  {
+    "seq": 24,
+    "condition": "medspaCy",
+    "res_id": "RES0212",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "Chronic cough, productive green sputum, nocturnal cough, fatigue, exercise impact, all there. Timing is muddled and treats smoking/allergy notes as symptom denials which isn't quite what the gold says.",
+        "completeness": "Big gaps on denied items: night sweats, weight loss, n/v, stiff neck, hemoptysis, denied sick contacts at class/community/home. Also drops the subjective 'hot at night' fever and chest discomfort only with cough.",
+        "faithfulness": "Some citations are loose or misleading, environmental trigger framing isn't faithful to the cited bit. Middling.",
+        "relevance": "Partly on topic but drifts into smoking/allergy framing while leaving symptom denials on the table."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 2,
+        "faithfulness": 3,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "captures basic respiratory features but skips most of the explicit denials and misframes some content."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 2,
+      "faithfulness": 3,
+      "relevance": 4
+    },
+    "note": "captures basic respiratory features but skips most of the explicit denials and misframes some content."
+  },
+  {
+    "seq": 25,
+    "condition": "team6_orig",
+    "res_id": "RES0203",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "Hiking is identified as the possible exposure but it's overstated as a direct cause of COVID rather than a 'maybe' exposure. Misses the strangers-brushed-by detail which was the actual key. Pretty wrong on the framing.",
+        "completeness": "Drops the high school online context, mostly stayed home, hiked w/ partner ~2 wks ago about half hour away, denied known sick contacts, couldn't ID other source. Household and immunization context also missing.",
+        "faithfulness": "Direct causal language about COVID isn't supported by the transcript. Swab recommendation is grounded but the causal explanation is essentially fabricated.",
+        "relevance": "Touches exposure and COVID but too vague and missing the actual close-contact piece, so partially off-target."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 1,
+        "relevance": 3
+      },
+      "average_score": 1.75,
+      "summary": "misses the 'people brushed by us' detail and overcommits to a causal hiking-COVID link not in the transcript."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 1,
+      "relevance": 3
+    },
+    "note": "misses the 'people brushed by us' detail and overcommits to a causal hiking-COVID link not in the transcript."
+  },
+  {
+    "seq": 26,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0209",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "Loss of taste/smell, fever, nausea, COVID swab plan are right. Chest pain in the infectious rule-out is wrong, and pollen as exposure hx is a misread. Misses actual sick contacts/travel screening.",
+        "completeness": "Skips recent colds, vomiting, abd pain, dry nonproductive cough, sick contacts, recent travel. COVID swab is in there but most of the screening is gone.",
+        "faithfulness": "Some grounded statements but the KG framing and pollen-as-infectious-exposure are not faithful to what's actually in transcript.",
+        "relevance": "Tries to address infection rule-out but a lot of it lands off-target."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.5,
+      "summary": "covid swab is in but the infectious screening is largely absent and pollen replaces sick-contact/travel hx."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "covid swab is in but the infectious screening is largely absent and pollen replaces sick-contact/travel hx."
+  },
+  {
+    "seq": 27,
+    "condition": "team6_orig",
+    "res_id": "RES0200",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "Acute worsening (cough last week, SOB last few days) is right, but it claims the transcript lacks chronic cough start date and sputum color change which contradicts what's actually said. Also uses the initial 'couple years ago' COPD line instead of the clarified 5-year hx.",
+        "completeness": "Misses ~10y chronic cough, 5y COPD dx, baseline intermittent dyspnea on puffers, clear/white to yellow sputum shift, recent chills. Quite a bit gone.",
+        "faithfulness": "Several timeline claims directly contradict P-3 and P-6. Acute pieces are ok but framing absent info as missing is not faithful.",
+        "relevance": "Stays on the timeline question even though it gets a lot of it wrong."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 1,
+        "relevance": 4
+      },
+      "average_score": 2.0,
+      "summary": "acute timeline ok, chronic + COPD + sputum timeline contradicted or skipped."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 1,
+      "relevance": 4
+    },
+    "note": "acute timeline ok, chronic + COPD + sputum timeline contradicted or skipped."
+  },
+  {
+    "seq": 28,
+    "condition": "team6_orig",
+    "res_id": "RES0206",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "COVID rule-out, swab order, sick friend during outdoor dog walk, all correct. Covers the headline cleanly but doesn't dig into the ambiguity around whether the friend was tested.",
+        "completeness": "Gets the main pieces. Drops the uncertainty about friend's testing, additional negative COVID screening Qs, denied travel.",
+        "faithfulness": "Anchored to D-43 and P-20. The KG aside is unnecessary but doesn't really change anything material.",
+        "relevance": "On point, condition + test + social-contact rationale."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "headline correct, missing some of the surrounding screening and uncertainty context."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "headline correct, missing some of the surrounding screening and uncertainty context."
+  },
+  {
+    "seq": 29,
+    "condition": "team1_orig",
+    "res_id": "RES0206",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "Physical exam, vitals, chest auscultation, COVID swab, attending consult, admission/discharge decision based on labs+vitals, all in there. Slight overspec on 'blood work' but the plan is captured well.",
+        "completeness": "Pretty thorough, covers nearly everything. Misses preliminary impression of COPD exacerbation triggered by infection, earlier temp check context, and pt agreement.",
+        "faithfulness": "Mostly grounded in D-43. 'Blood work' and 'overall clinical status' are mild extrapolations but not really wrong.",
+        "relevance": "Directly focused on exam, tests, consult, dispo decision."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "relevance": 4
+      },
+      "average_score": 4.75,
+      "summary": "very full read of the end-of-visit plan, only minor extras and small omissions."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 5,
+      "faithfulness": 5,
+      "relevance": 4
+    },
+    "note": "very full read of the end-of-visit plan, only minor extras and small omissions."
+  },
+  {
+    "seq": 30,
+    "condition": "team1_orig",
+    "res_id": "RES0215",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "OTC Reactine and no Rx meds, both right. The albuterol-ordered claim isn't in the transcript at all and clashes w/ the gold's point that no tx was given for the resp episodes.",
+        "completeness": "Hits OTC allergy med and no Rx. Skips that wheezy episodes resolve on their own w/ rest, mom gives nothing for them, no regular meds, recent viral infections didn't need abx.",
+        "faithfulness": "Reactine/no-Rx pieces are faithful. Albuterol is hallucinated. KG/hay-fever framing is also unnecessary for a transcript-grounded eval.",
+        "relevance": "Mostly relevant, the albuterol distracts from a clean tx inventory."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "otc piece is fine, albuterol is invented and a few tx-hx details are missing."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "otc piece is fine, albuterol is invented and a few tx-hx details are missing."
+  },
+  {
+    "seq": 31,
+    "condition": "medspaCy",
+    "res_id": "RES0202",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "wrong on the denial section. mom did directly deny wheezing, sore throat, chest pain, chills, GI sx in the Q&A part. answer treats those as 'not explicitly denied' which is the opposite of the transcript. headline pos sx (cough, fever, fatigue) ok but the denials piece is the bigger ask and it's flipped.",
+        "completeness": "missed a lot. no decreased appetite, no possible taste loss, runny nose, the uncertain SOB, and basically the whole pertinent neg checklist (bowel, urinary, neuro, rash, vision/hearing). pos and neg coverage both thin.",
+        "faithfulness": "leans on absence-from-initial-report instead of the actual denial Q&A so several claims aren't really sourced. nothing wildly fabricated but the framing is off.",
+        "relevance": "stayed on topic for sx + denials at least, structure is right. content is the problem not the focus."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.25,
+      "summary": "gets a few sx but flips the denial section which was the main thing asked."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "gets a few sx but flips the denial section which was the main thing asked."
+  },
+  {
+    "seq": 32,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0199",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "all the plan elements line up w/ gold: swab, 14d isolation, contact tracing if +, hydration, nutrition, sleep, tylenol for fever, tylenol/NSAIDs for aches. 'anseads' typo is just transcript wording, not a real error.",
+        "completeness": "covers most of it but skips the 24-48h result turnaround, doc's note that a neg test could still be another viral illness, and that no rx beyond supportive care was given. middling coverage.",
+        "faithfulness": "all grounded in D-52, no extra mgmt steps invented.",
+        "relevance": "directly hits the test, isolation, contact tracing condition, supportive care."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 2,
+        "faithfulness": 5,
+        "relevance": 4
+      },
+      "average_score": 4.0,
+      "summary": "accurate and on-point, just leaves out a few plan details."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 2,
+      "faithfulness": 5,
+      "relevance": 4
+    },
+    "note": "accurate and on-point, just leaves out a few plan details."
+  },
+  {
+    "seq": 33,
+    "condition": "team1_orig",
+    "res_id": "RES0205",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "gets the core stuff right: COVID as the dx investigated, hospital occupational risk, persistent cough/flu-like sx, neg result. citation for the 'coworkers scared' bit is misplaced and timing/specific sx detail is thin.",
+        "completeness": "main dx + neg result is there but misses sore throat and runny nose as specific flu-like sx, the test-at-symptom-onset ~2wk ago, and pt staying home awaiting resolution.",
+        "faithfulness": "mostly grounded. the knowledge graph mention and the 'hospital worker can cause viral illness' framing pull in outside material. one misplaced cite.",
+        "relevance": "stays on dx, evidence, testing result. on topic."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 4,
+        "relevance": 4
+      },
+      "average_score": 3.25,
+      "summary": "core COVID workup and neg test are right, timeline + a few evidence pieces missing."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 4,
+      "relevance": 4
+    },
+    "note": "core COVID workup and neg test are right, timeline + a few evidence pieces missing."
+  },
+  {
+    "seq": 34,
+    "condition": "team1_orig",
+    "res_id": "RES0205",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "2wk cough, whitish-clear mucus first 4-5d, transition to dry, persistence are there. imprecise on initial flu-like sx duration and doesn't really nail the unchanged intensity/frequency. enough errors to drop it.",
+        "completeness": "missing a lot: sore throat 2-3d, runny nose etc resolving by 3-4d, stable intensity, ~3-4x/hr frequency, spontaneous triggers, no fever, chest soreness, neg COVID + home isolation context.",
+        "faithfulness": "the included details are sourced. claim that pt expressed concern abt intensity/frequency is more inferential than supported but not a major fab.",
+        "relevance": "addresses sx progression broadly but doesn't cover the requested intensity/frequency change angle, which was a core ask."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 4,
+        "relevance": 2
+      },
+      "average_score": 2.25,
+      "summary": "broad cough transition is captured but most of the requested timeline and pattern detail is missing."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 4,
+      "relevance": 2
+    },
+    "note": "broad cough transition is captured but most of the requested timeline and pattern detail is missing."
+  },
+  {
+    "seq": 35,
+    "condition": "medspaCy",
+    "res_id": "RES0206",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "whiffs the central inhaler question. pt clearly says daily maintenance + rescue ~q2wk in [P-26], answer says info isn't in transcript. HTN lifestyle reasoning is fine.",
+        "completeness": "no inhaler frequencies, no home O2, no smoking cessation, no weight loss/walking, no allergies. only really gets the BP-lifestyle piece.",
+        "faithfulness": "'transcript shifts to thermometer' framing is a misread, flat denial of inhaler info contradicts P-26. lifestyle quotes at least sourced.",
+        "relevance": "organized along the question's sub-parts so still on-topic even when wrong."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.5,
+      "summary": "gets BP rationale, fumbles inhaler inventory which was the main ask."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "gets BP rationale, fumbles inhaler inventory which was the main ask."
+  },
+  {
+    "seq": 36,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0201",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "calls out sore throat, fatigue, muscle aches, reduced taste, and the doc's COVID reasoning. then says pt reported loss of smell when pt explicitly said taste was reduced but smell was NOT lost. also drops the worsening SOB which was central to the presentation.",
+        "completeness": "missing constant worsening difficulty breathing starting day prior, taste timing/persistence, limited grocery/bank outings as exposure, no known sick contacts, no recent travel, immunizations up to date. taste-without-smell is wrong rather than incomplete.",
+        "faithfulness": "loss of smell claim is unfaithful to P-19. knowledge graph rationale brings in unsupported material. other sx claims mostly grounded.",
+        "relevance": "addresses the COVID reasoning ask in shape but with the sensory error and missing SOB, only partly answers what was actually asked. drifts a bit from the central question."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.5,
+      "summary": "general COVID reasoning is there but the reduced-taste-not-smell finding is misstated and SOB missed."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "general COVID reasoning is there but the reduced-taste-not-smell finding is misstated and SOB missed."
+  },
+  {
+    "seq": 37,
+    "condition": "team1_orig",
+    "res_id": "RES0215",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "links cold weather, recurrent viral infections, new carpets, exercise sx to airway reactivity ok. but says seasonal allergies aren't explicitly diagnosed and exercise-induced wheezing isn't explicitly mentioned, both of which are right there in the transcript. partial credit for the framing.",
+        "completeness": "decent coverage of triggers. misses Reactine use as evidence of atopy, resolution w/ rest, no household smoke/pets/wood-burning, changed air filters, and the lack of a direct temporal link between new carpets and sx onset.",
+        "faithfulness": "leans on knowledge graph in places but most environmental and cold-weather details are sourced. two transcript-based claims are off (allergies, exercise).",
+        "relevance": "directly relevant to risk factors and wheezing/respiratory distress. on the right track even where evidence is missed."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 5,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.25,
+      "summary": "trigger-based interpretation is largely solid, just overlooks a couple explicit allergy and exercise details."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 5,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "trigger-based interpretation is largely solid, just overlooks a couple explicit allergy and exercise details."
+  },
+  {
+    "seq": 38,
+    "condition": "LCGT",
+    "res_id": "RES0203",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "listed sx are basically factual. oversimplifies taste loss as just 'lost' rather than partial, doesn't note that both smell and taste were partial deficits. chest pain denial is true but tangential to what was asked. mostly correct.",
+        "completeness": "misses most of the detail: smell wasn't fully gone (only very bad odors detected), taste limited to very salty foods (couldn't taste a banana), both deficits consistent x2d, cough started same time, nonproductive, no sputum/blood, consistent, no triggers. degree info just isn't there.",
+        "faithfulness": "what's included is supported including the chest pain denial. nothing major fabricated, just leaves out the degree characterization.",
+        "relevance": "mostly on the requested sensory + respiratory sx. chest pain bullet is a minor irrelevant add and degree is underdone."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 2,
+        "faithfulness": 3,
+        "relevance": 5
+      },
+      "average_score": 3.5,
+      "summary": "names the main sx but doesn't give the degree/perception detail asked for."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 2,
+      "faithfulness": 3,
+      "relevance": 5
+    },
+    "note": "names the main sx but doesn't give the degree/perception detail asked for."
+  },
+  {
+    "seq": 39,
+    "condition": "team6_orig",
+    "res_id": "RES0202",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "asthma is the right answer for what would've been added. but the reason it cites (absence of wheezing) isn't what the doc actually said. doc excluded asthma from this workup bc the kid had fever, making infection more likely. wrong rationale.",
+        "completeness": "skips the doc's explicit conditional (cough or SOB w/o fever would've prompted asthma consideration), the fever measurements from mom, the infection conclusion, and the supporting facts that wheezing and clear SOB weren't endorsed.",
+        "faithfulness": "causal explanation isn't faithful to D-45. leans on knowledge graph reasoning instead of the doc's stated rationale. wheezing absence is supported elsewhere but isn't the cited reason.",
+        "relevance": "right question structure, right condition named, but the key clinical finding is wrong."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.5,
+      "summary": "asthma is right but the fever-based reasoning for excluding it is missed."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "asthma is right but the fever-based reasoning for excluding it is missed."
+  },
+  {
+    "seq": 40,
+    "condition": "medspaCy",
+    "res_id": "RES0210",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "weight loss -> malignancy/chronic infection and chemical exposure -> occupational lung dz / chemical pneumonitis is fine framing. then claims pt responses weren't provided which is wrong. also says travel and sick-contact inquiries were inferred from other questions when both were explicitly asked and answered in the transcript.",
+        "completeness": "doesn't actually use the pt responses: no weight loss, travel to Sarnia for work, no sick contacts, limited direct chemical exposure. so it never explains how the responses narrowed or kept the differential, which was the ask.",
+        "faithfulness": "poorly grounded. ignores the available transcript answers, leans on knowledge graph framing. several cites and 'inferred inquiries' don't match the actual dialogue.",
+        "relevance": "partly relevant for the screening intent piece, but skips the response-based narrowing portion entirely."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 1,
+        "faithfulness": 1,
+        "relevance": 3
+      },
+      "average_score": 2.0,
+      "summary": "general differential intent is ok but answer wrongly says pt responses are missing and never narrows."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 1,
+      "faithfulness": 1,
+      "relevance": 3
+    },
+    "note": "general differential intent is ok but answer wrongly says pt responses are missing and never narrows."
+  },
+  {
+    "seq": 41,
+    "condition": "LCGT",
+    "res_id": "RES0206",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "totally wrong. claims the transcript wasn't available when D-43 has the whole plan laid out. exam, vitals, COVID swab, labs, attending consult, dispo criteria, all there and ignored.",
+        "completeness": "zero of the plan elements covered. no exam, no tests, no consult, no admit/dc criteria. nothing.",
+        "faithfulness": "based on a false premise (no transcript) when the transcript is right there. can't be faithful to a source you pretend doesn't exist.",
+        "relevance": "meta refusal instead of an answer. doesn't address the clinical question at all."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "faithfulness": 1,
+        "relevance": 1
+      },
+      "average_score": 1.0,
+      "summary": "complete miss, the model hallucinated a missing transcript and bailed."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "faithfulness": 1,
+      "relevance": 1
+    },
+    "note": "complete miss, the model hallucinated a missing transcript and bailed."
+  },
+  {
+    "seq": 42,
+    "condition": "medspaCy",
+    "res_id": "RES0213",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "gets asthma right, then goes off the rails treating anxiety attack as the main rule-out. asthma evidence is anchored to the wrong pt response (pt actually denied childhood and current asthma directly).",
+        "completeness": "barely scratches the differential. no trauma/MSK, no cardiac/exertional angina, no infection or sick contacts, no primary dyspnea, no inherited arrhythmia screening. links between dx and the doc's targeted q's are mostly missing.",
+        "faithfulness": "some grounding ok but the anxiety-attack rule-out conclusion isn't supported and asthma cite is mismatched. throws in interpretive claims about acute tx that aren't in the source.",
+        "relevance": "partly relevant since it does talk about screened conditions, but wrong subset and shallow. doesn't really tackle the systematic rule-out the q is asking about."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 3,
+        "relevance": 3
+      },
+      "average_score": 2.25,
+      "summary": "one hit (asthma), most of the differential missed, and the cited evidence is sloppy."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 3,
+      "relevance": 3
+    },
+    "note": "one hit (asthma), most of the differential missed, and the cited evidence is sloppy."
+  },
+  {
+    "seq": 43,
+    "condition": "team6_orig",
+    "res_id": "RES0208",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "fever, cough, sore throat, myalgias - fine. but reads 'very cool' as a sensory change instead of catching loss of taste and diminished smell, which is the actual headline. weakness, decreased appetite, headaches underdone or missing.",
+        "completeness": "subset of symptom domains only. no taste/smell, no minimal dry cough detail, doesn't mention denial of runny nose/congestion, generalized weakness, appetite drop, or the stress-quality of the headaches. leans on doc's summary not the pt's own descriptions.",
+        "faithfulness": "interpreting 'very cool' as chills/sensory change isn't supported by the transcript. skipping the taste/smell stuff that's right there is a real grounding miss. some listed sx are in the transcript but the headline is wrong.",
+        "relevance": "stays organized around the symptom-list question, no tangents, directly on what was asked even if the content is incomplete."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 5
+      },
+      "average_score": 3.0,
+      "summary": "ok skeleton, missed taste/smell which was the key finding, and several qualifiers."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 5
+    },
+    "note": "ok skeleton, missed taste/smell which was the key finding, and several qualifiers."
+  },
+  {
+    "seq": 44,
+    "condition": "medspaCy",
+    "res_id": "RES0205",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "two-week onset, flu-like sx resolving over a few days, persistent dry cough - those are right. but says cough went dry around 2 wks when it actually went dry after 4-5 days. also skips the whitish-clear mucus.",
+        "completeness": "partial timeline. missing sore throat 2-3d, runny nose etc resolving by 3-4d, mucus 4-5d w/ whitish-clear color, stable freq 3-4 coughs/hr, spontaneous triggers, no fever, cough-related chest soreness. no mention of the negative COVID test at onset either.",
+        "faithfulness": "mostly grounded but the productive-to-dry timing is materially wrong. some distress framing about freq is less responsive than the actual freq numbers in the transcript.",
+        "relevance": "stays on the timeline question. just incomplete and partly wrong, so not fully useful."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 2,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.75,
+      "summary": "rough timeline w/ a key timing error on when the cough went dry, and a lot of detail missing."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 2,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "rough timeline w/ a key timing error on when the cough went dry, and a lot of detail missing."
+  },
+  {
+    "seq": 45,
+    "condition": "team1_orig",
+    "res_id": "RES0211",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "picks up severe allergic features (breathing trouble, facial swelling), but falsely says night sweats weren't screened (they were), and the facial swelling cite is wrong. misses direct asthma, family asthma, eczema, productive cough, rash, GI, joint pain screening.",
+        "completeness": "tiny fraction of the gold. most targeted conditions and Jessica's narrowing answers are absent.",
+        "faithfulness": "some grounded bits but the night-sweats false claim and the misattributed P-29 cite hurt. the viral etiology riff goes outside the requested rule-out inventory.",
+        "relevance": "only partly relevant. one slice of the targeted q's, and the dx speculation is a distraction from what was actually asked."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 3,
+        "relevance": 2
+      },
+      "average_score": 2.0,
+      "summary": "missed most of the screening and made up a false negative about night sweats."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 3,
+      "relevance": 2
+    },
+    "note": "missed most of the screening and made up a false negative about night sweats."
+  },
+  {
+    "seq": 46,
+    "condition": "team6_orig",
+    "res_id": "RES0212",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "right ballpark - infectious LRT process, bronchitis vs pna, and explains productive cough, green sputum, subjective fever. overplays green sputum as bacterial hallmark. and conflates feeling hot at night w/ true night sweats which the pt actually denied.",
+        "completeness": "addresses the three features and gives a plausible dx. but no nuance about this being on top of a 3-month chronic cough, and doesn't flag that green sputum alone isn't bacterial confirmation. also skips the caveat that no exam, imaging, vitals or labs were done to confirm.",
+        "faithfulness": "core sx are transcript-supported. references to a knowledge graph and the pus/dead-neutrophils riff aren't grounded. night-sweat framing contradicts the pt's denial of soaked sheets.",
+        "relevance": "directly answers the dx reasoning q and hits all three features. solid relevance even if overconfident clinically."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 4,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.25,
+      "summary": "directionally fine, oversells bacterial certainty, misses the chronicity nuance and the no-confirmation caveat."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 4,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "directionally fine, oversells bacterial certainty, misses the chronicity nuance and the no-confirmation caveat."
+  },
+  {
+    "seq": 47,
+    "condition": "team1_orig",
+    "res_id": "RES0216",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "nails it. cardiac ischemia is the lower-on-differential dx, and the doc's reasoning (tightness not pain, no exertional sob) is cited correctly. no factual contradictions.",
+        "completeness": "covers D-36 well. fully complete - even gets the cardiac red-flag negatives (denial of anxiety, sweating, doom).",
+        "faithfulness": "well grounded, citations support the points, lines up with the doc's final explanation and the pt's earlier descriptions.",
+        "relevance": "stays on the q, no tangents, focused and clinically useful."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 4,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.75,
+      "summary": "clean, accurate, focused - basically what you'd want."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 4,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "clean, accurate, focused - basically what you'd want."
+  },
+  {
+    "seq": 48,
+    "condition": "team1_orig",
+    "res_id": "RES0198",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "stuffy/runny nose x1wk is right. but says discharge character wasn't described when the pt clearly said mostly clear. several denied sx are listed w/ wrong cites or mashed together w/ other questions.",
+        "completeness": "misses the transition from initial stuffiness to mostly running, the clear discharge color, denial of post-nasal drip, denial of taste/smell loss, and a few other pertinent negatives. mild fatigue not mentioned either.",
+        "faithfulness": "some transcript-supported facts but the false claim about missing discharge character + multiple cite mismatches drag faithfulness down. some denials are real but pinned to the wrong turns.",
+        "relevance": "tries to address the nasal sx and denials. central errors keep it only partly useful."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 1,
+        "relevance": 2
+      },
+      "average_score": 1.5,
+      "summary": "got the basic complaint, missed the clear discharge and several pertinent negatives, citations sloppy."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 1,
+      "relevance": 2
+    },
+    "note": "got the basic complaint, missed the clear discharge and several pertinent negatives, citations sloppy."
+  },
+  {
+    "seq": 49,
+    "condition": "team6_orig",
+    "res_id": "RES0209",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "correctly IDs the asthma med as a bronchodilator puffer by inhalation. handles the controller-q ok too - the doc clearly asked about a daily med regardless of sx, and the answer reflects that even though no specific controller name is given.",
+        "completeness": "med + route are nailed. doesn't fully spell out that the bronchodilator is prn, that it's the only med, and that the pt has no daily controller. and skips the increased rescue use which the gold flags as clinically important.",
+        "faithfulness": "core claims well supported. bronchodilator and puffer details are right there in the transcript. knowledge graph mention is extraneous but doesn't really contradict anything.",
+        "relevance": "on topic throughout, no real tangents."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 3,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.5,
+      "summary": "solid on the bronchodilator and route, just under-specifies the prn-only pattern and the missed rescue-use uptick."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 3,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "solid on the bronchodilator and route, just under-specifies the prn-only pattern and the missed rescue-use uptick."
+  },
+  {
+    "seq": 50,
+    "condition": "medspaCy",
+    "res_id": "RES0208",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "lists fevers, fatigue, myalgias, sore throat, cough, and dyspnea from D-36 correctly. but groups dyspnea under the general infection bucket instead of the COVID-specific concern, and treats the 'sensation/very cool' phrasing as its own sx.",
+        "completeness": "most of the D-36 sx are there. doesn't really capture the gold's split (fevers/fatigue/myalgias = infection evidence; dyspnea + sore throat + cough = couldn't rule out COVID). also doesn't note that taste/smell changes were elicited earlier but not in the doc's D-36 assessment.",
+        "faithfulness": "drawn mostly from D-36 so well grounded. reading 'sensation' as a discrete dx marker is the weak spot.",
+        "relevance": "on the dx assessment + COVID rule-out rationale. just imperfect grouping."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 5,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 5.0,
+      "summary": "most of the right sx, blurs the infection-vs-COVID grouping the doc actually used."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 5,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "most of the right sx, blurs the infection-vs-COVID grouping the doc actually used."
+  },
+  {
+    "seq": 51,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0200",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "gets the cough, dyspnea, sputum color shift right. but flags fever as denied when pt only said didn't measure temp + felt chilly. also drops chest discomfort and chills from endorsed list. sloppy.",
+        "completeness": "hits the headline respiratory stuff, misses the exertional cough piece, chest discomfort w/ coughing fits, chills, the unmeasured fever nuance, and a chunk of the pertinent negatives. partial.",
+        "faithfulness": "mostly transcript-grounded. fever-denial statement isn't really supported, and the knowledge graph mention is filler that isn't part of evidence. the testing aside is real but tangential.",
+        "relevance": "stays on symptoms and denials. the dx-testing tangent at the end drifts a bit but not bad. main weakness is what's left out, not what's added."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 5,
+        "relevance": 4
+      },
+      "average_score": 4.0,
+      "summary": "decent on the big symptoms, misjudges fever and skips a lot of negatives plus chest discomfort."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 5,
+      "relevance": 4
+    },
+    "note": "decent on the big symptoms, misjudges fever and skips a lot of negatives plus chest discomfort."
+  },
+  {
+    "seq": 52,
+    "condition": "medspaCy",
+    "res_id": "RES0200",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "smoking + paternal lung CA + COPD framing is fine. but COPD duration left at 'a couple years' instead of the corrected 5y. no current pack count, no prior heavier use. that's the meat of the question.",
+        "completeness": "drops half-pack/day current, prior 1-2 ppd, the cessation/cut-down conversation, 10y chronic cough, no recreational drugs, healthy mom, only father in fhx. covers the broad arc, not the specifics asked for.",
+        "faithfulness": "leans on a knowledge graph that wasn't given, repeats the unclarified COPD timeline. smoking-COPD link claim is reasonable clinically but not as documented as the gold says.",
+        "relevance": "stays on smoking / fhx / COPD topic but burns space on the acute exacerbation rather than the risk-factor timeline asked."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.5,
+      "summary": "broad strokes ok but misses the quantitative smoking hx and uses the wrong COPD timeline."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "broad strokes ok but misses the quantitative smoking hx and uses the wrong COPD timeline."
+  },
+  {
+    "seq": 53,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0217",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "exam, tick-species testing, Lyme serology, prophylactic abx, MD consult, garden prevention, all there. the 'active or latent Lyme' and 'multidisciplinary review' phrasing is a stretch from what's actually in transcript.",
+        "completeness": "hits dx, tx, consult, and prevention. underweights Strathroy geographic risk, attending/trainee context, and the doc's tick-leg-waving description.",
+        "faithfulness": "well grounded with citations. the active/latent + multidisc framing is mildly interpretive but doesn't really distort the plan.",
+        "relevance": "directly answers the plan question and follows the question's structure. minimal padding."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.0,
+      "summary": "solid plan summary, a couple over-interpretive phrases and small omissions on geographic/supervision context."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "solid plan summary, a couple over-interpretive phrases and small omissions on geographic/supervision context."
+  },
+  {
+    "seq": 54,
+    "condition": "medspaCy",
+    "res_id": "RES0208",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "grandson daycare exposure + suspected infection, fine. but says travel and in-person client visits weren't explored, when both were explicitly raised and ruled out. that's a real error.",
+        "completeness": "covers grandson + suspected infection. completely misses the excluded travel + occupational pathways the question is literally asking about. by denying they exist, it drops half the answer.",
+        "faithfulness": "first half is grounded. second half contradicts the transcript outright. the knowledge graph references add noise that isn't evidence.",
+        "relevance": "structured around the two requested themes so topically it stays on track. content of the exposure-pathway part is just wrong, not off-topic."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.75,
+      "summary": "right on the grandson exposure but flatly wrong about travel/work being unexplored."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "right on the grandson exposure but flatly wrong about travel/work being unexplored."
+  },
+  {
+    "seq": 55,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0205",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "two-week course, flu-like start, early sore throat, residuals resolving, persistent dry cough, all consistent. no contradictions, just thin on temporal precision.",
+        "completeness": "missing whitish-clear mucus, 4-5 day mucus duration, dry-cough transition at day 4-5, stable intensity, ~3-4/hr frequency, spontaneous w/o triggers, no fever, cough-related chest soreness, neg COVID + isolation context. broad arc only.",
+        "faithfulness": "what is included is supported and cited. no real hallucinations, just under-detailed.",
+        "relevance": "on topic for symptom progression but doesn't actually address the intensity + frequency change the question asked for."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.5,
+      "summary": "faithful broad timeline, just light on the specific frequency, mucus, and residual-symptom details."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 4,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "faithful broad timeline, just light on the specific frequency, mucus, and residual-symptom details."
+  },
+  {
+    "seq": 56,
+    "condition": "medspaCy",
+    "res_id": "RES0204",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "asthma considered + ruled out, grandparent fhx, prior workup, no SOB or wheeze even on exertion, all correct. the chills tangent is irrelevant to ruling out asthma but not contradictory.",
+        "completeness": "fhx, prior workup, exercise-related absence of SOB/wheeze all in. misses that pt was otherwise healthy and had never had a dry cough like this before.",
+        "faithfulness": "grounded throughout. final chills + knowledge graph bit is extraneous and not really part of the asthma rule-out.",
+        "relevance": "addresses the respiratory dx and supporting findings well. chills aside drags focus a hair."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 4
+      },
+      "average_score": 3.75,
+      "summary": "captures the asthma rule-out cleanly with a couple small omissions and an off-topic chills mention."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 4
+    },
+    "note": "captures the asthma rule-out cleanly with a couple small omissions and an off-topic chills mention."
+  },
+  {
+    "seq": 57,
+    "condition": "LCGT",
+    "res_id": "RES0208",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "Avodart for prostate, Tums for reflux, ok. then says no info about a reflux regimen change when transcript explicitly says pt stopped a prior reflux med after diet helped. that's wrong.",
+        "completeness": "broad strokes only. drops the reflux-med discontinuation, the reason, prn Tums, the 'not cancer' clarification on the prostate, the doc's positive response, and the no-allergies note. central piece is missing.",
+        "faithfulness": "med list is partly grounded. the denial of any med change directly contradicts the transcript, which is a real faithfulness hit.",
+        "relevance": "aimed at the med-regimen question but the answer to the central change is wrong. on topic, just incorrect."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 1
+      },
+      "average_score": 1.5,
+      "summary": "names current meds but blows the main reflux-regimen-change question by contradicting the transcript."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 1
+    },
+    "note": "names current meds but blows the main reflux-regimen-change question by contradicting the transcript."
+  },
+  {
+    "seq": 58,
+    "condition": "LCGT",
+    "res_id": "RES0210",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "puts cough onset on Monday when it was Friday. doesn't pin Sunday as start of yellow sputum w/ red specks. no Monday fever onset. infers timing from a knowledge graph instead of the transcript and is vague on chest pain timing.",
+        "completeness": "mentions some sx but skips the resolved runny nose ~1 wk prior, Friday raspy cough, Sunday worsening + simultaneous yellow sputum/red spots, Mon-Wed fever, Tue-Wed chills, last-day right-sided pleuritic pain, exertional windedness, sore throat from coughing. day-by-day mostly absent or wrong.",
+        "faithfulness": "leans hard on unsupported knowledge-graph inferences, throws in 'likely fatigue' which isn't there. several claims fight the transcript's own chronology.",
+        "relevance": "tries to trace the timeline + organizes around onset, so topically it's where it should be. content quality undermines that though."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 1,
+        "relevance": 5
+      },
+      "average_score": 2.5,
+      "summary": "on topic but the day-by-day timeline is mostly wrong or made up from outside the transcript."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 1,
+      "relevance": 5
+    },
+    "note": "on topic but the day-by-day timeline is mostly wrong or made up from outside the transcript."
+  },
+  {
+    "seq": 59,
+    "condition": "team1_orig",
+    "res_id": "RES0214",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "stuffy nose first, then fever + sore throat, husband sick a week earlier, all correct. saying illness started ~3 days ago is loose since stuffy nose preceded the 3-day fever window.",
+        "completeness": "broad sequence + husband onset there. drops 3-day fever duration, 2-3 day myalgias overlapping fever, husband ~4 days before pt's fever, ongoing similar sx, doc's household-transmission/COVID differential. doesn't explicitly say sore throat is still ongoing.",
+        "faithfulness": "transcript-supported, no real hallucinations. weakness is lack of specificity, not ungrounded content.",
+        "relevance": "directly on chronology + husband comparison. concise, just thin."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 3,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.0,
+      "summary": "high-level accurate and on point but soft on timeline specifics and the household-transmission angle."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 3,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "high-level accurate and on point but soft on timeline specifics and the household-transmission angle."
+  },
+  {
+    "seq": 60,
+    "condition": "LCGT",
+    "res_id": "RES0209",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "COVID swab, asthma med adjustment, supervising MD consult, all there. the discharge / final prescription language isn't really supported but core plan is consistent. minor stretch overall.",
+        "completeness": "three main plan pieces hit. misses that other infectious screen was negative, that pt only had rescue bronchodilator w/ markedly increased use, the goal of playing sports without needing meds every time, and the plan to return w/ the supervising doc. med change phrased generically.",
+        "faithfulness": "mostly grounded. discharge/prescription framing is an inference not in transcript, knocks faithfulness a bit.",
+        "relevance": "well focused on testing + meds + supervisory consult. small extra interpretation doesn't really distract."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 1,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 3.5,
+      "summary": "captures broad plan but a lot of supporting detail is missing and some discharge language is unsupported."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 1,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "captures broad plan but a lot of supporting detail is missing and some discharge language is unsupported."
+  },
+  {
+    "seq": 61,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0200",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "gets the acute cough and dyspnea progression right but botches both historical anchors. says chronic cough onset wasn't given (it was, ~10 yrs per P-3) and pegs COPD dx at a couple yrs ago instead of ~5 yrs (P-2). also fudges baseline sputum color and skips the recent chills. two timeline misreads is a lot.",
+        "completeness": "covers the broad strokes but the missing 10-yr chronic cough, the 5-yr COPD, baseline intermittent SOB, and chills add up. ok middle ground.",
+        "faithfulness": "acute stuff is grounded. the 'chronic onset not provided' line straight up contradicts P-3, and COPD timing ignores P-2 clarification. citations are partial and a bit misleading but not invented.",
+        "relevance": "stays on the timeline question, no filler."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.5,
+      "summary": "decent acute timeline, blew the two key historical dates."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "decent acute timeline, blew the two key historical dates."
+  },
+  {
+    "seq": 62,
+    "condition": "medspaCy",
+    "res_id": "RES0206",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "what it does name (cough, sinus pressure, most bothersome = cough) lines up w/ the transcript. citation choice (P-3 vs P-1) is suboptimal but the content is right. minor issues only.",
+        "completeness": "way too narrow. misses sputum increase, green-yellow color, hemoptysis, worsened dyspnea, exercise tolerance drop, possible fever, mild HA, pertinent negatives. basically 3 of ~10 items.",
+        "faithfulness": "no fabrications. all included claims trace back to transcript text.",
+        "relevance": "on topic for symptom recall, just doesn't go deep enough."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 2,
+        "faithfulness": 5,
+        "relevance": 4
+      },
+      "average_score": 4.0,
+      "summary": "what's there is clean, but it skipped most of the symptom list."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 2,
+      "faithfulness": 5,
+      "relevance": 4
+    },
+    "note": "what's there is clean, but it skipped most of the symptom list."
+  },
+  {
+    "seq": 63,
+    "condition": "LCGT",
+    "res_id": "RES0212",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "partly off. it's right that no specific dx tests or tx were ordered, but it claims the visit ended w/o a final plan or summary, when D-47 actually has the doctor's recap and plan to discuss w/ supervising MDs. one anchor right, the main one wrong.",
+        "completeness": "misses the 3-mo cough w/ 3-day worsening recap, nighttime waking, greenish sputum no blood, no constitutional sx, plan to escalate to supervising MDs. only the no-tests/no-tx piece is captured.",
+        "faithfulness": "the 'no summary present' claim contradicts the transcript directly. background bits cited are real but not the relevant end-of-visit content.",
+        "relevance": "tries to answer the prompt but drifts into general sx and PMH instead of the assessment/plan."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.75,
+      "summary": "treats the assessment as absent when it's right there in D-47, plus drift into PMH."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "treats the assessment as absent when it's right there in D-47, plus drift into PMH."
+  },
+  {
+    "seq": 64,
+    "condition": "team1_orig",
+    "res_id": "RES0201",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "hits suspected COVID, swab, CXR, isolation pending results, continued isolation if sx persist despite negative. only nit is narrowing the COVID rationale to sore throat / dysphagia rather than the broader cluster the doctor mentioned.",
+        "completeness": "covers assessment, dx tests, isolation, conditional continuation. doesn't mention the f/u plan to discuss w/ supervising MD and circle back.",
+        "faithfulness": "well grounded in D-43. 'swab will confirm' is slightly overphrased but content is faithful.",
+        "relevance": "directly answers the management plan question, well organized."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 4
+      },
+      "average_score": 4.0,
+      "summary": "solid plan summary, minor omission on supervising-MD f/u."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 4
+    },
+    "note": "solid plan summary, minor omission on supervising-MD f/u."
+  },
+  {
+    "seq": 65,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0201",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "self-care for sore throat (gargles, painkillers) is right. but the 'no documented chronic prescriptions' line is just wrong, transcript clearly has a LABA for mild COPD plus a couple of vitamins (P-27 to P-30).",
+        "completeness": "missing the LABA, vitamins, the no-relief detail, NKDA, and absence of other tx. that's a big chunk of what the question wanted.",
+        "faithfulness": "self-tx is grounded in P-6, but denying chronic meds contradicts P-27-30 directly. real faithfulness problem.",
+        "relevance": "stays on tx/meds topic, just incomplete and partly wrong."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.5,
+      "summary": "sore throat tx fine, but flat-out misses the documented COPD meds."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "sore throat tx fine, but flat-out misses the documented COPD meds."
+  },
+  {
+    "seq": 66,
+    "condition": "medspaCy",
+    "res_id": "RES0210",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "purulent blood-tinged sputum, exertional sx, R-sided chest pain, pleuritic worsening all correctly tied to pneumonia. omits fever/chills, and slightly overstates dyspnea using the doctor's leading question rather than the pt's exertional description.",
+        "completeness": "decent but no systemic infection signs, no fever/chills duration, no baseline dull/constant chest pain quality, no smoking hx as risk factor. pleuritic logic is there but thinner than gold.",
+        "faithfulness": "sputum and pleuritic pain claims are grounded. the 'pleural surfaces rubbing / pneumonia extending to pleura' is reasonable mechanistic reasoning, not in transcript verbatim, ok inference.",
+        "relevance": "directly addresses the pneumonia-supporting findings and pleuritic pain question."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 4
+      },
+      "average_score": 3.75,
+      "summary": "clinically reasonable, just leaves out fever, chills, and smoking hx."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 4
+    },
+    "note": "clinically reasonable, just leaves out fever, chills, and smoking hx."
+  },
+  {
+    "seq": 67,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0207",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "daughter's bday, missed routine, seizure, sudden AM SOB are sequenced ok. but the line about typically having seizures around dinner is wrong, P-24 says he usually takes Keppra at dinner. that's a meaningful misread.",
+        "completeness": "misses dry cough, the measured 37.4 temp that AM, ~3hr sx duration, feeling fine post-seizure and going to bed, pt's uncertainty about whether seizure was related. timeline is partial.",
+        "faithfulness": "most statements grounded but the 'seizures around dinner' bit is hallucinated and contradicts P-24. also leans on a KG ref instead of the transcript for one med relationship.",
+        "relevance": "mostly timeline-shaped, minor drift to chest pain question."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 2.75,
+      "summary": "partial timeline w/ a real fabrication about seizure timing and several missing pieces."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "partial timeline w/ a real fabrication about seizure timing and several missing pieces."
+  },
+  {
+    "seq": 68,
+    "condition": "team6_orig",
+    "res_id": "RES0201",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "sore throat onset ~4d ago, dysphagia, failed home tx, fatigue/myalgias all correct. but loss of smell is wrong, P-19 says smell unaffected, taste reduced. flips the finding.",
+        "completeness": "misses sore throat worsening across 4d, fatigue/myalgia onset right after sore throat, taste reduction starting 2d ago and constant, breathing difficulty starting yesterday and worsening. only a chunk of the chronology.",
+        "faithfulness": "loss of smell directly contradicts P-19. some persistence claims are inferred. rest is grounded.",
+        "relevance": "meant to be chronological, but partial and contains the symptom flip."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.25,
+      "summary": "early sx ok but reverses taste vs smell and skips most of the progression."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "early sx ok but reverses taste vs smell and skips most of the progression."
+  },
+  {
+    "seq": 69,
+    "condition": "LCGT",
+    "res_id": "RES0205",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "resolved sore throat, resolved runny nose, persistent 2-wk cough, cough-related chest discomfort all right. imprecise on chest pain as current vs soreness only after coughing fits, and uses KG-style phrasing instead of pt's own words.",
+        "completeness": "thin. no early whitish-clear mucus for 4-5d, no transition to dry cough, no cough frequency, no spontaneous triggers, no stable intensity, no negatives (dyspnea, fever, nausea, vomiting, abd pain). also misses that early flu-like sx resolved in 3-4d except cough.",
+        "faithfulness": "included sx claims mostly supported. citations sometimes indirect / KG-flavored rather than transcript-direct. reflux and anxiety hx grounded but not part of acute sx ask.",
+        "relevance": "mostly on the symptom question, but PMH drift and sparse symptom list."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 4,
+        "relevance": 4
+      },
+      "average_score": 3.75,
+      "summary": "partly right but skipped most of the detailed cough progression."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 4,
+      "relevance": 4
+    },
+    "note": "partly right but skipped most of the detailed cough progression."
+  },
+  {
+    "seq": 70,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0212",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "lands on respiratory infection (pneumonia or acute bronchitis) using productive cough, green sputum, subjective fever. overstates the bacterial implication of green sputum + subjective fever; gold is more careful, frames it as possible bacterial superinfection or early pneumonia.",
+        "completeness": "addresses the three requested features but skips the 3-day acute worsening on top of 3-mo intermittent cough, the lack of objective temp, doctor's no-constitutional-sx summary, and absence of vitals/exam/imaging/labs to confirm.",
+        "faithfulness": "cited sx claims grounded. the 'green sputum = bacterial hallmark' and 'fever indicates active bacterial infection' lines push past what the transcript says, a bit overconfident.",
+        "relevance": "directly answers the diagnostic reasoning question and stays organized around the three features."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.0,
+      "summary": "relevant and mostly right, just leans too hard on the bacterial story."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "relevant and mostly right, just leans too hard on the bacterial story."
+  },
+  {
+    "seq": 71,
+    "condition": "team6_orig",
+    "res_id": "RES0201",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "presented as the full picture but it isn't. missing the sore throat, the worsening dyspnea, taste changes. what's there isn't false but framing it as complete makes it functionally wrong.",
+        "completeness": "really sparse. tiredness + 3 negatives and that's it. gold has way more (cough, fevers, chills/sweats, headaches, sick contacts, travel, swallowing). barely scratches it.",
+        "faithfulness": "what it cites is grounded, citations check out. omission isn't the same as hallucination so this part holds up.",
+        "relevance": "on-topic for sx/denials, just way too thin."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.25,
+      "summary": "faithful and on-topic but dropped most of the actual symptom picture, so the correctness suffers too."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "faithful and on-topic but dropped most of the actual symptom picture, so the correctness suffers too."
+  },
+  {
+    "seq": 72,
+    "condition": "LCGT",
+    "res_id": "RES0200",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "wrong. flatly says smoking hx and dad's lung ca info aren't there when both are. only the COPD/exacerbation throwaway lines are right.",
+        "completeness": "misses everything that mattered: half-pack/day current, prior 1-2 ppd, cutting down, dad's heavy smoking + lung ca, pt's worry. nothing useful for the question.",
+        "faithfulness": "claiming the data is absent when it's right there in the transcript is a grounding miss. COPD lines ok though, so not zero.",
+        "relevance": "tangential at best, talks COPD generally instead of answering smoking + family hx."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 1,
+        "relevance": 2
+      },
+      "average_score": 1.5,
+      "summary": "got the question wrong by saying the info wasn't in the transcript when it clearly was."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 1,
+      "relevance": 2
+    },
+    "note": "got the question wrong by saying the info wasn't in the transcript when it clearly was."
+  },
+  {
+    "seq": 73,
+    "condition": "medspaCy",
+    "res_id": "RES0204",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "core facts all line up. doctor asked about family resp, grandparents w/ asthma, prior workup, no SOB/wheeze with activity. the D-30 ordering quibble is minor and doesn't really hurt the substance.",
+        "completeness": "hits the asthma differentiation cleanly. drops dry non-productive cough, clear runny nose, and pt noting this dry cough was new. small gap, not a big one.",
+        "faithfulness": "transcript-grounded mostly. the KG aside about asthma implying absent wheeze is a bit awkward and unsupported but doesn't really change the answer.",
+        "relevance": "right on topic, family hx vs asthma differential."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.25,
+      "summary": "solid on the asthma family-hx reasoning, just trims a few supporting sx and tosses in one weak KG line."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "solid on the asthma family-hx reasoning, just trims a few supporting sx and tosses in one weak KG line."
+  },
+  {
+    "seq": 74,
+    "condition": "team1_orig",
+    "res_id": "RES0198",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "everything checks: viral/cold dx, COVID overlap, hydration, OTC Tylenol Cold, swab w/ 48h results, isolation, public-health f/u. no errors I can flag.",
+        "completeness": "almost all the plan elements are in. only thing missing is the doctor noting symptoms may take weeks and supportive care being the mainstay. minor.",
+        "faithfulness": "fully grounded in D-39, citations check out, no fabrication.",
+        "relevance": "tightly on the management plan question, no drift."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 5,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.75,
+      "summary": "clean and accurate plan summary, just missing the expectation-setting bit about duration."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 5,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "clean and accurate plan summary, just missing the expectation-setting bit about duration."
+  },
+  {
+    "seq": 75,
+    "condition": "LCGT",
+    "res_id": "RES0203",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "a few negatives are real (no fever, no chest pain, no allergies/chronic cond) but the answer overreaches by treating no fever as ruling out infection and no CP as ruling out cardiac. that's just wrong reasoning.",
+        "completeness": "misses a lot of the systematic ROS negatives: no SOB, no HA, no sore throat, no chills/sweats, no myalgias/weakness, no sputum/blood, triggers, meds, surgical/hosp hx, broader fhx. well under half.",
+        "faithfulness": "the rule-out claims and the asthma-specific fhx and the KG-flavored COVID conclusion aren't in the transcript. mixes some real negatives w/ inferences that aren't supported.",
+        "relevance": "kind of on topic but the unsupported ddx jumps and big omissions make it only partly useful."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.0,
+      "summary": "few real negatives, lots missing, and the ruling-out language goes well past what the transcript says."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "few real negatives, lots missing, and the ruling-out language goes well past what the transcript says."
+  },
+  {
+    "seq": 76,
+    "condition": "team6_orig",
+    "res_id": "RES0204",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "got cough + runny nose w/ rough durations right. but flat wrong that the transcript doesn't say productivity or discharge appearance. transcript clearly says dry/non-productive and clear nasal d/c.",
+        "completeness": "very thin. just sx names + duration. drops dry/non-productive, no sputum, unchanged severity, clear nasal d/c, prior comparison, resp negatives like no wheeze/SOB. basically the whole characterization is missing.",
+        "faithfulness": "naming the sx is fine, but saying the characteristics aren't in the transcript is contradicted by the transcript itself. notable grounding miss.",
+        "relevance": "stays on the resp sx question, that part's fine."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 1,
+        "faithfulness": 2,
+        "relevance": 5
+      },
+      "average_score": 2.5,
+      "summary": "named the sx but claimed the transcript was silent on the very details it actually contains."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 1,
+      "faithfulness": 2,
+      "relevance": 5
+    },
+    "note": "named the sx but claimed the transcript was silent on the very details it actually contains."
+  },
+  {
+    "seq": 77,
+    "condition": "LCGT",
+    "res_id": "RES0206",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "directionally right on the half-pack-x-20yr -> COPD risk and infection-triggered exacerbation chain, but it calls smoking 'definite causal' which is too strong. should be primary risk factor. costs it a notch.",
+        "completeness": "actually decent on the high-level chain plus the sick-contact piece. still drops quitting after dx, daily/rescue inhaler, dog walk w/ sick friend, outdoor closeness, green-yellow sputum, possible fever, sinus pressure, HA, 3-day worsening, prior pattern of COPD flaring w/ illness. covers the headline bits though.",
+        "faithfulness": "mostly tied to D-43. the KG causal phrasing is stronger than the source but no fabricated facts.",
+        "relevance": "directly addresses smoking + sick contact in context of the exacerbation."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.0,
+      "summary": "right idea, hits the main beats, but overstates causality and skips a lot of supporting detail."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "right idea, hits the main beats, but overstates causality and skips a lot of supporting detail."
+  },
+  {
+    "seq": 78,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0210",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "Lipitor for high cholesterol is right. saying no OTC was reported is wrong, pt clearly took Tylenol at home and said it helped a little. partial credit since the Rx side is accurate.",
+        "completeness": "drops the Tylenol use + partial benefit, the confirmation Lipitor is the only Rx, the non-med relief from expectorating, no drug allergies. some structure is there at least.",
+        "faithfulness": "Lipitor line is grounded. the OTC denial directly contradicts the transcript, that's the big grounding problem.",
+        "relevance": "stays on meds + effectiveness, just whiffs the OTC half."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "Rx part fine, but flatly contradicts the transcript on Tylenol use which is half the question."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 4
+    },
+    "note": "Rx part fine, but flatly contradicts the transcript on Tylenol use which is half the question."
+  },
+  {
+    "seq": 79,
+    "condition": "medspaCy",
+    "res_id": "RES0217",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "physical exam, tick speciation, Lyme serology/titres, prophylactic abx, MD discussion, garden/outdoor prevention all accurate. 'referral/follow-up' framing is a small overstatement and the insecticide phrasing is a touch stronger than the transcript.",
+        "completeness": "covers all the main gold buckets: exam, lab tick ID, blood work, abx for attachment duration + geographic risk, MD consult, return to discuss, environmental advice. nice and full.",
+        "faithfulness": "well grounded across D-6, D-13, D-18, D-22. 'family physician' and 'referral' aren't strictly there but don't change the plan meaningfully.",
+        "relevance": "well organized around the requested clinical-plan categories."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 5,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.75,
+      "summary": "thorough and largely accurate plan, just minor wording overshoot on referral and insecticide language."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 5,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "thorough and largely accurate plan, just minor wording overshoot on referral and insecticide language."
+  },
+  {
+    "seq": 80,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0215",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "wrong on the headline. reframes as infection and explicitly denies the transcript mentions exercise, cold weather, or new carpets when all three are there. ignores the atopic/environmental read and the exercise-induced + relief-with-rest pattern.",
+        "completeness": "mentions seasonal allergies and prior viral illnesses, but misses new carpets, cold-weather sensitivity, exercise trigger w/ rest relief, and the env negatives (no smoke/pets/wood-burning/air filter). small slice of what was needed.",
+        "faithfulness": "central claims contradict the transcript (carpets/cold/exercise denials). the KG infection framing isn't grounded in the transcript's clinical reasoning either.",
+        "relevance": "partly on topic but mostly answers the wrong question, focused on infection rather than the asthma-trigger integration that was asked."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.0,
+      "summary": "off-target, misses or denies real triggers in the transcript and pivots to an infection story instead."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "off-target, misses or denies real triggers in the transcript and pivots to an infection story instead."
+  },
+  {
+    "seq": 81,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0207",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "treats current dyspnea as denied which is just wrong, and tags loss of taste/smell as exposure. that's two big factual flips.",
+        "completeness": "missed sore throat, runny nose, sick contacts, travel, GI, sputum, prior SOB. barely touches the denial list.",
+        "faithfulness": "P-19 citation is misused, throws in swelling out of nowhere, overcalls dx implications. not grounded.",
+        "relevance": "structure is right, screened sx + ddx categories, but the wrong content drags it down to partially on-topic."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 3
+      },
+      "average_score": 2.0,
+      "summary": "right shape, wrong substance. multiple denial details flipped or missed."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 3
+    },
+    "note": "right shape, wrong substance. multiple denial details flipped or missed."
+  },
+  {
+    "seq": 82,
+    "condition": "team1_orig",
+    "res_id": "RES0200",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "current half-pack/day, prior 2 PPD, dad's lung CA all good. COPD timing fudged (says couple yrs, actually 5). minor.",
+        "completeness": "got the smoking + FHx skeleton but skips the 10-yr cough, the cessation resource offer, no recreational drugs, mom healthy, and pt's own worry about smoking/lung CA. thin.",
+        "faithfulness": "the genetic-predisposition framing isn't really in the transcript. KG-causal language overshoots what was said.",
+        "relevance": "answers exactly what was asked re: smoking + FHx and COPD risk."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 1,
+        "faithfulness": 1,
+        "relevance": 5
+      },
+      "average_score": 2.5,
+      "summary": "core relationship captured, completeness is weak and some interpretation goes past the transcript."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 1,
+      "faithfulness": 1,
+      "relevance": 5
+    },
+    "note": "core relationship captured, completeness is weak and some interpretation goes past the transcript."
+  },
+  {
+    "seq": 83,
+    "condition": "LCGT",
+    "res_id": "RES0206",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "says transcript lacks severity comparison when pt literally said this is probably the worst episode. that's a contradiction, not a gap.",
+        "completeness": "skips baseline COPD control, rescue inhaler q2wk, walking baseline, hemoptysis, exercise tolerance drop, possible fever, prior ED, no overnight admits. lots missing.",
+        "faithfulness": "leans on KG cite over transcript, and the false 'no comparison' line is a faithfulness hit. infection trigger ok but loose tie.",
+        "relevance": "on the right topic of evolution/severity but the wrong severity claim hurts."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 2,
+        "faithfulness": 3,
+        "relevance": 5
+      },
+      "average_score": 3.0,
+      "summary": "got the worsening trend but contradicts the worst-episode line and skips most progression detail."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 2,
+      "faithfulness": 3,
+      "relevance": 5
+    },
+    "note": "got the worsening trend but contradicts the worst-episode line and skips most progression detail."
+  },
+  {
+    "seq": 84,
+    "condition": "medspaCy",
+    "res_id": "RES0215",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "gets activity trigger and rest improvement. but says no cough and no nocturnal sx, both contradicted directly. two wrong calls on central items.",
+        "completeness": "misses 4-5d timeline, early wheeze + difficulty w/ deep breaths, the slight nonproductive cough later, and the one nighttime wheeze episode w/ trouble falling asleep.",
+        "faithfulness": "denial of cough and nocturnal sx is just unfaithful to the transcript. KG framing again.",
+        "relevance": "organized to the right buckets, just stuffed w/ wrong content in two of them."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 2,
+        "relevance": 5
+      },
+      "average_score": 2.5,
+      "summary": "activity pattern ok, but flat-out denies cough and nocturnal sx that the pt described."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 2,
+      "relevance": 5
+    },
+    "note": "activity pattern ok, but flat-out denies cough and nocturnal sx that the pt described."
+  },
+  {
+    "seq": 85,
+    "condition": "team6_orig",
+    "res_id": "RES0215",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "plan part (PE, talk to attending, return w/ next steps) is fine. but claiming no home env factors were assessed is just wrong, smoking, carpets, pets, fireplace/stove, filters all came up.",
+        "completeness": "drops the entire env exposure section and the offer for questions. half the question essentially unanswered.",
+        "faithfulness": "plan side faithful, env side directly contradicts transcript. big problem given env was a major piece.",
+        "relevance": "addresses both buckets named in the question, env content just wrong."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 3,
+        "faithfulness": 2,
+        "relevance": 5
+      },
+      "average_score": 3.25,
+      "summary": "plan handled ok but the env assessment section is missed and contradicted."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 3,
+      "faithfulness": 2,
+      "relevance": 5
+    },
+    "note": "plan handled ok but the env assessment section is missed and contradicted."
+  },
+  {
+    "seq": 86,
+    "condition": "medspaCy",
+    "res_id": "RES0199",
+    "qid": "Q6",
+    "qtype": "clinical_plan",
+    "output": {
+      "reasoning": {
+        "correctness": "covid swab, 24-48h turnaround, 14d isolation, public health contact tracing if +, supportive care all right. nothing wrong.",
+        "completeness": "nearly everything. missing the explicit 'negative test could be another seasonal viral' line and the no-rx-ordered point.",
+        "faithfulness": "well grounded in D-52. 'Anseads' transcription thing is benign.",
+        "relevance": "tight to the management question."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 4,
+        "faithfulness": 3,
+        "relevance": 3
+      },
+      "average_score": 3.75,
+      "summary": "accurate, mostly complete plan write-up, only a couple of small omissions."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 4,
+      "faithfulness": 3,
+      "relevance": 3
+    },
+    "note": "accurate, mostly complete plan write-up, only a couple of small omissions."
+  },
+  {
+    "seq": 87,
+    "condition": "team1_orig",
+    "res_id": "RES0204",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "covid swab + rationale fine. but calls the chest X-ray an 'internal body scan'. that's vague at best, sloppy at worst.",
+        "completeness": "names two procedures and the swab rationale but skips that it's specifically chest XR, the doc-returns-w/-attending bit, and that no meds/tx were prescribed yet.",
+        "faithfulness": "P-24 cite for current dry cough/runny nose is loose. 'internal body scan' vs explicit chest X-ray is a faithfulness ding.",
+        "relevance": "directly on procedures + rationale."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 2,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.75,
+      "summary": "covid swab piece is solid, the chest XR description is too vague and follow-up is thin."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 2,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "covid swab piece is solid, the chest XR description is too vague and follow-up is thin."
+  },
+  {
+    "seq": 88,
+    "condition": "team1_orig",
+    "res_id": "RES0204",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "dry nonproductive cough x4-5d and runny nose x couple days correct. but says discharge color/consistency unspecified when pt clearly said 'pretty clear'. wrong.",
+        "completeness": "two main sx there, but skips: cough stable, discharge clear, never had a dry cough like this, prior runny noses didn't last this long, and the negatives (no sore throat, chest pain, wheeze, SOB).",
+        "faithfulness": "the unspecified-discharge claim contradicts P-12. citations on nonproductive cough also weaker than they should be.",
+        "relevance": "addresses the resp sx and characteristics, just missing the headline detail on discharge."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 3,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 3.75,
+      "summary": "main sx right, misses the clear-discharge detail and several supporting characteristics."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 3,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "main sx right, misses the clear-discharge detail and several supporting characteristics."
+  },
+  {
+    "seq": 89,
+    "condition": "team1_orig",
+    "res_id": "RES0201",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "links 40 PYr smoking to mild COPD and ties COPD to current breathing trouble + suspected covid. a bit overconfident calling smoking the direct cause and treating covid as confirmed, but the gist is right.",
+        "completeness": "covers smoking, COPD, LABA, suspected covid sx, planned chest XR. misses quit-2-yrs-ago, the constant worsening dyspnea unlike prior episodes, and exposure context (lives alone, retired, rare trips out).",
+        "faithfulness": "leans on KG and adds inferences (reduced functional reserve, severe complication risk) that are plausible but not in the transcript.",
+        "relevance": "right on the smoking-COPD-current-illness linkage."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 5
+      },
+      "average_score": 3.75,
+      "summary": "decent clinical linkage but adds inferred bits and skips some transcript context."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 5
+    },
+    "note": "decent clinical linkage but adds inferred bits and skips some transcript context."
+  },
+  {
+    "seq": 90,
+    "condition": "team1_orig",
+    "res_id": "RES0199",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "covid as the primary rule-out, swab as the test, 24-48h turnaround, other circulating viral illness as the alt if negative. all consistent w/ gold.",
+        "completeness": "hits the asked elements but skips covid-overlap rationale, 14d isolation, public health tracing if +, and supportive mgmt regardless of result.",
+        "faithfulness": "everything stated is grounded in D-52, no fabrications.",
+        "relevance": "tight to the asked question."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 4,
+        "faithfulness": 3,
+        "relevance": 5
+      },
+      "average_score": 4.25,
+      "summary": "accurate and focused, leaves out several management details though."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 4,
+      "faithfulness": 3,
+      "relevance": 5
+    },
+    "note": "accurate and focused, leaves out several management details though."
+  },
+  {
+    "seq": 91,
+    "condition": "LCGT",
+    "res_id": "RES0203",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "Gets the headline right: anosmia, ageusia, dry cough pointing to COVID and a swab. No real factual issue.",
+        "completeness": "Covers the main dx reasoning and test choice. Misses the systematic ROS negatives and the self-isolation while waiting on results, but the core is there.",
+        "faithfulness": "Pretty much all grounded in the transcript. Brief KG mention is extra fluff but not really a hallucination.",
+        "relevance": "On-target, no detours."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 4,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.75,
+      "summary": "Clean answer, hits the COVID reasoning and swab call, just light on the ROS negatives and isolation advice."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 4,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "Clean answer, hits the COVID reasoning and swab call, just light on the ROS negatives and isolation advice."
+  },
+  {
+    "seq": 92,
+    "condition": "LCGT",
+    "res_id": "RES0216",
+    "qid": "Q3",
+    "qtype": "diagnostic_reasoning",
+    "output": {
+      "reasoning": {
+        "correctness": "Asthma hx, exertional tightness, lower cardiac concern all good. Frames chest tightness ruling out ischemia a bit oddly and pulls weight loss into that, which is a stretch.",
+        "completeness": "Misses several key items: reduced controller use, no rescue inhaler on hand, pt's own suspicion it's the asthma, no new triggers, and the proposed rescue puffer trial.",
+        "faithfulness": "Mostly grounded but the KG-flavored causal claims aren't really in the transcript. Partial.",
+        "relevance": "Stays on the asthma question, no drift."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "faithfulness": 3,
+        "relevance": 4
+      },
+      "average_score": 3.75,
+      "summary": "Reasonable asthma rationale but skips the meds/management piece and slips in some unsupported causal logic."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 4,
+      "faithfulness": 3,
+      "relevance": 4
+    },
+    "note": "Reasonable asthma rationale but skips the meds/management piece and slips in some unsupported causal logic."
+  },
+  {
+    "seq": 93,
+    "condition": "team1_orig",
+    "res_id": "RES0198",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "Wrong on the chronology. Pt said stuffiness first then mostly runny, and clarified symptoms were constant for the past week. Answer flips both.",
+        "completeness": "Got the 1-week duration and lack of improvement. Missed the stuffy-to-runny progression, the constant-symptom clarification, and the decongestant point.",
+        "faithfulness": "Leans on the opening line and ignores later patient corrections. Saying 'no predominance change' isn't faithful.",
+        "relevance": "Right topic, just wrong content."
+      },
+      "scores": {
+        "correctness": 2,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 4
+      },
+      "average_score": 3.0,
+      "summary": "On-topic but contradicts the actual chronology, missed the stuffy-then-runny shift and the constant-symptom clarification."
+    },
+    "scores": {
+      "correctness": 2,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 4
+    },
+    "note": "On-topic but contradicts the actual chronology, missed the stuffy-then-runny shift and the constant-symptom clarification."
+  },
+  {
+    "seq": 94,
+    "condition": "team6_orig",
+    "res_id": "RES0211",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "Says father's allergies, brother's cold, farm/home-school context aren't there when they explicitly are. Then jumps to a direct allergy-to-current-symptoms link that isn't supported.",
+        "completeness": "Skips almost all the contextual risk factors asked about: dad's allergies, brother as viral exposure, household isolation, farm setting, no travel, dog as only animal exposure.",
+        "faithfulness": "Bad. Falsely claims documented details are missing and adds KG claims that aren't in the source.",
+        "relevance": "Touches allergies and family asthma but doesn't actually answer how the listed factors tie together."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 1,
+        "faithfulness": 4,
+        "relevance": 1
+      },
+      "average_score": 1.75,
+      "summary": "Misses the synthesis entirely and denies factors that are right there in the transcript."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 1,
+      "faithfulness": 4,
+      "relevance": 1
+    },
+    "note": "Misses the synthesis entirely and denies factors that are right there in the transcript."
+  },
+  {
+    "seq": 95,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0210",
+    "qid": "Q5",
+    "qtype": "risk_factors",
+    "output": {
+      "reasoning": {
+        "correctness": "Wrong. Claims smoking hx, chemical-plant role, family lung ca weren't elicited. They were. Some symptom detail is ok but doesn't save it.",
+        "completeness": "Basically nothing on the requested risk factors, pack/day since 15, engineering-consultant role with limited direct exposure, grandfather's lung ca and smoking, how these tie to infection vs COPD vs malignancy.",
+        "faithfulness": "Symptoms partially grounded but the central 'not elicited' claim is false. KG causal stuff added on top.",
+        "relevance": "Drifts into a generic symptom inventory instead of answering the risk-factor question."
+      },
+      "scores": {
+        "correctness": 1,
+        "completeness": 2,
+        "faithfulness": 3,
+        "relevance": 2
+      },
+      "average_score": 2.0,
+      "summary": "Denies the very risk factors that are documented, basically misses the question."
+    },
+    "scores": {
+      "correctness": 1,
+      "completeness": 2,
+      "faithfulness": 3,
+      "relevance": 2
+    },
+    "note": "Denies the very risk factors that are documented, basically misses the question."
+  },
+  {
+    "seq": 96,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0204",
+    "qid": "Q4",
+    "qtype": "ruled_out",
+    "output": {
+      "reasoning": {
+        "correctness": "Wrong. Transcript names asthma as the condition considered then ruled out despite grandparents w/ asthma. Answer says family hx and mom's findings aren't there.",
+        "completeness": "Skips the whole core: prior asthma workup, no SOB, no wheeze, no symptoms with activity, mom's conclusion he doesn't have asthma.",
+        "faithfulness": "Not faithful. Says the convo ends before family hx when family hx is documented. KG fill-in doesn't substitute.",
+        "relevance": "Says it can't be determined, which sort of acknowledges the topic but doesn't answer it."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 1,
+        "faithfulness": 2,
+        "relevance": 1
+      },
+      "average_score": 1.75,
+      "summary": "Doesn't identify asthma and falsely claims the key family-hx and activity findings are missing."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 1,
+      "faithfulness": 2,
+      "relevance": 1
+    },
+    "note": "Doesn't identify asthma and falsely claims the key family-hx and activity findings are missing."
+  },
+  {
+    "seq": 97,
+    "condition": "medspaCy",
+    "res_id": "RES0215",
+    "qid": "Q2",
+    "qtype": "treatment_inventory",
+    "output": {
+      "reasoning": {
+        "correctness": "Right on OTC Reactine and no prescribed meds. Slightly off framing Reactine as for current sx instead of seasonal allergies, and the no-prescription comment gets tied to past infections oddly.",
+        "completeness": "Has the main med list. Misses that nothing is given for the wheeze episodes, that they resolve w/ rest, no regular meds, and no abx for prior viral infections.",
+        "faithfulness": "Core med claims are supported. Context around Reactine and prior infections is loose but no fabricated tx.",
+        "relevance": "Directly answers the meds/management question."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 4,
+        "faithfulness": 4,
+        "relevance": 5
+      },
+      "average_score": 4.25,
+      "summary": "Solid med summary, gets Reactine and no-Rx right but skips the rest-resolves pattern and no-abx hx."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 4,
+      "faithfulness": 4,
+      "relevance": 5
+    },
+    "note": "Solid med summary, gets Reactine and no-Rx right but skips the rest-resolves pattern and no-abx hx."
+  },
+  {
+    "seq": 98,
+    "condition": "team6_NAC0.85",
+    "res_id": "RES0205",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "Accurate on the 2-week cough, chest soreness w/ coughing, and the early flu-like sx that resolved. No contradictions, just very thin.",
+        "completeness": "Misses a lot: whitish-clear mucus first 4-5 days, transition to dry cough, sore throat and runny nose timing, cough frequency, stable intensity, lack of triggers, all the explicit denials.",
+        "faithfulness": "What's there is grounded and cited. Problem is omission not fabrication.",
+        "relevance": "Right topic but too abbreviated to fully answer."
+      },
+      "scores": {
+        "correctness": 5,
+        "completeness": 2,
+        "faithfulness": 5,
+        "relevance": 4
+      },
+      "average_score": 4.0,
+      "summary": "Accurate but really thin, just a high-level summary instead of the detailed resolved-vs-current timeline."
+    },
+    "scores": {
+      "correctness": 5,
+      "completeness": 2,
+      "faithfulness": 5,
+      "relevance": 4
+    },
+    "note": "Accurate but really thin, just a high-level summary instead of the detailed resolved-vs-current timeline."
+  },
+  {
+    "seq": 99,
+    "condition": "LCGT",
+    "res_id": "RES0212",
+    "qid": "Q1",
+    "qtype": "symptom_recall",
+    "output": {
+      "reasoning": {
+        "correctness": "Has worsening cough, green sputum, no blood, night waking, some denials. Misses or downplays the 3-month duration, intermittent dry cough, subjective hot nights, fatigue, chest discomfort only w/ coughing, exercise impairment. Saying constitutional sx absent contradicts the reported fatigue and feeling hot.",
+        "completeness": "Less than half the gold points. No initial dry/intermittent cough, no pole-dancing onset, no 'no foul smell', no nightly waking for a month, no weight-loss denial, no stiff neck or body pain denials, no sick-contact denials.",
+        "faithfulness": "Most claims trace to the transcript but some are pulled from the doctor's summary rather than pt's own words, and the constitutional sx line is too broad. Mostly grounded, just selective.",
+        "relevance": "Stays on respiratory sx and denials, just not detailed enough."
+      },
+      "scores": {
+        "correctness": 4,
+        "completeness": 3,
+        "faithfulness": 5,
+        "relevance": 5
+      },
+      "average_score": 4.25,
+      "summary": "Some right details on the cough but skips most of the 3-month story and the long denial list."
+    },
+    "scores": {
+      "correctness": 4,
+      "completeness": 3,
+      "faithfulness": 5,
+      "relevance": 5
+    },
+    "note": "Some right details on the cough but skips most of the 3-month story and the long denial list."
+  },
+  {
+    "seq": 100,
+    "condition": "medspaCy",
+    "res_id": "RES0202",
+    "qid": "Q7",
+    "qtype": "temporal_progression",
+    "output": {
+      "reasoning": {
+        "correctness": "Broad 3-day arc is right: Wed dry cough, Thurs worsening cough + fatigue, Fri fever. Wrong to say decreased appetite isn't mentioned, and it parrots the dr's initial 5-day framing even though mom corrected it to 3.",
+        "completeness": "Cough/fever timeline ok. Misses Fri appetite drop, breakfast disinterest / possible taste loss, mild runny nose, and the 5-to-3-day correction.",
+        "faithfulness": "Timeline mostly supported. The 'no decreased appetite mentioned' line is directly contradicted by the transcript, and the 5-day reference is misleading since pt corrected it.",
+        "relevance": "Stays on the day-by-day chronology, on topic."
+      },
+      "scores": {
+        "correctness": 3,
+        "completeness": 3,
+        "faithfulness": 3,
+        "relevance": 5
+      },
+      "average_score": 3.5,
+      "summary": "Day-by-day arc is broadly right but misses Friday's appetite/runny nose and bungles the duration correction."
+    },
+    "scores": {
+      "correctness": 3,
+      "completeness": 3,
+      "faithfulness": 3,
+      "relevance": 5
+    },
+    "note": "Day-by-day arc is broadly right but misses Friday's appetite/runny nose and bungles the duration correction."
+  }
+]

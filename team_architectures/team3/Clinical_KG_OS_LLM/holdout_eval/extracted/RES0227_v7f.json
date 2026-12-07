@@ -1,0 +1,329 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "feeling short of breath off and on for the last four days",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "chest tightness",
+      "type": "SYMPTOM",
+      "evidence": "chest tightness",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_003",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "little dry cough",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_004",
+      "text": "absent wheezing",
+      "type": "SYMPTOM",
+      "evidence": "No... I don't hear wheezing",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_005",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "Absent fever",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_006",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "No chills",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_007",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "Chest pain is absent",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_008",
+      "text": "absent leg swelling",
+      "type": "SYMPTOM",
+      "evidence": "No leg swelling",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_009",
+      "text": "absent coughing up blood",
+      "type": "SYMPTOM",
+      "evidence": "no blood",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_010",
+      "text": "absent lung findings",
+      "type": "SYMPTOM",
+      "evidence": "lung findings that make pneumonia likely",
+      "turn_id": "D-20"
+    },
+    {
+      "id": "N_011",
+      "text": "asthma history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "had asthma as a kid",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_012",
+      "text": "absent pneumonia",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No pneumonia that I know of",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_013",
+      "text": "absent other medical problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Not really. Just that asthma history",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_014",
+      "text": "penicillin allergy",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Penicillin gives me a rash",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_015",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No, I don't smoke or vape",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_016",
+      "text": "normal oxygen level",
+      "type": "LAB_RESULT",
+      "evidence": "Your oxygen level is normal",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_017",
+      "text": "albuterol",
+      "type": "TREATMENT",
+      "evidence": "old albuterol inhaler",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_018",
+      "text": "urgent care",
+      "type": "TREATMENT",
+      "evidence": "seen urgently",
+      "turn_id": "D-22"
+    },
+    {
+      "id": "N_019",
+      "text": "chest x-ray",
+      "type": "PROCEDURE",
+      "evidence": "chest x-ray",
+      "turn_id": "D-21"
+    },
+    {
+      "id": "N_020",
+      "text": "chest",
+      "type": "LOCATION",
+      "evidence": "chest tightness",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_021",
+      "text": "lungs",
+      "type": "LOCATION",
+      "evidence": "listen to your lungs",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_022",
+      "text": "legs",
+      "type": "LOCATION",
+      "evidence": "leg swelling",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_023",
+      "text": "asthma remission",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "hasn't needed regular medicine for years",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_024",
+      "text": "steroids history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No steroids recently",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_025",
+      "text": "face mask",
+      "type": "TREATMENT",
+      "evidence": "use a mask",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_026",
+      "text": "worsening breathing",
+      "type": "SYMPTOM",
+      "evidence": "breathing gets worse",
+      "turn_id": "D-22"
+    },
+    {
+      "id": "N_027",
+      "text": "fainting",
+      "type": "SYMPTOM",
+      "evidence": "if you feel faint",
+      "turn_id": "D-22"
+    },
+    {
+      "id": "N_028",
+      "text": "lung exam",
+      "type": "PROCEDURE",
+      "evidence": "listen to your lungs",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_029",
+      "text": "asthma flare",
+      "type": "DIAGNOSIS",
+      "evidence": "would not call this a clear asthma flare",
+      "turn_id": "D-18"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "Your history of asthma matters",
+      "turn_id": "D-07"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "I also get some chest tightness",
+      "turn_id": "D-04"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "A little dry cough",
+      "turn_id": "D-04"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Absent fever",
+      "turn_id": "D-08"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "No chills",
+      "turn_id": "D-08"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Chest pain is absent",
+      "turn_id": "D-09"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "No leg swelling",
+      "turn_id": "D-09"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "No coughing up blood",
+      "turn_id": "D-09"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_020",
+      "type": "LOCATED_AT",
+      "evidence": "shortness of breath",
+      "turn_id": "D-04"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_020",
+      "type": "LOCATED_AT",
+      "evidence": "chest tightness",
+      "turn_id": "D-04"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_021",
+      "type": "LOCATED_AT",
+      "evidence": "dry cough",
+      "turn_id": "D-04"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_021",
+      "type": "LOCATED_AT",
+      "evidence": "no wheezing",
+      "turn_id": "D-05"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "old albuterol inhaler",
+      "turn_id": "D-07"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_012",
+      "type": "RULES_OUT",
+      "evidence": "rule out pneumonia",
+      "turn_id": "D-21"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 23,
+    "pass2_nodes": 7,
+    "edges_raw": 14,
+    "final_nodes": 29,
+    "final_edges": 14
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 2559,
+      "completion_tokens": 8649
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 1868,
+      "completion_tokens": 8603
+    },
+    "pass3_relations": {
+      "prompt_tokens": 1674,
+      "completion_tokens": 2999
+    }
+  }
+}

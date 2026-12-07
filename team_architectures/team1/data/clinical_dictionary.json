@@ -1,0 +1,1019 @@
+{
+  "entities": {
+    "DIAGNOSIS": {
+      "Asthma exacerbation": [
+        "might be your asthma reoccurring"
+      ],
+      "COPD exacerbation": [
+        "COPD exacerbation",
+        "sounds like a COPD exacerbation"
+      ],
+      "COVID-19": [
+        "I don't have it",
+        "can't necessarily rule out covid",
+        "common symptoms of covid 19",
+        "could have maybe got covid",
+        "in case I have covid",
+        "overlap with those of Covid",
+        "rule out covid",
+        "see if I have covid or what it",
+        "we want to rule out as covid",
+        "worried it's covid"
+      ],
+      "Cardiac ischemia": [
+        "cardiac ischemic pictures kind of lower"
+      ],
+      "Lyme disease": [
+        "a disease called Lyme disease"
+      ],
+      "Suspected allergies": [
+        "I haven't ever been like formally diagnosed"
+      ],
+      "asthma": [
+        "add other things like asthma"
+      ],
+      "asthma ruled out": [
+        "so he doesn't have that"
+      ],
+      "heart disease concern": [
+        "worried that it could be a heart thing"
+      ],
+      "infection": [
+        "it sounds like an infection"
+      ],
+      "influenza": [
+        "possibility it might be influenza"
+      ],
+      "respiratory infection": [
+        "an infection that you got",
+        "greenish sputum"
+      ],
+      "suspected infection": [
+        "some sort of an infection"
+      ],
+      "tick bite": [
+        "I found this tick"
+      ],
+      "upper respiratory infection": [
+        "dry cough with a little bit of fever"
+      ],
+      "viral illness": [
+        "could be another viral illness",
+        "it could be another viral illness"
+      ],
+      "viral infection / common cold": [
+        "most likely a viral infection like the"
+      ]
+    },
+    "LAB_RESULT": {
+      "temperature 37.4 C": [
+        "it was kind of mild, so 37.4 I"
+      ],
+      "temperature ~101 F": [
+        "101 or something or maybe 100.1"
+      ]
+    },
+    "LOCATION": {
+      "Chest": [
+        "tight in my chest area",
+        "tight in your chest"
+      ],
+      "behind left knee": [
+        "behind my left uh knee"
+      ],
+      "chest": [
+        "Chest pain.",
+        "any chest pain",
+        "chest X Ray",
+        "chest xray",
+        "have a look at your chest",
+        "have you had any chest pain",
+        "listen to your chest",
+        "my chest hurts"
+      ],
+      "forehead": [
+        "kind of like my forehead"
+      ],
+      "head": [
+        "my head’s pounding"
+      ],
+      "lungs": [
+        "lung doctor"
+      ],
+      "nose": [
+        "having a runny nose",
+        "just mostly for my nose",
+        "post nasal drip"
+      ],
+      "right chest": [
+        "kinda on the right"
+      ],
+      "sinuses": [
+        "sinus area"
+      ],
+      "throat": [
+        "a sore throat",
+        "my throat feels really scratchy",
+        "sore throat"
+      ],
+      "top of head": [
+        "top of my head on both sides"
+      ]
+    },
+    "MEDICAL_HISTORY": {
+      "Asthma": [
+        "I have asthma",
+        "I was diagnosed when I was eight"
+      ],
+      "COPD": [
+        "I do have a COPD diagnosis",
+        "I have COPD",
+        "I have mild COPD"
+      ],
+      "Carpets in home": [
+        "We have carpets, but they're new carpets"
+      ],
+      "Cold air trigger": [
+        "the cold also makes it worse"
+      ],
+      "Cold weather trigger": [
+        "worse when um when when there's colder weather"
+      ],
+      "Exercise trigger": [
+        "right after I like, run around"
+      ],
+      "Family history of asthma": [
+        "my sister has asthma too"
+      ],
+      "Hypertension": [
+        "I have uh high blood pressure"
+      ],
+      "Non-smoker": [
+        "No, never"
+      ],
+      "Past viral infections": [
+        "ended up being some sort of viral infection"
+      ],
+      "Pollen trigger": [
+        "spring with like pollen"
+      ],
+      "Seasonal allergies": [
+        "got some seasonal allergies",
+        "she has some seasonal allergies"
+      ],
+      "absent arrhythmia": [
+        "No one's ever talked about arrhythmias"
+      ],
+      "absent asthma": [
+        "you've never had asthma as a child?"
+      ],
+      "acid reflux": [
+        "I’ve got acid reflux"
+      ],
+      "alcohol use": [
+        "drank alcohol before but not not regularly",
+        "maybe like 5 or 6 beers",
+        "one or two class says a wine"
+      ],
+      "anxiety": [
+        "I also have anxiety"
+      ],
+      "anxiety attacks": [
+        "if I'm having kind of an anxiety attack"
+      ],
+      "broken arm": [
+        "he broke his arm once"
+      ],
+      "brother had cold": [
+        "my brother we had like a cold"
+      ],
+      "cannabis use": [
+        "Smoke the odd joint from time to time"
+      ],
+      "chemical plant work": [
+        "consultant for the chemical plant"
+      ],
+      "cholecystectomy": [
+        "gallbladder taken out five years ago"
+      ],
+      "daycare exposure": [
+        "a nephew who I live with who goes"
+      ],
+      "eczema": [
+        "just like eczema"
+      ],
+      "enlarged prostate": [
+        "my prostate's a little big"
+      ],
+      "epilepsy": [
+        "I do have a seizure disorder I have"
+      ],
+      "family history heart attack": [
+        "my dad had a heart attack last year"
+      ],
+      "family history lung cancer": [
+        "My father had lung cancer"
+      ],
+      "family history of asthma": [
+        "his grandparents had um asthma"
+      ],
+      "family history of epilepsy": [
+        "epilepsy runs in the family"
+      ],
+      "family hx allergies (father)": [
+        "my dad has allergies too"
+      ],
+      "family hx asthma (cousin)": [
+        "Like my cousin"
+      ],
+      "family hx lung cancer": [
+        "grandpa died of lung cancer"
+      ],
+      "gardening exposure": [
+        "Saturday I was out in my garden"
+      ],
+      "hay fever": [
+        "Just hay fever"
+      ],
+      "high cholesterol": [
+        "I have a like high cholesterol",
+        "just for my cholesterol"
+      ],
+      "hiking exposure": [
+        "I was hiking on Friday"
+      ],
+      "hospital worker": [
+        "I work at the hospital"
+      ],
+      "hypercholesterolemia": [
+        "a pill for a cholesterol"
+      ],
+      "hypertension": [
+        "I have a high blood pressure"
+      ],
+      "hypertension history": [
+        "used to take blood pressure medications"
+      ],
+      "immunizations up to date": [
+        "immunizations up to date",
+        "up to date with all his immunizations"
+      ],
+      "marijuana use": [
+        "taken edibles before but also not very regularly"
+      ],
+      "marijuana vaping": [
+        "sometimes smoke marijuana"
+      ],
+      "missed medication dose": [
+        "I kind of forgot to take my med"
+      ],
+      "mononucleosis": [
+        "when I was younger I had mono"
+      ],
+      "no allergies": [
+        "No allergies"
+      ],
+      "no chronic conditions": [
+        "I'm I'm pretty healthy",
+        "any chronic conditions"
+      ],
+      "no drug allergies": [
+        "So no drug allergies?"
+      ],
+      "no known allergies": [
+        "No, no, I don't think so"
+      ],
+      "non-smoker": [
+        "Do you smoke",
+        "I don’t, no",
+        "do you smoke?",
+        "do you smoke? Cigarettes?"
+      ],
+      "occasional alcohol use": [
+        "sometimes a little bit"
+      ],
+      "past smoking": [
+        "three years in my 20s"
+      ],
+      "penicillin allergy": [
+        "Penicillin"
+      ],
+      "possible cat allergy": [
+        "maybe cats"
+      ],
+      "possible exposure hiking": [
+        "people who kind of brushed by us"
+      ],
+      "prediabetes": [
+        "I'm pre diabetic"
+      ],
+      "prior ER visits": [
+        "come to emerge a couple times"
+      ],
+      "prior bullseye rash": [
+        "that kind of target rash thing"
+      ],
+      "prior tick bite": [
+        "I have actually had a tick in the"
+      ],
+      "reflux": [
+        "I have some um like reflux"
+      ],
+      "school exposure": [
+        "he goes to school right now"
+      ],
+      "seasonal allergies": [
+        "I have allergies"
+      ],
+      "sick contact - husband": [
+        "my husband has also been experiencing"
+      ],
+      "sick contact exposure": [
+        "my grandson has a cold",
+        "one of them was a bit sick"
+      ],
+      "smoking": [
+        "Got a pack a day",
+        "I've been trying to quit smoking",
+        "Probably half a pack a day"
+      ],
+      "smoking history": [
+        "I smoked for 40 years",
+        "smoked 1/2 pack a day for probably 20"
+      ],
+      "travel to Sarnia": [
+        "Went to Sarnia"
+      ],
+      "tried marijuana once": [
+        "I tried marijuana once"
+      ],
+      "type 1 diabetes": [
+        "I have type one diabetes"
+      ]
+    },
+    "PROCEDURE": {
+      "ABG": [
+        "ABG’s"
+      ],
+      "CBC": [
+        "basic blood work like CBC"
+      ],
+      "COVID swab": [
+        "We probably will do a covid swab",
+        "a covid swab",
+        "also do a covid swab",
+        "doing a covid swab",
+        "need to do a covid swab",
+        "we should probably do a covid swab",
+        "we will also get a swab done",
+        "we'll be ordering a covid swab",
+        "we'll take a swab",
+        "will probably do a covid swab"
+      ],
+      "COVID test": [
+        "I have had the covid test",
+        "get you a covid test"
+      ],
+      "Lung auscultation": [
+        "take a listen to your lungs"
+      ],
+      "Lyme serology": [
+        "send some blood work"
+      ],
+      "Physical exam": [
+        "do a quick physical exam",
+        "going to do a physical exam"
+      ],
+      "chest X-ray": [
+        "as well as like a chest X Ray",
+        "do a chest X Ray",
+        "might want to do a chest X Ray",
+        "probably get you a chest xray"
+      ],
+      "chest auscultation": [
+        "listen to your chest"
+      ],
+      "electrolytes": [
+        "CBC, electrolytes"
+      ],
+      "kidney function test": [
+        "your kidney function"
+      ],
+      "laboratory tests": [
+        "your labs"
+      ],
+      "physical exam": [
+        "after we do a quick physical exam",
+        "do a physical exam",
+        "do it physical exam",
+        "quick physical exam"
+      ],
+      "pulse oximetry": [
+        "take your oxygen saturation"
+      ],
+      "tick species identification": [
+        "send this tick off to the lab"
+      ],
+      "vital signs": [
+        "your vitals"
+      ],
+      "wisdom teeth removal": [
+        "my wisdom teeth out"
+      ]
+    },
+    "SYMPTOM": {
+      "Chest pain (absent)": [
+        "not really pain"
+      ],
+      "Chest tightness": [
+        "feels a bit tight in my chest area",
+        "gets tight in your chest"
+      ],
+      "Cough": [
+        "she has a slight cough"
+      ],
+      "Difficulty taking deep breaths": [
+        "difficulty taking in deep breaths"
+      ],
+      "Dry cough": [
+        "I have been coughing a lot"
+      ],
+      "Hoarseness": [
+        "I feel a little more hoarse"
+      ],
+      "Nighttime symptoms": [
+        "maybe like every other day"
+      ],
+      "Nocturnal wheezing": [
+        "one night when she had some issues"
+      ],
+      "Phlegm": [
+        "maybe some more phlegm"
+      ],
+      "Shortness of breath": [
+        "a little short of breath",
+        "feeling very short of breath",
+        "harder to get a whole breath"
+      ],
+      "Wheezing": [
+        "I've been wheezing a lot, actually",
+        "she's been quite wheezy"
+      ],
+      "absent abdominal pain": [
+        "no pain in my belly"
+      ],
+      "absent back or muscle pain": [
+        "back or muscle pain"
+      ],
+      "absent chest pain": [
+        "No no chest pain",
+        "no, no chest pain"
+      ],
+      "absent chills": [
+        "He didn't have any chills"
+      ],
+      "absent chills/night sweats": [
+        "any chills or night sweats"
+      ],
+      "absent difficulty breathing": [
+        "any difficulty breathing"
+      ],
+      "absent fever": [
+        "He didn't seem hot",
+        "feverish in the last little while",
+        "no fevers"
+      ],
+      "absent headache": [
+        "No, no headaches",
+        "So no headaches?",
+        "no headaches"
+      ],
+      "absent joint pain": [
+        "do you have any other joint pain?"
+      ],
+      "absent loss of taste/smell": [
+        "taste and smell things normally"
+      ],
+      "absent muscle ache": [
+        "any muscle ache or general weakness"
+      ],
+      "absent palpitations": [
+        "Does your heart ever flutter?"
+      ],
+      "absent shortness of breath": [
+        "doesn't get short of breath"
+      ],
+      "absent sore throat": [
+        "any sore throat",
+        "have you had a sore throat"
+      ],
+      "absent wheezing": [
+        "wheezing or anything like that"
+      ],
+      "breathing faster": [
+        "I kind of start breathing faster"
+      ],
+      "chest discomfort": [
+        "I feel some discomfort"
+      ],
+      "chest pain": [
+        "Chest pain.",
+        "pain kinda on the right"
+      ],
+      "chest pain with coughing": [
+        "it kinda hurts when I cough now"
+      ],
+      "chest soreness": [
+        "my chest hurts a little bit"
+      ],
+      "chills": [
+        "I've been feeling a bit chilly",
+        "getting the chills"
+      ],
+      "cough": [
+        "I've just been coughing a lot more",
+        "cough for the past two weeks",
+        "had a cough for like three months",
+        "pretty bad cough"
+      ],
+      "decreased appetite": [
+        "doesn't seem to have a big appetite",
+        "haven't really been eating a lot"
+      ],
+      "diarrhea": [
+        "as well as diarrhea"
+      ],
+      "difficulty breathing": [
+        "you've also had some difficulty breathing"
+      ],
+      "difficulty deep breathing": [
+        "hard to get a deep breath"
+      ],
+      "difficulty swallowing": [
+        "having some issues swallowing food"
+      ],
+      "dry cough": [
+        "I've had this cough for the past four",
+        "It's mostly a dry cough",
+        "a bit of like a cough",
+        "a dry cough",
+        "having this really dry cough",
+        "it feels dry like it's on its way",
+        "it's a dry cough",
+        "mild dry cough"
+      ],
+      "dyspnea on exertion": [
+        "a little bit winded doing things"
+      ],
+      "fatigue": [
+        "A little bit",
+        "I felt tired, maybe not weak",
+        "I'm a little tired now",
+        "I'm tired",
+        "Just like super tired",
+        "he was really tired",
+        "just a little bit tired"
+      ],
+      "fever": [
+        "I felt really hot yesterday",
+        "I have felt really hot",
+        "I started getting fever",
+        "may have had a fever last night",
+        "terrible fever for the past three days",
+        "today he actually has a fever"
+      ],
+      "flu-like symptoms": [
+        "had all those flu symptoms"
+      ],
+      "green sputum": [
+        "It's kind of like greenish"
+      ],
+      "green-yellow sputum": [
+        "green yellowy sputum"
+      ],
+      "headache": [
+        "I have had a little bit",
+        "Maybe a little bit, yeah",
+        "my head’s pounding",
+        "started with just like a headache"
+      ],
+      "hemoptysis": [
+        "little bit of blood",
+        "little spots of red"
+      ],
+      "loss of smell": [
+        "I can't smell things as well",
+        "kind of losing my smell",
+        "yeah, kind of"
+      ],
+      "loss of taste": [
+        "couldn't really taste my breakfast",
+        "losing his sense of taste",
+        "lost my sense of taste as well"
+      ],
+      "malaise": [
+        "I just feel kinda crappy overall"
+      ],
+      "mucus production": [
+        "whitish clear kind of mucus"
+      ],
+      "muscle ache": [
+        "there has been some muscle ache"
+      ],
+      "muscle aches": [
+        "I feel kind of overall achy",
+        "my muscles all ache"
+      ],
+      "nasal congestion": [
+        "I've had the stuffy nose",
+        "a little bit like plugged up"
+      ],
+      "nausea": [
+        "I'm having some nausea today"
+      ],
+      "pleuritic chest pain": [
+        "deep breath makes it feel pretty bad"
+      ],
+      "post nasal drip": [
+        "post nasal drip"
+      ],
+      "productive cough": [
+        "I've been coughing up this like gunk"
+      ],
+      "rash": [
+        "I get a rash"
+      ],
+      "redness": [
+        "it's still kind of red"
+      ],
+      "reduced sense of taste": [
+        "maybe taste a little bit but not smell"
+      ],
+      "runny nose": [
+        "I did initially yeah",
+        "I have had that for the past couple",
+        "a bit of like a look at runny",
+        "a runny nose for the past week",
+        "bit of 1 back in the day"
+      ],
+      "scratchy throat": [
+        "my throat feels really scratchy"
+      ],
+      "seizure": [
+        "I had a seizure last night"
+      ],
+      "sharp pain with deep breath": [
+        "sharp, strong pain uh when I take a"
+      ],
+      "shortness of breath": [
+        "feeling just a bit short of breath",
+        "feeling really short of breath",
+        "harder to breathe than usual",
+        "suddenly feeling very short of breath"
+      ],
+      "sinus pressure": [
+        "pressure in the sinus area"
+      ],
+      "sleep disturbance": [
+        "my sleep hasn't been great"
+      ],
+      "sore throat": [
+        "I did initially",
+        "I had a sore throat, well I still",
+        "starting to feel a little bit like that",
+        "starts to feel a little raw",
+        "the sore throat it started about four days"
+      ],
+      "soreness": [
+        "starting to just feel a bit sore"
+      ],
+      "stress": [
+        "besides just kind of feeling stressed"
+      ],
+      "stuffy nose": [
+        "I had a stuffy nose"
+      ],
+      "subjective fever": [
+        "feeling like hot at night"
+      ],
+      "tenderness": [
+        "red and tender there"
+      ],
+      "vomiting": [
+        "I had some vomiting yesterday"
+      ],
+      "weakness": [
+        "I feel a bit weak"
+      ],
+      "worsening cough": [
+        "coughing more often"
+      ],
+      "yellow sputum": [
+        "this past week it's been more yellow",
+        "yellow custard"
+      ]
+    },
+    "TREATMENT": {
+      "14-day isolation": [
+        "he isolate for 14 days"
+      ],
+      "Advil": [
+        "I've tried Advil"
+      ],
+      "Alka-Seltzer": [
+        "I've even tried like a like an Alka-Seltzer"
+      ],
+      "Avodart": [
+        "I take avodart"
+      ],
+      "Bronchodilator puffer": [
+        "my bronchodilator helps"
+      ],
+      "Claritin": [
+        "I'll take like Claritin"
+      ],
+      "Keppra": [
+        "I'm taking Keppra"
+      ],
+      "Lipitor": [
+        "Lipitor"
+      ],
+      "Maintenance inhaler": [
+        "the one that um I take every day"
+      ],
+      "NSAIDs": [
+        "Tylenol or anseads for muscle ache"
+      ],
+      "Ramipril": [
+        "I take um Ramipril"
+      ],
+      "Reactine": [
+        "Sometimes she takes like Reactine"
+      ],
+      "Rescue puffer": [
+        "try having those rescue puffers"
+      ],
+      "Salbutamol": [
+        "I take the, uh, salbutamol"
+      ],
+      "Spiriva": [
+        "It's called spiriva"
+      ],
+      "Tums": [
+        "I take a tums here and there"
+      ],
+      "Tylenol": [
+        "I've tried Tylenol",
+        "sometimes a Tylenol",
+        "taken some Tylenol at home",
+        "when I take some Tylenol"
+      ],
+      "Tylenol cold": [
+        "like Tylenol cold"
+      ],
+      "Ventolin": [
+        "I'm on this one called Ventilin"
+      ],
+      "allergy shots": [
+        "some years I've gotten allergy shots"
+      ],
+      "antibiotics": [
+        "as well as antibiotics"
+      ],
+      "atorvastatin": [
+        "Just a Torva Staten"
+      ],
+      "decongestants": [
+        "I've tried like decongestants"
+      ],
+      "dietary modification": [
+        "avoid the foods that make things worse"
+      ],
+      "diuretic": [
+        "I was on like a diuretic"
+      ],
+      "hydration": [
+        "making sure you're well hydrated"
+      ],
+      "inhalers": [
+        "manageable with my puffers"
+      ],
+      "insulin": [
+        "you have your insulin medication"
+      ],
+      "isolation": [
+        "will have to isolate until the result"
+      ],
+      "lifestyle modifications": [
+        "try to change my lifestyle"
+      ],
+      "long acting beta agonist": [
+        "I'm on a long acting beta agonist"
+      ],
+      "maintenance inhaler": [
+        "one that I use every day"
+      ],
+      "moisturizing creams": [
+        "Just like moisturizing creams"
+      ],
+      "multivitamin": [
+        "I take like a multi vitamin"
+      ],
+      "multivitamins": [
+        "I just take multivitamins"
+      ],
+      "oral contraceptive (Deyo)": [
+        "Deyo"
+      ],
+      "painkillers": [
+        "I've tried some painkillers"
+      ],
+      "penicillin": [
+        "Penicillin"
+      ],
+      "prophylactic antibiotics": [
+        "put you on antibiotics"
+      ],
+      "rescue inhaler": [
+        "the one that I use when"
+      ],
+      "salt water gargle": [
+        "I've tried gargling with salt water"
+      ],
+      "self-isolation": [
+        "Try to self isolate as much as possible",
+        "have to self isolate",
+        "have you and your husband self isolate",
+        "you should isolate for 14 days"
+      ],
+      "statin": [
+        "I take a uh statin"
+      ],
+      "steroids": [
+        "will also give you some steroids"
+      ],
+      "supplemental oxygen": [
+        "give you some extra oxygen if you need"
+      ],
+      "vitamins": [
+        "I also take a couple of vitamins"
+      ]
+    }
+  },
+  "edge_examples": [
+    {
+      "type": "LOCATED_AT",
+      "src_text": "nasal congestion",
+      "src_type": "SYMPTOM",
+      "tgt_text": "nose",
+      "tgt_type": "LOCATION"
+    },
+    {
+      "type": "INDICATES",
+      "src_text": "nasal congestion",
+      "src_type": "SYMPTOM",
+      "tgt_text": "viral infection / common cold",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "TAKEN_FOR",
+      "src_text": "insulin",
+      "src_type": "TREATMENT",
+      "tgt_text": "type 1 diabetes",
+      "tgt_type": "MEDICAL_HISTORY"
+    },
+    {
+      "type": "TAKEN_FOR",
+      "src_text": "decongestants",
+      "src_type": "TREATMENT",
+      "tgt_text": "nasal congestion",
+      "tgt_type": "SYMPTOM"
+    },
+    {
+      "type": "TAKEN_FOR",
+      "src_text": "Tylenol cold",
+      "src_type": "TREATMENT",
+      "tgt_text": "viral infection / common cold",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "RULES_OUT",
+      "src_text": "COVID swab",
+      "src_type": "PROCEDURE",
+      "tgt_text": "COVID-19",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "CAUSES",
+      "src_text": "daycare exposure",
+      "src_type": "MEDICAL_HISTORY",
+      "tgt_text": "viral infection / common cold",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "CAUSES",
+      "src_text": "smoking",
+      "src_type": "MEDICAL_HISTORY",
+      "tgt_text": "COPD",
+      "tgt_type": "MEDICAL_HISTORY"
+    },
+    {
+      "type": "LOCATED_AT",
+      "src_text": "chest X-ray",
+      "src_type": "PROCEDURE",
+      "tgt_text": "chest",
+      "tgt_type": "LOCATION"
+    },
+    {
+      "type": "INDICATES",
+      "src_text": "COVID swab",
+      "src_type": "PROCEDURE",
+      "tgt_text": "COVID-19",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "RULES_OUT",
+      "src_text": "fever",
+      "src_type": "SYMPTOM",
+      "tgt_text": "asthma",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "CONFIRMS",
+      "src_text": "temperature ~101 F",
+      "src_type": "LAB_RESULT",
+      "tgt_text": "fever",
+      "tgt_type": "SYMPTOM"
+    },
+    {
+      "type": "INDICATES",
+      "src_text": "possible exposure hiking",
+      "src_type": "MEDICAL_HISTORY",
+      "tgt_text": "COVID-19",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "CAUSES",
+      "src_text": "cough",
+      "src_type": "SYMPTOM",
+      "tgt_text": "chest soreness",
+      "tgt_type": "SYMPTOM"
+    },
+    {
+      "type": "CAUSES",
+      "src_text": "respiratory infection",
+      "src_type": "DIAGNOSIS",
+      "tgt_text": "COPD exacerbation",
+      "tgt_type": "DIAGNOSIS"
+    },
+    {
+      "type": "LOCATED_AT",
+      "src_text": "COPD",
+      "src_type": "MEDICAL_HISTORY",
+      "tgt_text": "lungs",
+      "tgt_type": "LOCATION"
+    },
+    {
+      "type": "INDICATES",
+      "src_text": "seizure",
+      "src_type": "SYMPTOM",
+      "tgt_text": "epilepsy",
+      "tgt_type": "MEDICAL_HISTORY"
+    },
+    {
+      "type": "CAUSES",
+      "src_text": "missed medication dose",
+      "src_type": "MEDICAL_HISTORY",
+      "tgt_text": "seizure",
+      "tgt_type": "SYMPTOM"
+    },
+    {
+      "type": "INDICATES",
+      "src_text": "Family history of asthma",
+      "src_type": "MEDICAL_HISTORY",
+      "tgt_text": "Asthma",
+      "tgt_type": "MEDICAL_HISTORY"
+    },
+    {
+      "type": "CAUSES",
+      "src_text": "penicillin",
+      "src_type": "TREATMENT",
+      "tgt_text": "rash",
+      "tgt_type": "SYMPTOM"
+    },
+    {
+      "type": "LOCATED_AT",
+      "src_text": "tick bite",
+      "src_type": "DIAGNOSIS",
+      "tgt_text": "behind left knee",
+      "tgt_type": "LOCATION"
+    },
+    {
+      "type": "INDICATES",
+      "src_text": "tick bite",
+      "src_type": "DIAGNOSIS",
+      "tgt_text": "Lyme disease",
+      "tgt_type": "DIAGNOSIS"
+    }
+  ]
+}

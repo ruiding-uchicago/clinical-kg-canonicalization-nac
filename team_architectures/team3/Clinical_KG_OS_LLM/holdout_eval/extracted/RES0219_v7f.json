@@ -1,0 +1,385 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "wheezing",
+      "type": "SYMPTOM",
+      "evidence": "wheezing at night",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "coughing",
+      "type": "SYMPTOM",
+      "evidence": "coughing a lot",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "mostly dry cough",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_004",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "short of breath",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_005",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "chest pain is absent",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_006",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "absent fever",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_007",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "no chills",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_008",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "evidence": "nose has been running",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_009",
+      "text": "itchy eyes",
+      "type": "SYMPTOM",
+      "evidence": "eyes are itchy",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_010",
+      "text": "tight chest",
+      "type": "SYMPTOM",
+      "evidence": "tight than painful",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_011",
+      "text": "asthma",
+      "type": "DIAGNOSIS",
+      "evidence": "yes, mild asthma",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_012",
+      "text": "allergies",
+      "type": "DIAGNOSIS",
+      "evidence": "usually only bothers me with allergies",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_013",
+      "text": "asthma flare",
+      "type": "DIAGNOSIS",
+      "evidence": "sounds like a mild asthma flare",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_014",
+      "text": "pneumonia",
+      "type": "DIAGNOSIS",
+      "evidence": "signs that make pneumonia likely",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_015",
+      "text": "albuterol",
+      "type": "TREATMENT",
+      "evidence": "I have albuterol",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_016",
+      "text": "inhaler",
+      "type": "TREATMENT",
+      "evidence": "add a low-dose inhaled steroid",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_017",
+      "text": "steroids",
+      "type": "TREATMENT",
+      "evidence": "took steroids once years ago",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_018",
+      "text": "allergy medicine",
+      "type": "TREATMENT",
+      "evidence": "keep taking your allergy medicine",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_019",
+      "text": "lung exam",
+      "type": "PROCEDURE",
+      "evidence": "listen to your lungs",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_020",
+      "text": "oxygen check",
+      "type": "PROCEDURE",
+      "evidence": "check your oxygen",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_021",
+      "text": "x-ray",
+      "type": "PROCEDURE",
+      "evidence": "need an x-ray",
+      "turn_id": "D-20"
+    },
+    {
+      "id": "N_022",
+      "text": "chest",
+      "type": "LOCATION",
+      "evidence": "chest",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_023",
+      "text": "nose",
+      "type": "LOCATION",
+      "evidence": "nose has been running",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_024",
+      "text": "asthma",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "yes, mild asthma",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_025",
+      "text": "allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "allergy season has been bad",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_026",
+      "text": "cat exposure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "live with a cat",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_027",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I don't smoke",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_028",
+      "text": "no drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No known drug allergies",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_029",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No medical problems besides asthma or allergies",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_030",
+      "text": "steroids use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "took steroids once years ago",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_031",
+      "text": "inhaled steroid",
+      "type": "TREATMENT",
+      "evidence": "add a low-dose inhaled steroid",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_032",
+      "text": "mild asthma",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Yes, mild asthma.",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_033",
+      "text": "allergy season",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "My allergy season has been pretty bad",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_034",
+      "text": "oxygen level normal",
+      "type": "LAB_RESULT",
+      "evidence": "Your oxygen level is normal",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_035",
+      "text": "allergic asthma",
+      "type": "DIAGNOSIS",
+      "evidence": "Yes, mild asthma. It usually only bothers me with allergies.",
+      "turn_id": "P-7"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "wheeze indicates flare",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "cough indicates flare",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "shortness indicates flare",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_023",
+      "type": "LOCATED_AT",
+      "evidence": "runny nose at nose",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_022",
+      "type": "LOCATED_AT",
+      "evidence": "tight chest at chest",
+      "turn_id": "D-5"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_022",
+      "type": "LOCATED_AT",
+      "evidence": "wheeze at chest",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_022",
+      "type": "LOCATED_AT",
+      "evidence": "shortness at chest",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_012",
+      "type": "CAUSES",
+      "evidence": "cat exposure causes allergies",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_013",
+      "type": "CAUSES",
+      "evidence": "allergies cause flare",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_015",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "albuterol for flare",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "steroids for flare",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_012",
+      "type": "TAKEN_FOR",
+      "evidence": "allergy medicine for allergies",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_014",
+      "type": "RULES_OUT",
+      "evidence": "lung exam rules pneumonia",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "dry cough indicates flare",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "runny nose indicates allergies",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "itchy eyes indicate allergies",
+      "turn_id": "P-8"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 28,
+    "pass2_nodes": 7,
+    "edges_raw": 16,
+    "final_nodes": 35,
+    "final_edges": 16
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 2402,
+      "completion_tokens": 5928
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 1773,
+      "completion_tokens": 9217
+    },
+    "pass3_relations": {
+      "prompt_tokens": 1595,
+      "completion_tokens": 4849
+    }
+  }
+}

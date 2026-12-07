@@ -1,0 +1,533 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "Headache (Scale 7/10)",
+      "type": "SYMPTOM",
+      "evidence": "[P-8] Uh the headache, probably like 7.",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_002",
+      "text": "Dry cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-12] It's mostly a dry cough",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_003",
+      "text": "Nausea",
+      "type": "SYMPTOM",
+      "evidence": "[P-32] I'm having some nausea today",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_004",
+      "text": "Vomiting",
+      "type": "SYMPTOM",
+      "evidence": "[P-32] I had some vomiting yesterday",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_005",
+      "text": "Diarrhea",
+      "type": "SYMPTOM",
+      "evidence": "[P-28] starting getting some diarrhea",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_006",
+      "text": "Liquid stools",
+      "type": "SYMPTOM",
+      "evidence": "[P-28] started getting some liquid stools",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_007",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "[P-24] losing my smell",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_008",
+      "text": "Fatigue",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] just a little bit tired",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_009",
+      "text": "Absent sputum",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] No sputum",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_010",
+      "text": "Absent blood in sputum",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] No blood",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_011",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] No shortness of breath",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_012",
+      "text": "Absent wheezing",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] No wheezing",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_013",
+      "text": "Absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-16] No chest pain",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_014",
+      "text": "Absent fevers",
+      "type": "SYMPTOM",
+      "evidence": "[P-18] No fevers",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_015",
+      "text": "Absent chills",
+      "type": "SYMPTOM",
+      "evidence": "[P-18] No chills",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_016",
+      "text": "Absent weight loss",
+      "type": "SYMPTOM",
+      "evidence": "[P-17] No weight loss",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_017",
+      "text": "Absent rashes",
+      "type": "SYMPTOM",
+      "evidence": "[P-20] No rashes",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_018",
+      "text": "Absent changes in vision",
+      "type": "SYMPTOM",
+      "evidence": "[P-21] No changes in vision",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_019",
+      "text": "Absent changes in hearing",
+      "type": "SYMPTOM",
+      "evidence": "[P-21] No changes in hearing",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_020",
+      "text": "Absent eye discharge",
+      "type": "SYMPTOM",
+      "evidence": "[P-22] No discharge",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_021",
+      "text": "Absent stuffy or runny nose",
+      "type": "SYMPTOM",
+      "evidence": "[P-23] No stuffy or runny nose",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_022",
+      "text": "Absent dizziness",
+      "type": "SYMPTOM",
+      "evidence": "[P-25] No dizziness",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_023",
+      "text": "Absent fainting spells",
+      "type": "SYMPTOM",
+      "evidence": "[P-25] No fainting spells",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_024",
+      "text": "Absent confusion",
+      "type": "SYMPTOM",
+      "evidence": "[P-26] No confusion",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_025",
+      "text": "Absent memory loss",
+      "type": "SYMPTOM",
+      "evidence": "[P-26] No memory loss",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_026",
+      "text": "Absent joint pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-27] No joint pains",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_027",
+      "text": "Absent muscle aches",
+      "type": "SYMPTOM",
+      "evidence": "[P-27] No muscle aches",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_028",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "[D-52] rule out covid",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_029",
+      "text": "Hydration",
+      "type": "TREATMENT",
+      "evidence": "[D-52] well hydrated",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_030",
+      "text": "Antipyretics",
+      "type": "TREATMENT",
+      "evidence": "[D-52] Tylenol for fevers",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_031",
+      "text": "NSAIDs",
+      "type": "TREATMENT",
+      "evidence": "[D-52] Tylenol or anseads for muscle ache",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_032",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "[D-52] take a swab",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_033",
+      "text": "Top of head",
+      "type": "LOCATION",
+      "evidence": "[P-5] top of your head",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_034",
+      "text": "Forehead",
+      "type": "LOCATION",
+      "evidence": "[P-5] forehead",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_035",
+      "text": "No medications",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-38] don't really even take any medications",
+      "turn_id": "P-38"
+    },
+    {
+      "id": "N_036",
+      "text": "Up to date immunizations",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-39] up to date with her immunizations",
+      "turn_id": "P-39"
+    },
+    {
+      "id": "N_037",
+      "text": "No allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-40] not that I know",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_038",
+      "text": "Viral illness",
+      "type": "DIAGNOSIS",
+      "evidence": "[D-52] could be another viral illness that's going around this time of year",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_039",
+      "text": "Isolation",
+      "type": "TREATMENT",
+      "evidence": "[D-52] isolate for 14 days",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_040",
+      "text": "Contact tracing",
+      "type": "TREATMENT",
+      "evidence": "[D-52] public health will be in touch with you to do some contact tracing",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_041",
+      "text": "Workplace exposure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-47] contact with someone at work",
+      "turn_id": "P-47"
+    },
+    {
+      "id": "N_042",
+      "text": "Bilateral headache",
+      "type": "SYMPTOM",
+      "evidence": "[P-5] top of your head on both sides",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_043",
+      "text": "Transient smell loss",
+      "type": "SYMPTOM",
+      "evidence": "[P-24] losing my smell over the last I would say one day",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_044",
+      "text": "Marijuana",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-43] I've tried a couple times",
+      "turn_id": "P-43"
+    },
+    {
+      "id": "N_045",
+      "text": "Absence of family history of heart disease",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-41] no family history of ... heart conditions",
+      "turn_id": "P-41"
+    },
+    {
+      "id": "N_046",
+      "text": "2 episodes of vomiting",
+      "type": "SYMPTOM",
+      "evidence": "[P-32] I vomited two times",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_047",
+      "text": "Car dealership",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-48] I work at a car dealership",
+      "turn_id": "P-48"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_033",
+      "type": "LOCATED_AT",
+      "evidence": "[P-5] P: It's kind of like my forehead in the top of my head on both sides.",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_034",
+      "type": "LOCATED_AT",
+      "evidence": "[P-5] P: It's kind of like my forehead in the top of my head on both sides.",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_042",
+      "type": "LOCATED_AT",
+      "evidence": "[P-5] P: It's kind of like my forehead in the top of my head on both sides.",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...so the first thing we want to rule out as covid because a lot of your symptoms overlap...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...overlapping...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...overlapping...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...overlapping...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...overlapping...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...overlapping...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_038",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...if it's not covid, it could be another viral illness...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_038",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...if it's not covid, it could be another viral illness...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_038",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...if it's not covid, it could be another viral illness...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_043",
+      "target_id": "N_028",
+      "type": "INDICATES",
+      "evidence": "[D-52] D: ...overlapping...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...making sure you're well hydrated... [P-30] P: No, I've been trying to keep hydrated.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_028",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...taking antipyretics like Tylenol for fever's if you get any.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_031",
+      "target_id": "N_027",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...take Tylenol or NSAIDs for muscle ache...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_032",
+      "target_id": "N_028",
+      "type": "RULES_OUT",
+      "evidence": "[D-52] D: ...so the first thing we want to rule out as covid... we'll take a swab...",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_028",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...you should isolate for 14 days.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_040",
+      "target_id": "N_028",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...public health will be in touch with you to do some contact tracing.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_047",
+      "target_id": "N_041",
+      "type": "CAUSES",
+      "evidence": "[P-48] P: I work at a car dealership.",
+      "turn_id": "P-48"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...taking antipyretics like Tylenol for fever's if you get any. And you can also take Tylenol or NSAIDs for muscle ache, joint pains, anything like that.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_004",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...making sure you're well hydrated.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_003",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...making sure you're well hydrated.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_038",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...if it's not covid, it could be another viral illness that's going around this time of year... you should isolate for 14 days.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_040",
+      "target_id": "N_038",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-52] D: ...if it's not covid, it could be another viral illness that's going around this time of year... But if it's not covid... public health will be in touch with you to do some contact tracing.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_041",
+      "target_id": "N_028",
+      "type": "CAUSES",
+      "evidence": "[D-52] D: ...we'll take a swab... And if your results are positive... to do some contact tracing.",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_032",
+      "target_id": "N_038",
+      "type": "RULES_OUT",
+      "evidence": "[D-52] D: ...if it's not covid, it could be another viral illness that's going around this time of year... we'll take a swab...",
+      "turn_id": "D-52"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 29278,
+    "completion_tokens": 49606
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

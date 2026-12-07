@@ -1,0 +1,217 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "Cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] P: Yeah, I um I've had this cough for the past two weeks and it just doesn't go.",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_002",
+      "text": "Clear mucus",
+      "type": "SYMPTOM",
+      "evidence": "[P-6] P: Maybe for the first four or five days there was this like whitish clear kind of mucus...",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_003",
+      "text": "Dry cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-5] P: There was some mucus um earlier on, but now it's it's all, it’s a dry cough.",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_004",
+      "text": "Chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] P: No, but I guess like sometimes when I'm coughing too much my chest hurts a little bit.",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_005",
+      "text": "Sore throat",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] P: Um I did initially um for the first two or three days and then that got better.",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_006",
+      "text": "Runny nose",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] P: I did initially yeah, I have like had all those flu symptoms for the first couple of days, but the cough just kinda stayed. Everything else resolved in the first uhm three or four days I would say.",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_007",
+      "text": "Fever",
+      "type": "SYMPTOM",
+      "evidence": "[D-12] D: Have you noticed any fevers?",
+      "turn_id": "D-12"
+    },
+    {
+      "id": "N_008",
+      "text": "Absence of fever",
+      "type": "SYMPTOM",
+      "evidence": "[P-12] P: Uhm, no.",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_009",
+      "text": "Absence of difficulty breathing",
+      "type": "SYMPTOM",
+      "evidence": "[P-11] P: No.",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_010",
+      "text": "Absence of nausea",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] P: No.",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_011",
+      "text": "Absence of vomiting",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] P: No.",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_012",
+      "text": "Absence of belly pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-20] P: Uhm, no.",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_013",
+      "text": "Negative COVID-19 test",
+      "type": "LAB_RESULT",
+      "evidence": "[P-35] P: I have had the covid test and I don't have it",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_014",
+      "text": "No sick contacts",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-17] P: I I work at the hospital, but. Um I'm wearing PPE all the time, and I'm very careful so.",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_015",
+      "text": "No travel outside province",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-18] P: No.",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_016",
+      "text": "No past respiratory problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-21] P: No.",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_017",
+      "text": "No family history of respiratory problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-28] P: No.",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_018",
+      "text": "No family history of heart problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-28] P: No.",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_019",
+      "text": "No smoking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-31] P: Uh I don’t, no.",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_020",
+      "text": "Occasional alcohol consumption",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-32] P: Um occasionally. On Christmas.",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_021",
+      "text": "Hospital work",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-17] P: I I work at the hospital",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_022",
+      "text": "Acid reflux",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-22] P: I’ve got acid reflux",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_023",
+      "text": "Anxiety",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-22] P: I also have anxiety.",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_024",
+      "text": "Hay fever",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-27] P: Just hay fever.",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_025",
+      "text": "Heart and lung auscultation",
+      "type": "PROCEDURE",
+      "evidence": "[D-37] D: I'm gonna have a quick listen to your heart and lungs",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_026",
+      "text": "Physical exam",
+      "type": "PROCEDURE",
+      "evidence": "[D-37] D: I'll do a quick physical exam",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_027",
+      "text": "COVID-19 test",
+      "type": "PROCEDURE",
+      "evidence": "[P-36] P: I had the test done when I first started having symptoms about two weeks ago?",
+      "turn_id": "P-36"
+    },
+    {
+      "id": "N_028",
+      "text": "Avoid acidic foods and chocolates",
+      "type": "TREATMENT",
+      "evidence": "[P-25] P: I just avoid right now, I'm just trying to avoid the foods that make things worse for me... I quite like acidic foods and chocolates and things like that.",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_029",
+      "text": "No anxiety medication",
+      "type": "TREATMENT",
+      "evidence": "[P-23] P: I I used to, not anymore. I used to take. I used to take something for anxiety two three years ago.",
+      "turn_id": "P-23"
+    }
+  ],
+  "edges": [],
+  "_usage": {
+    "prompt_tokens": 11707,
+    "completion_tokens": 27059
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

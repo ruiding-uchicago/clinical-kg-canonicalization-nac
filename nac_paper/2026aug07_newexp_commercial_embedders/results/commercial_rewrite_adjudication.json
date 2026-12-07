@@ -1,0 +1,188 @@
+{
+  "arms": {
+    "gpt-5.2": {
+      "is_commercial": true,
+      "n_nodes": 367,
+      "n_rewrites": 39,
+      "rewrite_rate": 0.1063,
+      "n_wrong": 12,
+      "wrong_rate": 0.3077,
+      "n_wrong_leave_one_out": 12,
+      "wrong_rate_leave_one_out": 0.3077,
+      "n_polarity_catches": 1,
+      "polarity_catches": [
+        {
+          "node_id": "E_0008",
+          "type": "SYMPTOM",
+          "text_original": "absent runny nose",
+          "text_proposed": "runny nose",
+          "cosine": 0.8559,
+          "student_is_negative": true,
+          "label_is_negative": false
+        }
+      ],
+      "fleiss_kappa_4judges": 0.5776,
+      "category_counts": {
+        "D": 27,
+        "A": 3,
+        "B": 9
+      }
+    },
+    "claude-sonnet-4-5": {
+      "is_commercial": true,
+      "n_nodes": 289,
+      "n_rewrites": 32,
+      "rewrite_rate": 0.1107,
+      "n_wrong": 10,
+      "wrong_rate": 0.3125,
+      "n_wrong_leave_one_out": 10,
+      "wrong_rate_leave_one_out": 0.3125,
+      "n_polarity_catches": 1,
+      "polarity_catches": [
+        {
+          "node_id": "E_0007",
+          "type": "SYMPTOM",
+          "text_original": "absent runny nose",
+          "text_proposed": "runny nose",
+          "cosine": 0.8559,
+          "student_is_negative": true,
+          "label_is_negative": false
+        }
+      ],
+      "fleiss_kappa_4judges": 0.7234,
+      "category_counts": {
+        "D": 22,
+        "A": 2,
+        "B": 8
+      }
+    },
+    "gemini-3-flash": {
+      "is_commercial": true,
+      "n_nodes": 231,
+      "n_rewrites": 33,
+      "rewrite_rate": 0.1429,
+      "n_wrong": 9,
+      "wrong_rate": 0.2727,
+      "n_wrong_leave_one_out": 10,
+      "wrong_rate_leave_one_out": 0.303,
+      "n_polarity_catches": 1,
+      "polarity_catches": [
+        {
+          "node_id": "E_0097",
+          "type": "SYMPTOM",
+          "text_original": "absent runny nose",
+          "text_proposed": "runny nose",
+          "cosine": 0.8559,
+          "student_is_negative": true,
+          "label_is_negative": false
+        }
+      ],
+      "fleiss_kappa_4judges": 0.7212,
+      "category_counts": {
+        "D": 24,
+        "A": 3,
+        "B": 6
+      }
+    },
+    "grok-4-1": {
+      "is_commercial": true,
+      "n_nodes": 167,
+      "n_rewrites": 14,
+      "rewrite_rate": 0.0838,
+      "n_wrong": 7,
+      "wrong_rate": 0.5,
+      "n_wrong_leave_one_out": 6,
+      "wrong_rate_leave_one_out": 0.4286,
+      "n_polarity_catches": 1,
+      "polarity_catches": [
+        {
+          "node_id": "E_0021",
+          "type": "SYMPTOM",
+          "text_original": "absent runny nose",
+          "text_proposed": "runny nose",
+          "cosine": 0.8559,
+          "student_is_negative": true,
+          "label_is_negative": false
+        }
+      ],
+      "fleiss_kappa_4judges": 0.727,
+      "category_counts": {
+        "A": 1,
+        "D": 7,
+        "B": 6
+      }
+    },
+    "glm-4.7-flash": {
+      "is_commercial": false,
+      "n_nodes": 223,
+      "n_rewrites": 25,
+      "rewrite_rate": 0.1121,
+      "n_wrong": 8,
+      "wrong_rate": 0.32,
+      "n_wrong_leave_one_out": 8,
+      "wrong_rate_leave_one_out": 0.32,
+      "n_polarity_catches": 2,
+      "polarity_catches": [
+        {
+          "node_id": "E_0029",
+          "type": "SYMPTOM",
+          "text_original": "absent runny nose",
+          "text_proposed": "runny nose",
+          "cosine": 0.8559,
+          "student_is_negative": true,
+          "label_is_negative": false
+        },
+        {
+          "node_id": "E_0100",
+          "type": "SYMPTOM",
+          "text_original": "absent sense of smell",
+          "text_proposed": "loss of smell",
+          "cosine": 0.8727,
+          "student_is_negative": true,
+          "label_is_negative": false
+        }
+      ],
+      "fleiss_kappa_4judges": 0.6526,
+      "category_counts": {
+        "D": 17,
+        "A": 2,
+        "B": 6
+      }
+    },
+    "qwen3-14b": {
+      "is_commercial": false,
+      "n_nodes": 201,
+      "n_rewrites": 30,
+      "rewrite_rate": 0.1493,
+      "n_wrong": 12,
+      "wrong_rate": 0.4,
+      "n_wrong_leave_one_out": 12,
+      "wrong_rate_leave_one_out": 0.4,
+      "n_polarity_catches": 1,
+      "polarity_catches": [
+        {
+          "node_id": "E_0005",
+          "type": "SYMPTOM",
+          "text_original": "absent runny nose",
+          "text_proposed": "runny nose",
+          "cosine": 0.8559,
+          "student_is_negative": true,
+          "label_is_negative": false
+        }
+      ],
+      "fleiss_kappa_4judges": 0.8224,
+      "category_counts": {
+        "B": 6,
+        "A": 6,
+        "D": 18
+      }
+    }
+  },
+  "reference": {
+    "hackathon_teams_wrong_rate": 0.225,
+    "hackathon_n": 120,
+    "aci_bench_wrong_rate": 0.355,
+    "aci_bench_n": 31
+  },
+  "caveat": "Descriptive. Per-arm n is 14-39 rewrites, so per-arm rates carry wide CIs; the interpretable quantity is that every arm lands in the same band, not the ranking among them."
+}

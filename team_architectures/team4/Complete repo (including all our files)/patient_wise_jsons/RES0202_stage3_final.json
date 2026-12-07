@@ -1,0 +1,251 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "cough"
+    },
+    {
+      "id": "N_001",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "fever"
+    },
+    {
+      "id": "N_002",
+      "text": "101",
+      "type": "LAB_RESULT",
+      "turn_id": "P-2",
+      "evidence": "101"
+    },
+    {
+      "id": "N_003",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "turn_id": "P-16",
+      "evidence": "runny nose"
+    },
+    {
+      "id": "N_004",
+      "text": "wheezing",
+      "type": "SYMPTOM",
+      "turn_id": "P-7",
+      "evidence": "absent wheezing"
+    },
+    {
+      "id": "N_005",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "turn_id": "P-8",
+      "evidence": "absent shortness of breath"
+    },
+    {
+      "id": "N_006",
+      "text": "sputum",
+      "type": "SYMPTOM",
+      "turn_id": "P-6",
+      "evidence": "absent sputum"
+    },
+    {
+      "id": "N_007",
+      "text": "chest pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-13",
+      "evidence": "absent chest pain"
+    },
+    {
+      "id": "N_008",
+      "text": "loss of appetite",
+      "type": "SYMPTOM",
+      "turn_id": "P-15",
+      "evidence": "does not have a big appetite"
+    },
+    {
+      "id": "N_009",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "turn_id": "P-14",
+      "evidence": "absent sore throat"
+    },
+    {
+      "id": "N_010",
+      "text": "smell or taste issues",
+      "type": "SYMPTOM",
+      "turn_id": "P-17",
+      "evidence": "absent smell or taste"
+    },
+    {
+      "id": "N_011",
+      "text": "vision issues",
+      "type": "SYMPTOM",
+      "turn_id": "P-18",
+      "evidence": "absent vision issues"
+    },
+    {
+      "id": "N_012",
+      "text": "hearing issues",
+      "type": "SYMPTOM",
+      "turn_id": "P-18",
+      "evidence": "absent hearing issues"
+    },
+    {
+      "id": "N_013",
+      "text": "chills",
+      "type": "SYMPTOM",
+      "turn_id": "P-19",
+      "evidence": "absent chills"
+    },
+    {
+      "id": "N_014",
+      "text": "night sweats",
+      "type": "SYMPTOM",
+      "turn_id": "P-19",
+      "evidence": "absent night sweats"
+    },
+    {
+      "id": "N_015",
+      "text": "skin changes",
+      "type": "SYMPTOM",
+      "turn_id": "P-20",
+      "evidence": "absent skin changes"
+    },
+    {
+      "id": "N_016",
+      "text": "diarrhea",
+      "type": "SYMPTOM",
+      "turn_id": "P-21",
+      "evidence": "absent diarrhea"
+    },
+    {
+      "id": "N_017",
+      "text": "constipation",
+      "type": "SYMPTOM",
+      "turn_id": "P-21",
+      "evidence": "absent constipation"
+    },
+    {
+      "id": "N_018",
+      "text": "blood in stool",
+      "type": "SYMPTOM",
+      "turn_id": "P-22",
+      "evidence": "absent blood in stool"
+    },
+    {
+      "id": "N_019",
+      "text": "nausea",
+      "type": "SYMPTOM",
+      "turn_id": "P-23",
+      "evidence": "absent nausea"
+    },
+    {
+      "id": "N_020",
+      "text": "vomiting",
+      "type": "SYMPTOM",
+      "turn_id": "P-23",
+      "evidence": "absent vomiting"
+    },
+    {
+      "id": "N_021",
+      "text": "changes in urine",
+      "type": "SYMPTOM",
+      "turn_id": "P-24",
+      "evidence": "absent changes in urine"
+    },
+    {
+      "id": "N_022",
+      "text": "dizziness",
+      "type": "SYMPTOM",
+      "turn_id": "P-25",
+      "evidence": "absent dizziness"
+    },
+    {
+      "id": "N_023",
+      "text": "fainting",
+      "type": "SYMPTOM",
+      "turn_id": "P-25",
+      "evidence": "absent fainting"
+    },
+    {
+      "id": "N_024",
+      "text": "confusion",
+      "type": "SYMPTOM",
+      "turn_id": "P-26",
+      "evidence": "absent confusion"
+    },
+    {
+      "id": "N_025",
+      "text": "memory loss",
+      "type": "SYMPTOM",
+      "turn_id": "P-26",
+      "evidence": "absent memory loss"
+    },
+    {
+      "id": "N_026",
+      "text": "loss of smell/taste",
+      "type": "SYMPTOM",
+      "turn_id": "P-17",
+      "evidence": "has lost a bit of his sense of taste"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_001",
+      "target_id": "N_008",
+      "type": "LOCATED_AT",
+      "evidence": "fever associated with localized symptom"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_002",
+      "target_id": "N_001",
+      "type": "CONFIRMS",
+      "evidence": "lab result confirms fever"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_004",
+      "target_id": "N_008",
+      "type": "LOCATED_AT",
+      "evidence": "wheezing located at chest"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_005",
+      "target_id": "N_008",
+      "type": "LOCATED_AT",
+      "evidence": "shortness of breath located at chest"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_006",
+      "target_id": "N_008",
+      "type": "LOCATED_AT",
+      "evidence": "sputum located at chest"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_007",
+      "target_id": "N_008",
+      "type": "LOCATED_AT",
+      "evidence": "chest pain located at chest"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 10383,
+      "completion_tokens": 5493
+    },
+    "stage2": {
+      "prompt_tokens": 3959,
+      "completion_tokens": 995
+    },
+    "stage3": {
+      "prompt_tokens": 2566,
+      "completion_tokens": 4277
+    }
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "patient_id": "RES0216",
+  "most_likely_diagnosis": "Asthma Exacerbation",
+  "summary": "The patient's symptoms of shortness of breath, phlegm, chest tightness, and hoarseness are consistent with an asthma exacerbation. The history of asthma and recent use of rescue puffers also supports this diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Asthma Exacerbation",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms are consistent with an asthma exacerbation, and the recent use of rescue puffers suggests a need for increased bronchodilator therapy.",
+      "supporting_evidence": [
+        "shortness of breath",
+        "phlegm",
+        "chest tightness"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Cardiac Ischemia",
+      "probability": 0.25,
+      "reasoning": "The patient's chest tightness and shortness of breath could also be indicative of cardiac ischemia, particularly in the context of hypertension.",
+      "supporting_evidence": [
+        "chest tightness",
+        "shortness of breath"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Pneumonia",
+      "probability": 0.2,
+      "reasoning": "While the patient's symptoms could be indicative of pneumonia, there is no mention of fever or chills, which are common accompanying symptoms.",
+      "supporting_evidence": [
+        "phlegm",
+        "sweating"
+      ],
+      "against_evidence": [
+        "no fever or chills"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a lung exam to assess for wheezes and bronchial sounds",
+    "Order a chest X-ray to rule out pneumonia or other pulmonary conditions",
+    "Consider ordering an ECG to evaluate for cardiac ischemia"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms and medical history, but further testing may be needed to confirm a definitive diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.2,
+    "kg_nodes_used": 22
+  }
+}

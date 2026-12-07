@@ -1,0 +1,375 @@
+{
+  "n_boot": 1000,
+  "seed": 42,
+  "conditions": [
+    {
+      "condition": "orig",
+      "team": "team1",
+      "n_questions": 140,
+      "mean": 3.3008928571428573,
+      "ci_low": 3.14375,
+      "ci_high": 3.45,
+      "ci_width": 0.30625000000000036
+    },
+    {
+      "condition": "orig",
+      "team": "team2",
+      "n_questions": 140,
+      "mean": 3.4976190476190476,
+      "ci_low": 3.346279761904762,
+      "ci_high": 3.6419642857142858,
+      "ci_width": 0.2956845238095238
+    },
+    {
+      "condition": "orig",
+      "team": "team3",
+      "n_questions": 140,
+      "mean": 3.2504464285714287,
+      "ci_low": 3.0986607142857143,
+      "ci_high": 3.422767857142857,
+      "ci_width": 0.3241071428571427
+    },
+    {
+      "condition": "orig",
+      "team": "team4",
+      "n_questions": 140,
+      "mean": 2.810267857142857,
+      "ci_low": 2.646875,
+      "ci_high": 2.971875,
+      "ci_width": 0.32499999999999973
+    },
+    {
+      "condition": "orig",
+      "team": "team5_v3",
+      "n_questions": 140,
+      "mean": 3.2928571428571427,
+      "ci_low": 3.1214285714285714,
+      "ci_high": 3.4642857142857144,
+      "ci_width": 0.34285714285714297
+    },
+    {
+      "condition": "orig",
+      "team": "team6",
+      "n_questions": 140,
+      "mean": 2.9330357142857144,
+      "ci_low": 2.7535714285714286,
+      "ci_high": 3.1138392857142856,
+      "ci_width": 0.36026785714285703
+    },
+    {
+      "condition": "NAC_+pol",
+      "team": "team1",
+      "n_questions": 140,
+      "mean": 3.240625,
+      "ci_low": 3.085714285714286,
+      "ci_high": 3.3973214285714284,
+      "ci_width": 0.3116071428571425
+    },
+    {
+      "condition": "NAC_+pol",
+      "team": "team2",
+      "n_questions": 140,
+      "mean": 3.5398809523809525,
+      "ci_low": 3.388392857142857,
+      "ci_high": 3.6880952380952383,
+      "ci_width": 0.2997023809523811
+    },
+    {
+      "condition": "NAC_+pol",
+      "team": "team3",
+      "n_questions": 140,
+      "mean": 3.221279761904762,
+      "ci_low": 3.0660714285714286,
+      "ci_high": 3.373363095238095,
+      "ci_width": 0.3072916666666665
+    },
+    {
+      "condition": "NAC_+pol",
+      "team": "team4",
+      "n_questions": 140,
+      "mean": 2.8910714285714287,
+      "ci_low": 2.732738095238095,
+      "ci_high": 3.0525297619047618,
+      "ci_width": 0.3197916666666667
+    },
+    {
+      "condition": "NAC_+pol",
+      "team": "team5",
+      "n_questions": 140,
+      "mean": 3.2995535714285715,
+      "ci_low": 3.1438988095238094,
+      "ci_high": 3.459970238095238,
+      "ci_width": 0.31607142857142856
+    },
+    {
+      "condition": "NAC_+pol",
+      "team": "team6",
+      "n_questions": 140,
+      "mean": 2.8941964285714286,
+      "ci_low": 2.7087797619047618,
+      "ci_high": 3.083630952380952,
+      "ci_width": 0.3748511904761904
+    },
+    {
+      "condition": "NAC_-pol",
+      "team": "team1",
+      "n_questions": 140,
+      "mean": 3.286607142857143,
+      "ci_low": 3.130952380952381,
+      "ci_high": 3.4376488095238096,
+      "ci_width": 0.30669642857142865
+    },
+    {
+      "condition": "NAC_-pol",
+      "team": "team2",
+      "n_questions": 140,
+      "mean": 3.461607142857143,
+      "ci_low": 3.3126488095238096,
+      "ci_high": 3.608482142857143,
+      "ci_width": 0.2958333333333334
+    },
+    {
+      "condition": "NAC_-pol",
+      "team": "team3",
+      "n_questions": 140,
+      "mean": 3.2400297619047618,
+      "ci_low": 3.0742559523809523,
+      "ci_high": 3.4132440476190475,
+      "ci_width": 0.33898809523809526
+    },
+    {
+      "condition": "NAC_-pol",
+      "team": "team4",
+      "n_questions": 140,
+      "mean": 2.880952380952381,
+      "ci_low": 2.706547619047619,
+      "ci_high": 3.0538690476190475,
+      "ci_width": 0.34732142857142856
+    },
+    {
+      "condition": "NAC_-pol",
+      "team": "team5",
+      "n_questions": 140,
+      "mean": 3.301934523809524,
+      "ci_low": 3.133035714285714,
+      "ci_high": 3.4688988095238096,
+      "ci_width": 0.33586309523809543
+    },
+    {
+      "condition": "NAC_-pol",
+      "team": "team6",
+      "n_questions": 140,
+      "mean": 2.9683035714285713,
+      "ci_low": 2.773214285714286,
+      "ci_high": 3.1586309523809524,
+      "ci_width": 0.3854166666666665
+    },
+    {
+      "condition": "sweep_t0.70",
+      "team": "team6_raw",
+      "n_questions": 140,
+      "mean": 2.9068452380952383,
+      "ci_low": 2.699404761904762,
+      "ci_high": 3.088690476190476,
+      "ci_width": 0.38928571428571423
+    },
+    {
+      "condition": "sweep_t0.80",
+      "team": "team6_raw",
+      "n_questions": 140,
+      "mean": 2.9561011904761907,
+      "ci_low": 2.775892857142857,
+      "ci_high": 3.1413690476190474,
+      "ci_width": 0.3654761904761905
+    },
+    {
+      "condition": "sweep_t0.85",
+      "team": "team6_raw",
+      "n_questions": 140,
+      "mean": 2.928125,
+      "ci_low": 2.7540178571428573,
+      "ci_high": 3.1159226190476192,
+      "ci_width": 0.36190476190476195
+    },
+    {
+      "condition": "sweep_t0.90",
+      "team": "team6_raw",
+      "n_questions": 140,
+      "mean": 2.907886904761905,
+      "ci_low": 2.733482142857143,
+      "ci_high": 3.0867559523809525,
+      "ci_width": 0.3532738095238095
+    },
+    {
+      "condition": "sweep_t0.95",
+      "team": "team6_raw",
+      "n_questions": 140,
+      "mean": 2.9407738095238094,
+      "ci_low": 2.7447916666666665,
+      "ci_high": 3.1191964285714286,
+      "ci_width": 0.37440476190476213
+    },
+    {
+      "condition": "baseline_LCGT",
+      "team": "lcgt",
+      "n_questions": 140,
+      "mean": 2.7696428571428573,
+      "ci_low": 2.6095238095238096,
+      "ci_high": 2.924404761904762,
+      "ci_width": 0.3148809523809524
+    },
+    {
+      "condition": "baseline_medspacy",
+      "team": "medspacy",
+      "n_questions": 140,
+      "mean": 3.13125,
+      "ci_low": 2.9794642857142857,
+      "ci_high": 3.2933035714285714,
+      "ci_width": 0.31383928571428577
+    },
+    {
+      "condition": "canon070_xteam",
+      "team": "team1",
+      "n_questions": 140,
+      "mean": 3.2232142857142856,
+      "ci_low": 3.071875,
+      "ci_high": 3.3946428571428573,
+      "ci_width": 0.3227678571428574
+    },
+    {
+      "condition": "canon070_xteam",
+      "team": "team2",
+      "n_questions": 140,
+      "mean": 3.2962797619047617,
+      "ci_low": 3.142708333333333,
+      "ci_high": 3.4538690476190474,
+      "ci_width": 0.31116071428571423
+    },
+    {
+      "condition": "canon070_xteam",
+      "team": "team3",
+      "n_questions": 140,
+      "mean": 3.1086309523809526,
+      "ci_low": 2.947767857142857,
+      "ci_high": 3.2805059523809526,
+      "ci_width": 0.3327380952380956
+    },
+    {
+      "condition": "canon070_xteam",
+      "team": "team4",
+      "n_questions": 140,
+      "mean": 2.507142857142857,
+      "ci_low": 2.361607142857143,
+      "ci_high": 2.672767857142857,
+      "ci_width": 0.31116071428571423
+    },
+    {
+      "condition": "canon070_xteam",
+      "team": "team5",
+      "n_questions": 140,
+      "mean": 3.177827380952381,
+      "ci_low": 2.997172619047619,
+      "ci_high": 3.3495535714285714,
+      "ci_width": 0.35238095238095246
+    },
+    {
+      "condition": "nac070pol_xteam",
+      "team": "team1",
+      "n_questions": 140,
+      "mean": 3.225892857142857,
+      "ci_low": 3.0660714285714286,
+      "ci_high": 3.3955357142857143,
+      "ci_width": 0.32946428571428577
+    },
+    {
+      "condition": "nac070pol_xteam",
+      "team": "team2",
+      "n_questions": 140,
+      "mean": 3.3895833333333334,
+      "ci_low": 3.2357142857142858,
+      "ci_high": 3.5404761904761903,
+      "ci_width": 0.30476190476190457
+    },
+    {
+      "condition": "nac070pol_xteam",
+      "team": "team3",
+      "n_questions": 140,
+      "mean": 3.1602678571428573,
+      "ci_low": 3.003125,
+      "ci_high": 3.325892857142857,
+      "ci_width": 0.3227678571428574
+    },
+    {
+      "condition": "nac070pol_xteam",
+      "team": "team4",
+      "n_questions": 140,
+      "mean": 2.5331845238095236,
+      "ci_low": 2.362202380952381,
+      "ci_high": 2.6915178571428573,
+      "ci_width": 0.3293154761904762
+    },
+    {
+      "condition": "nac070pol_xteam",
+      "team": "team5",
+      "n_questions": 140,
+      "mean": 3.2299107142857144,
+      "ci_low": 3.067857142857143,
+      "ci_high": 3.4,
+      "ci_width": 0.33214285714285685
+    },
+    {
+      "condition": "canon085_xteam",
+      "team": "team1",
+      "n_questions": 140,
+      "mean": 3.2641369047619047,
+      "ci_low": 3.122767857142857,
+      "ci_high": 3.4110119047619047,
+      "ci_width": 0.28824404761904754
+    },
+    {
+      "condition": "canon085_xteam",
+      "team": "team2",
+      "n_questions": 140,
+      "mean": 3.485267857142857,
+      "ci_low": 3.3424107142857142,
+      "ci_high": 3.640625,
+      "ci_width": 0.29821428571428577
+    },
+    {
+      "condition": "canon085_xteam",
+      "team": "team3",
+      "n_questions": 140,
+      "mean": 3.2339285714285713,
+      "ci_low": 3.056994047619048,
+      "ci_high": 3.400297619047619,
+      "ci_width": 0.34330357142857126
+    },
+    {
+      "condition": "canon085_xteam",
+      "team": "team4",
+      "n_questions": 140,
+      "mean": 2.9001488095238095,
+      "ci_low": 2.737202380952381,
+      "ci_high": 3.0566964285714286,
+      "ci_width": 0.31949404761904754
+    },
+    {
+      "condition": "canon085_xteam",
+      "team": "team5",
+      "n_questions": 140,
+      "mean": 3.317857142857143,
+      "ci_low": 3.1446428571428573,
+      "ci_high": 3.4901785714285714,
+      "ci_width": 0.34553571428571406
+    },
+    {
+      "condition": "baseline_medspacy_nac",
+      "team": "medspacy_nac",
+      "n_questions": 140,
+      "mean": 3.1480654761904763,
+      "ci_low": 2.982738095238095,
+      "ci_high": 3.3194940476190475,
+      "ci_width": 0.33675595238095246
+    }
+  ]
+}

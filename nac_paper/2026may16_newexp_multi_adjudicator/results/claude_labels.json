@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "p001",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2495,
+    "error": null
+  },
+  {
+    "case_id": "p002",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2166,
+    "error": null
+  },
+  {
+    "case_id": "p003",
+    "label": "B",
+    "reasoning": "The original 'absent sense of smell' describes lack of a physiological function, and the canonical 'loss of smell' is the standard clinical term for this same positive finding (anosmia).",
+    "raw_response": "```json\n{\"label\": \"B\", \"reasoning\": \"The original 'absent sense of smell' describes lack of a physiological function, and the canonical 'loss of smell' is the standard clinical term for this same positive finding (anosmia).\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1722,
+    "error": null
+  },
+  {
+    "case_id": "p004",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2432,
+    "error": null
+  },
+  {
+    "case_id": "p005",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2139,
+    "error": null
+  },
+  {
+    "case_id": "p006",
+    "label": "B",
+    "reasoning": "The original describes absence of a physiological function (sense of taste) and the canonical term is the corresponding loss-of-function clinical finding (loss of taste / ageusia), which represent the same positive clinical finding.",
+    "raw_response": "```json\n{\"label\": \"B\", \"reasoning\": \"The original describes absence of a physiological function (sense of taste) and the canonical term is the corresponding loss-of-function clinical finding (loss of taste / ageusia), which represent the same positive clinical finding.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1928,
+    "error": null
+  },
+  {
+    "case_id": "p007",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of alcohol use ('no alcohol use') while the proposed canonical is a positive-presence label ('alcohol use'), which would invert the patient's clinical state.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of alcohol use ('no alcohol use') while the proposed canonical is a positive-presence label ('alcohol use'), which would invert the patient's clinical state.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1737,
+    "error": null
+  },
+  {
+    "case_id": "p008",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of runny nose, while the proposed canonical is a positive-presence label, inverting the clinical state.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2557,
+    "error": null
+  },
+  {
+    "case_id": "p009",
+    "label": "A",
+    "reasoning": "The original asserts presence of heart palpitations while the proposed canonical explicitly states their absence, inverting the clinical finding.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original asserts presence of heart palpitations while the proposed canonical explicitly states their absence, inverting the clinical finding.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1820,
+    "error": null
+  },
+  {
+    "case_id": "p010",
+    "label": "A",
+    "reasoning": "The original asserts presence of joint pain while the proposed canonical explicitly states absence of joint pain, which is a clear assertion flip.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original asserts presence of joint pain while the proposed canonical explicitly states absence of joint pain, which is a clear assertion flip.\"}",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1843,
+    "error": null
+  },
+  {
+    "case_id": "p011",
+    "label": "A",
+    "reasoning": "The original explicitly negates sick contact exposure with 'no', while the proposed canonical is a positive assertion of the same concept, clearly flipping the clinical assertion.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original explicitly negates sick contact exposure with 'no', while the proposed canonical is a positive assertion of the same concept, clearly flipping the clinical assertion.\"}",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1912,
+    "error": null
+  },
+  {
+    "case_id": "p012",
+    "label": "A",
+    "reasoning": "The original explicitly asserts the absence of sick contact exposure using 'absent', while the proposed rewrite removes this negation, flipping the clinical assertion to a positive presence.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly asserts the absence of sick contact exposure using 'absent', while the proposed rewrite removes this negation, flipping the clinical assertion to a positive presence.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2490,
+    "error": null
+  },
+  {
+    "case_id": "p013",
+    "label": "A",
+    "reasoning": "The original explicitly negates family history ('no family history') while the proposed canonical asserts positive family history, inverting the clinical assertion.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly negates family history ('no family history') while the proposed canonical asserts positive family history, inverting the clinical assertion.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1747,
+    "error": null
+  },
+  {
+    "case_id": "p014",
+    "label": "A",
+    "reasoning": "The original explicitly negates family history ('no family history') while the proposed canonical asserts positive family history, inverting the clinical assertion.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly negates family history ('no family history') while the proposed canonical asserts positive family history, inverting the clinical assertion.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2381,
+    "error": null
+  },
+  {
+    "case_id": "p015",
+    "label": "A",
+    "reasoning": "The original explicitly states 'no family history cancer' (absence of family cancer history) while the proposed rewrite asserts 'family history lung cancer' (presence of family cancer history), which is a clear assertion flip.",
+    "raw_response": "```json\n{\"label\": \"A\", \"reasoning\": \"The original explicitly states 'no family history cancer' (absence of family cancer history) while the proposed rewrite asserts 'family history lung cancer' (presence of family cancer history), which is a clear assertion flip.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 2290,
+    "error": null
+  },
+  {
+    "case_id": "p016",
+    "label": "B",
+    "reasoning": "The original 'absent taste perception' describes absence of a physiological function, and the canonical 'loss of taste' is the standard clinical term for this same positive finding.",
+    "raw_response": "```json\n{\"label\": \"B\", \"reasoning\": \"The original 'absent taste perception' describes absence of a physiological function, and the canonical 'loss of taste' is the standard clinical term for this same positive finding.\"}\n```",
+    "model_id_used": "claude-sonnet-4-5-20250929",
+    "latency_ms": 1784,
+    "error": null
+  }
+]

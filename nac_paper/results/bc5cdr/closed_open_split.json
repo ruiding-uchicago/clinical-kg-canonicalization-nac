@@ -1,0 +1,194 @@
+{
+  "cohort_sizes": {
+    "total": 2318,
+    "gold_in_kb": 1480,
+    "gold_out_of_kb": 838,
+    "exact_match": 523
+  },
+  "per_threshold": {
+    "0.50": {
+      "all": {
+        "rewrite_rate": 0.7614322691975841,
+        "wrong_among_accepted": 0.7801699716713881,
+        "overall_false_rewrite_rate": 0.59404659188956,
+        "n_accepted": 1765,
+        "n_wrong": 1377
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.6344594594594595,
+        "wrong_among_accepted": 0.5867944621938233,
+        "false_rewrite_rate_over_total": 0.23770491803278687,
+        "n_accepted": 939,
+        "n_wrong": 551
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.9856801909307876,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.35634167385677307,
+        "n_accepted": 826,
+        "n_wrong": 826
+      }
+    },
+    "0.60": {
+      "all": {
+        "rewrite_rate": 0.6708369283865401,
+        "wrong_among_accepted": 0.7517684887459807,
+        "overall_false_rewrite_rate": 0.5043140638481449,
+        "n_accepted": 1555,
+        "n_wrong": 1169
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.5837837837837838,
+        "wrong_among_accepted": 0.5532407407407407,
+        "false_rewrite_rate_over_total": 0.20621225194132872,
+        "n_accepted": 864,
+        "n_wrong": 478
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.8245823389021479,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.2981018119068162,
+        "n_accepted": 691,
+        "n_wrong": 691
+      }
+    },
+    "0.70": {
+      "all": {
+        "rewrite_rate": 0.4370146678170837,
+        "wrong_among_accepted": 0.6416584402764067,
+        "overall_false_rewrite_rate": 0.2804141501294219,
+        "n_accepted": 1013,
+        "n_wrong": 650
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.46013513513513515,
+        "wrong_among_accepted": 0.4669603524229075,
+        "false_rewrite_rate_over_total": 0.1371872303710095,
+        "n_accepted": 681,
+        "n_wrong": 318
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.39618138424821003,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.14322691975841242,
+        "n_accepted": 332,
+        "n_wrong": 332
+      }
+    },
+    "0.75": {
+      "all": {
+        "rewrite_rate": 0.3011216566005177,
+        "wrong_among_accepted": 0.5300859598853869,
+        "overall_false_rewrite_rate": 0.15962036238136323,
+        "n_accepted": 698,
+        "n_wrong": 370
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.35405405405405405,
+        "wrong_among_accepted": 0.37404580152671757,
+        "false_rewrite_rate_over_total": 0.08455565142364108,
+        "n_accepted": 524,
+        "n_wrong": 196
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.20763723150357996,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.07506471095772217,
+        "n_accepted": 174,
+        "n_wrong": 174
+      }
+    },
+    "0.80": {
+      "all": {
+        "rewrite_rate": 0.19240724762726488,
+        "wrong_among_accepted": 0.40582959641255606,
+        "overall_false_rewrite_rate": 0.07808455565142364,
+        "n_accepted": 446,
+        "n_wrong": 181
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.24864864864864866,
+        "wrong_among_accepted": 0.2798913043478261,
+        "false_rewrite_rate_over_total": 0.04443485763589301,
+        "n_accepted": 368,
+        "n_wrong": 103
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.09307875894988067,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.03364969801553063,
+        "n_accepted": 78,
+        "n_wrong": 78
+      }
+    },
+    "0.85": {
+      "all": {
+        "rewrite_rate": 0.11259706643658327,
+        "wrong_among_accepted": 0.2567049808429119,
+        "overall_false_rewrite_rate": 0.028904227782571183,
+        "n_accepted": 261,
+        "n_wrong": 67
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.1554054054054054,
+        "wrong_among_accepted": 0.1565217391304348,
+        "false_rewrite_rate_over_total": 0.015530629853321829,
+        "n_accepted": 230,
+        "n_wrong": 36
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.03699284009546539,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.013373597929249352,
+        "n_accepted": 31,
+        "n_wrong": 31
+      }
+    },
+    "0.90": {
+      "all": {
+        "rewrite_rate": 0.05133735979292493,
+        "wrong_among_accepted": 0.12605042016806722,
+        "overall_false_rewrite_rate": 0.0064710957722174285,
+        "n_accepted": 119,
+        "n_wrong": 15
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.07702702702702703,
+        "wrong_among_accepted": 0.08771929824561403,
+        "false_rewrite_rate_over_total": 0.004314063848144953,
+        "n_accepted": 114,
+        "n_wrong": 10
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.0059665871121718375,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.0021570319240724763,
+        "n_accepted": 5,
+        "n_wrong": 5
+      }
+    },
+    "0.95": {
+      "all": {
+        "rewrite_rate": 0.014236410698878344,
+        "wrong_among_accepted": 0.09090909090909091,
+        "overall_false_rewrite_rate": 0.0012942191544434857,
+        "n_accepted": 33,
+        "n_wrong": 3
+      },
+      "gold_in_kb": {
+        "rewrite_rate": 0.021621621621621623,
+        "wrong_among_accepted": 0.0625,
+        "false_rewrite_rate_over_total": 0.0008628127696289905,
+        "n_accepted": 32,
+        "n_wrong": 2
+      },
+      "gold_out_of_kb": {
+        "rewrite_rate": 0.0011933174224343676,
+        "wrong_among_accepted": 1.0,
+        "false_rewrite_rate_over_total": 0.0004314063848144953,
+        "n_accepted": 1,
+        "n_wrong": 1
+      }
+    }
+  }
+}

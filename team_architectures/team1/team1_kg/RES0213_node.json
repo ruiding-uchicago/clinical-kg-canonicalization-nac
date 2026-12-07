@@ -1,0 +1,198 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "chest pain",
+      "turn_id": "P-1",
+      "evidence": "Chest pain."
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "chest discomfort",
+      "turn_id": "P-2",
+      "evidence": "just very uncomfortable, like it just felt a little odd"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "difficulty taking deep breaths",
+      "turn_id": "P-3",
+      "evidence": "sharp, strong pain uh when I take a deep breath"
+    },
+    {
+      "id": "N_004",
+      "type": "TREATMENT",
+      "text": "Tylenol",
+      "turn_id": "P-6",
+      "evidence": "tried Tylenol"
+    },
+    {
+      "id": "N_005",
+      "type": "TREATMENT",
+      "text": "Advil",
+      "turn_id": "P-6",
+      "evidence": "tried Advil"
+    },
+    {
+      "id": "N_006",
+      "type": "TREATMENT",
+      "text": "Alka-Seltzer",
+      "turn_id": "P-6",
+      "evidence": "tried like an Alka-Seltzer"
+    },
+    {
+      "id": "N_007",
+      "type": "DIAGNOSIS",
+      "text": "heart disease concern",
+      "turn_id": "P-8",
+      "evidence": "worried that it could be a heart thing"
+    },
+    {
+      "id": "N_008",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking",
+      "turn_id": "P-13",
+      "evidence": "trying to quit smoking... smoked 5 cigarettes a day"
+    },
+    {
+      "id": "N_009",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking",
+      "turn_id": "P-14",
+      "evidence": "smoking less than I used to"
+    },
+    {
+      "id": "N_010",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking",
+      "turn_id": "P-18",
+      "evidence": "smoked... for last two years"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-12",
+      "evidence": "no, no, I don't think so"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "anxiety",
+      "turn_id": "P-21",
+      "evidence": "You mentioned anxiety attacks."
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "anxiety attacks",
+      "turn_id": "P-22",
+      "evidence": "when I was in high school I had those"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent asthma",
+      "turn_id": "P-23",
+      "evidence": "never had asthma as a child?"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent asthma",
+      "turn_id": "P-24",
+      "evidence": "don't have asthma now?"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "back pain",
+      "turn_id": "D-1",
+      "evidence": "with, sorry back pain?"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "family history heart attack",
+      "turn_id": "P-30",
+      "evidence": "my dad had a heart attack last year"
+    },
+    {
+      "id": "N_018",
+      "type": "SYMPTOM",
+      "text": "absent palpitations",
+      "turn_id": "P-20",
+      "evidence": "no"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "SYMPTOM",
+      "text": "anxiety attack",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "A2_N_003",
+      "type": "MEDICAL_HISTORY",
+      "text": "trying to quit smoking",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "A2_N_004",
+      "type": "MEDICAL_HISTORY",
+      "text": "social work student",
+      "turn_id": "P-26"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_007",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_007",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_001",
+      "type": "CAUSES"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 18,
+    "agent2_added": 4
+  },
+  "_usage": {
+    "prompt_tokens": 20649,
+    "completion_tokens": 14800
+  }
+}

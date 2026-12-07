@@ -1,0 +1,248 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "dry cough",
+      "turn_id": "P-1",
+      "evidence": "having this really dry cough"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "throat",
+      "turn_id": "P-1",
+      "evidence": "throat feels really scratchy"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-13",
+      "evidence": "I'm tired"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "headache",
+      "turn_id": "P-1",
+      "evidence": "head's pounding"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "fever",
+      "turn_id": "P-7",
+      "evidence": "I have felt really hot"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "night sweats",
+      "turn_id": "P-9",
+      "evidence": "wake up sheets are soaked"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "absent joint pain",
+      "turn_id": "P-13",
+      "evidence": "No... I don't think they're not like hurting"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "nasal congestion",
+      "turn_id": "P-18",
+      "evidence": "plugged up"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "post-nasal drip",
+      "turn_id": "P-18",
+      "evidence": "what's that called like post nasal drip"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent nausea",
+      "turn_id": "P-11",
+      "evidence": "No, not that"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent vomiting",
+      "turn_id": "P-11",
+      "evidence": "No, not that"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "absent diarrhea",
+      "turn_id": "P-12",
+      "evidence": "No no"
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "hay fever",
+      "turn_id": "P-15",
+      "evidence": "I have allergies. Usually in like the spring in the fall"
+    },
+    {
+      "id": "N_014",
+      "type": "TREATMENT",
+      "text": "allergy shots",
+      "turn_id": "P-16",
+      "evidence": "some years I've gotten allergy shots"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "birth control",
+      "turn_id": "P-25",
+      "evidence": "I take birth control"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent asthma",
+      "turn_id": "P-29",
+      "evidence": "No"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "no surgeries",
+      "turn_id": "P-24",
+      "evidence": "Uh, no, no."
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "family hx asthma",
+      "turn_id": "P-30",
+      "evidence": "Like my cousin."
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-54",
+      "evidence": "No"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-55",
+      "evidence": "drink alcohol"
+    },
+    {
+      "id": "N_021",
+      "type": "MEDICAL_HISTORY",
+      "text": "cannabis use",
+      "turn_id": "P-57",
+      "evidence": "tried marijuana once at a party"
+    },
+    {
+      "id": "N_022",
+      "type": "TREATMENT",
+      "text": "Claritin",
+      "turn_id": "P-25",
+      "evidence": "I take Claritin for allergies"
+    },
+    {
+      "id": "N_023",
+      "type": "LOCATION",
+      "text": "head",
+      "turn_id": "P-1",
+      "evidence": "head's pounding"
+    },
+    {
+      "id": "N_024",
+      "type": "LOCATION",
+      "text": "nose",
+      "turn_id": "P-18",
+      "evidence": "plugged up"
+    },
+    {
+      "id": "N_025",
+      "type": "LOCATION",
+      "text": "face",
+      "turn_id": "D-18",
+      "evidence": "face is swelling up"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "absent skin rash",
+      "turn_id": "D-10"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "SYMPTOM",
+      "text": "general malaise",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "A2_N_003",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-58"
+    },
+    {
+      "id": "A2_N_004",
+      "type": "MEDICAL_HISTORY",
+      "text": "sick contact exposure",
+      "turn_id": "P-39"
+    },
+    {
+      "id": "A2_N_005",
+      "type": "LOCATION",
+      "text": "farm",
+      "turn_id": "P-43"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_008",
+      "target_id": "N_024",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_023",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "A2_N_004",
+      "target_id": "A2_N_002",
+      "type": "CAUSES"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 25,
+    "agent2_added": 5
+  },
+  "_usage": {
+    "prompt_tokens": 21788,
+    "completion_tokens": 14715
+  }
+}

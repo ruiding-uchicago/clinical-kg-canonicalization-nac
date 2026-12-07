@@ -1,0 +1,43 @@
+{
+  "panel_a_bc5cdr_genuine_rewrites_only": {
+    "n_correct": 389,
+    "n_wrong": 1396,
+    "n_exact_string_matches_excluded": 533,
+    "note": "restricted to retrieved-label != mention, i.e. the same denominator as wrong-among-accepted in \u00a73",
+    "correct_mean_cos": 0.8382,
+    "wrong_mean_cos": 0.6917,
+    "kde_overlap_OVL": 0.4308,
+    "bhattacharyya": 0.7399,
+    "best_threshold": {
+      "threshold": 0.7426,
+      "balanced_acc": 0.7938,
+      "sensitivity": 0.874,
+      "specificity": 0.7135,
+      "wrong_accepted": 400,
+      "wrong_total": 1396,
+      "correct_rejected": 49,
+      "correct_total": 389
+    }
+  },
+  "panel_b_in_domain_unique_patterns": {
+    "n_correct": 84,
+    "n_wrong": 19,
+    "n_duplicate_patterns_removed": 48,
+    "correct_mean_cos": 0.9193,
+    "wrong_mean_cos": 0.8768,
+    "kde_overlap_OVL": 0.4914,
+    "bhattacharyya": 0.8141,
+    "best_threshold": {
+      "threshold": 0.8906,
+      "balanced_acc": 0.7901,
+      "sensitivity": 0.7381,
+      "specificity": 0.8421,
+      "wrong_accepted": 3,
+      "wrong_total": 19,
+      "correct_rejected": 22,
+      "correct_total": 84
+    },
+    "note": "conditioned on cos>=0.85 by construction (these are accepted rewrites); read as 'residual signal above the operating threshold', not as a global separability claim"
+  },
+  "overlap_method": "Gaussian-KDE OVL on a common grid (bin-free); Bhattacharyya coefficient reported as cross-check. Panel values are comparable to each other."
+}

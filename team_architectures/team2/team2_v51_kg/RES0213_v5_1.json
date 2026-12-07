@@ -1,0 +1,351 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "Chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] Chest pain.",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "Sharp chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-3] very sharp, strong pain when I take a deep breath",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_003",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] hard to get a deep breath",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_004",
+      "text": "Absent fever",
+      "type": "SYMPTOM",
+      "evidence": "[P-12] no, no, I don't think so",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_005",
+      "text": "Stress",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] feeling stressed",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_006",
+      "text": "Chest pain at rest",
+      "type": "SYMPTOM",
+      "evidence": "[P-11] get it at, so you can get it at rest",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_007",
+      "text": "No palpitations",
+      "type": "SYMPTOM",
+      "evidence": "[P-20] No... not any other time",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_008",
+      "text": "Anxiety",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-21] talked to my family doctor... about that when I was a teenager",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_009",
+      "text": "History of cigarette smoking (5-10 cigarettes/day)",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-14] smoked 5 cigarettes a day... [P-18] maybe like 10 cigarettes a day",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_010",
+      "text": "Chest pain duration 20 minutes",
+      "type": "SYMPTOM",
+      "evidence": "[P-6] lasts like 20 minutes or so",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_011",
+      "text": "Masters of social work thesis",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-15] Masters of social work... final... thesis",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_012",
+      "text": "Lives alone",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-27] like I live alone",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_013",
+      "text": "Family history of heart attack",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-8] my dad had a heart attack",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_014",
+      "text": "Family history of accidental death in youth",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-30] grandpa... passed away young from... accident",
+      "turn_id": "P-30"
+    },
+    {
+      "id": "N_015",
+      "text": "No family history of sudden death",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-31] No one... died suddenly... young",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_016",
+      "text": "No asthma",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-23] No... [P-24] No",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_017",
+      "text": "Treatment with acetaminophen (Tylenol)",
+      "type": "TREATMENT",
+      "evidence": "[P-6] tried Tylenol",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_018",
+      "text": "Treatment with ibuprofen (Advil)",
+      "type": "TREATMENT",
+      "evidence": "[P-6] tried Advil",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_019",
+      "text": "Chest discomfort",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] don't really call it pain, it's been just very uncomfortable",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_020",
+      "text": "Sharp chest pain on inspiration",
+      "type": "SYMPTOM",
+      "evidence": "[P-3] very sharp, strong pain uh when I take a deep breath",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_021",
+      "text": "General health status: generally healthy",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-1] 26 year old, generally healthy",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_022",
+      "text": "City of London",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-26] live in London",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_023",
+      "text": "Quit smoking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-13] trying to quit smoking [P-18] cutting it in half",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_024",
+      "text": "Social work student",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-1] Masters of social work [P-15] Masters of social work",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_025",
+      "text": "Final thesis project",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-15] working on my final... thesis [P-16] finish this",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_026",
+      "text": "Taking multivitamin",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-25] take like a multi vitamin",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_027",
+      "text": "Treatment with Alka-Seltzer",
+      "type": "TREATMENT",
+      "evidence": "[P-6] tried a like an Alka-Seltzer",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_028",
+      "text": "Exercise: Running",
+      "type": "TREATMENT",
+      "evidence": "[P-28] I do really enjoy running",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_029",
+      "text": "Heart rate increase",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] start breathing faster",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_030",
+      "text": "Anxiety attack symptoms",
+      "type": "SYMPTOM",
+      "evidence": "[P-20] only if I'm having kind of an anxiety attack that's felt like that before",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_031",
+      "text": "Self-reported worry of cardiac origin",
+      "type": "DIAGNOSIS",
+      "evidence": "[P-8] worried it could be a heart thing",
+      "turn_id": "P-8"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_031",
+      "type": "INDICATES",
+      "evidence": "[D-8] P: I was kind of worried... it could be a heart thing",
+      "turn_id": "D-8"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_031",
+      "type": "CAUSES",
+      "evidence": "[D-18] P: maybe like 10 cigarettes a day for uh like the last two years",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_029",
+      "type": "INDICATES",
+      "evidence": "[D-19] P: I kind of start breathing faster",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_021",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-25] P: I take a multi vitamin but that's it",
+      "turn_id": "D-25"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_003",
+      "type": "INDICATES",
+      "evidence": "[D-19] P: ...it's hard to get a deep breath",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_010",
+      "type": "INDICATES",
+      "evidence": "[D-6] P: ...it kind of lasts like 20 minutes or so",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "[D-2] P: I don't know if I'd really call it pain, it's just very uncomfortable",
+      "turn_id": "D-2"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "[D-11] P: Exactly, yeah, like when I'm studying",
+      "turn_id": "D-11"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "[D-9] P: ...only happens when you take a deep breath in",
+      "turn_id": "D-9"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_031",
+      "type": "CAUSES",
+      "evidence": "[D-8] P: ...dad had a heart attack last year... he's like in his 50s and it it just kind of scares me",
+      "turn_id": "D-8"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-6] P: I've tried Tylenol",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-6] P: I've tried Advil",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-6] P: I've even tried like a like an Alka-Seltzer",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-28] P: I do really enjoy running... manage stress",
+      "turn_id": "D-28"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[D-15] P: ...working on my final thesis",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_021",
+      "type": "INDICATES",
+      "evidence": "[D-23] P: No.",
+      "turn_id": "D-23"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_021",
+      "type": "INDICATES",
+      "evidence": "[D-12] P: Uh no, no, I don't think so.",
+      "turn_id": "D-12"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 24552,
+    "completion_tokens": 49150
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

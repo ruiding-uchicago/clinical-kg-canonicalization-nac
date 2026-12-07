@@ -1,0 +1,32 @@
+{
+  "design": "team-clustered paired t-test, canon@0.85 \u2212 orig",
+  "n_teams": 5,
+  "per_team_diffs": [
+    -0.0368,
+    -0.0124,
+    -0.0165,
+    0.0899,
+    0.025
+  ],
+  "observed_mean_dB": 0.0098,
+  "observed_sd": 0.05,
+  "observed_se": 0.0224,
+  "t_stat": 0.44,
+  "p_value": 0.683,
+  "alpha": 0.05,
+  "target_power": 0.8,
+  "MDE_noncentral_t": 0.0841,
+  "MDE_closed_form_approx": 0.0831,
+  "power_check_at_MDE": 0.8,
+  "reference_effects": {
+    "tau070_cross_team_harm": 0.168,
+    "harm_over_MDE_ratio": 2.0,
+    "power_at_tau070_magnitude_this_variance": 1.0,
+    "note": "harm_over_MDE_ratio is the magnitude comparison; power_at_* assumes THIS test's variance (the real \u03c4=0.70 test had its own SD). NAC-recovery power deliberately omitted: its paired test had a much tighter variance, so reusing this SD would understate its power."
+  },
+  "contrast_question_level": {
+    "n": 700,
+    "MDE_if_same_per_unit_sd": 0.0053,
+    "note": "illustrative only; the paper's primary test clusters at team level (n=5), which is the conservative choice and the one this MDE characterizes"
+  }
+}

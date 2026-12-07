@@ -1,0 +1,174 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "loss of smell",
+      "turn_id": "P-1",
+      "evidence": "can't smell things as well"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "loss of taste",
+      "turn_id": "P-1",
+      "evidence": "lost my sense of taste"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "dry cough",
+      "turn_id": "P-1",
+      "evidence": "mild dry cough"
+    },
+    {
+      "id": "N_004",
+      "type": "DIAGNOSIS",
+      "text": "COVID-19",
+      "turn_id": "P-1",
+      "evidence": "worried it's covid"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-10",
+      "evidence": "no fevers"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "absent difficulty breathing",
+      "turn_id": "P-11",
+      "evidence": "No"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "absent headache",
+      "turn_id": "P-12",
+      "evidence": "no, no headaches"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent sore throat",
+      "turn_id": "P-13",
+      "evidence": "No"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent chills/night sweats",
+      "turn_id": "P-14",
+      "evidence": "No"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent muscle ache",
+      "turn_id": "P-15",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_011",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-39",
+      "evidence": "get you a covid test... do a swab"
+    },
+    {
+      "id": "N_012",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-39",
+      "evidence": "have to self isolate"
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "hiking exposure",
+      "turn_id": "P-18",
+      "evidence": "went hiking"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "immunizations up to date",
+      "turn_id": "P-20",
+      "evidence": "Yes"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-32",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-33",
+      "evidence": "have drank alcohol before"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "cannabis use",
+      "turn_id": "P-34",
+      "evidence": "taken edibles"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "MEDICAL_HISTORY",
+      "text": "no known allergies",
+      "turn_id": "P-26"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_004",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_004",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_004",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_004",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_004",
+      "type": "TAKEN_FOR"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 17,
+    "agent2_added": 2
+  },
+  "_usage": {
+    "prompt_tokens": 18970,
+    "completion_tokens": 12172
+  }
+}

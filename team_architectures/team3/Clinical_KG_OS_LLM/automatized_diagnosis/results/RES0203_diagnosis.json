@@ -1,0 +1,53 @@
+{
+  "patient_id": "RES0203",
+  "most_likely_diagnosis": "Viral Illness",
+  "summary": "The patient's symptoms of loss of smell and dry cough are consistent with a viral illness. The absence of fever, sore throat, and shortness of breath makes COVID-19 less likely.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Viral Illness",
+      "probability": 0.6,
+      "reasoning": "The patient's symptoms of loss of smell and dry cough are common in viral illnesses, and the absence of fever and sore throat makes COVID-19 less likely.",
+      "supporting_evidence": [
+        "loss of smell \u2192 viral illness",
+        "dry cough \u2192 viral illness"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "COVID-19",
+      "probability": 0.3,
+      "reasoning": "The patient's loss of smell is a common symptom of COVID-19, but the absence of fever and sore throat makes it less likely.",
+      "supporting_evidence": [
+        "loss of smell \u2192 covid-19"
+      ],
+      "against_evidence": [
+        "fever denied",
+        "sore throat denied"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Other Respiratory Infection",
+      "probability": 0.1,
+      "reasoning": "The patient's dry cough could be consistent with other respiratory infections, but there is limited evidence to support this diagnosis.",
+      "supporting_evidence": [
+        "dry cough \u2192 viral illness"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a thorough physical examination",
+    "Order additional diagnostic tests (e.g. complete blood count, chest X-ray)",
+    "Consider empiric treatment for viral illness"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The diagnosis is uncertain due to the absence of fever and sore throat, but the patient's symptoms are consistent with a viral illness.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 7.4,
+    "kg_nodes_used": 13
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "patient_id": "RES0200",
+  "most_likely_diagnosis": "COPD Exacerbation",
+  "summary": "The patient's symptoms of cough, shortness of breath, and yellow sputum, in conjunction with their medical history of COPD and smoking, suggest a COPD exacerbation. The use of ventolin and spiriva also supports this diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "COPD Exacerbation",
+      "probability": 0.579,
+      "reasoning": "The patient's symptoms are consistent with a COPD exacerbation, and their medical history and treatment plan also support this diagnosis.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath",
+        "yellow sputum",
+        "COPD history"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Pneumonia",
+      "probability": 0.263,
+      "reasoning": "The patient's symptoms could also be consistent with pneumonia, especially given the presence of yellow sputum and shortness of breath.",
+      "supporting_evidence": [
+        "yellow sputum",
+        "shortness of breath"
+      ],
+      "against_evidence": [
+        "no fever"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Asthma Exacerbation",
+      "probability": 0.158,
+      "reasoning": "The patient's symptoms could also be consistent with an asthma exacerbation, especially given the use of ventolin.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath"
+      ],
+      "against_evidence": [
+        "no wheezing mentioned"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Order a COVID-19 swab to rule out COVID-19 pneumonia",
+    "Review the chest X-ray for signs of pneumonia or other abnormalities",
+    "Consider adjusting the patient's treatment plan based on the results of the diagnostic tests"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "Based on the patient's symptoms and medical history, a COPD exacerbation is the most likely diagnosis. However, further testing may be needed to confirm this diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 7.8,
+    "kg_nodes_used": 23
+  }
+}

@@ -1,0 +1,55 @@
+{
+  "patient_id": "RES0212",
+  "most_likely_diagnosis": "Acute Bronchitis",
+  "summary": "The patient's symptoms of cough, shortness of breath, and greenish phlegm are consistent with an acute respiratory infection. The presence of a dry cough at night and feeling hot also support this diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Acute Bronchitis",
+      "probability": 0.611,
+      "reasoning": "The patient's symptoms of cough, shortness of breath, and greenish phlegm are consistent with an acute respiratory infection.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath",
+        "greenish phlegm"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Chronic Cough",
+      "probability": 0.278,
+      "reasoning": "The patient's medical history does not indicate any chronic conditions, but the duration of symptoms is unclear.",
+      "supporting_evidence": [
+        "chronic cough diagnosis considered"
+      ],
+      "against_evidence": [
+        "no chronic conditions in medical history"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Allergic Rhinitis",
+      "probability": 0.111,
+      "reasoning": "The patient has a cat allergy, but the symptoms do not fully align with allergic rhinitis.",
+      "supporting_evidence": [
+        "cat allergy"
+      ],
+      "against_evidence": [
+        "symptoms do not fully align"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a physical examination to assess lung sounds and respiratory rate",
+    "Conduct a thorough medical history to rule out other potential causes of symptoms",
+    "Consider ordering laboratory tests (e.g., complete blood count, chest X-ray) if the diagnosis remains unclear"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms and medical history, but further evaluation is needed to confirm the diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 7.7,
+    "kg_nodes_used": 20
+  }
+}

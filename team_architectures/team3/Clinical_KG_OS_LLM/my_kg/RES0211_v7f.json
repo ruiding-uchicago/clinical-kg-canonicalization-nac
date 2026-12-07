@@ -1,0 +1,357 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "patient reports dry cough for 3-4 days",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "scratchy throat",
+      "type": "SYMPTOM",
+      "evidence": "patient reports throat feels scratchy",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "evidence": "patient reports head pounding",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "evidence": "patient feels really hot, doctor asks about fevers",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "text": "night sweats",
+      "type": "SYMPTOM",
+      "evidence": "patient reports feeling hot at night, sheets soaked",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_006",
+      "text": "malaise",
+      "type": "SYMPTOM",
+      "evidence": "patient feels crappy overall",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_007",
+      "text": "absent mucus",
+      "type": "SYMPTOM",
+      "evidence": "doctor asks about flem, patient denies",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_008",
+      "text": "absent rash",
+      "type": "SYMPTOM",
+      "evidence": "doctor asks about skin changes/rashes, patient denies",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_009",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "doctor asks about nausea, patient denies",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_010",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "doctor asks about vomiting, patient denies",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_011",
+      "text": "absent diarrhea",
+      "type": "SYMPTOM",
+      "evidence": "doctor asks about diarrhea, patient denies",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_012",
+      "text": "absent joint pain",
+      "type": "SYMPTOM",
+      "evidence": "doctor asks about aches in joints, patient denies",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_013",
+      "text": "head",
+      "type": "LOCATION",
+      "evidence": "symptoms located at head",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_014",
+      "text": "throat",
+      "type": "LOCATION",
+      "evidence": "symptoms located at throat",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_015",
+      "text": "allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient mentions allergies usually in spring/fall",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_016",
+      "text": "allergy shots",
+      "type": "TREATMENT",
+      "evidence": "patient received allergy shots in past",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_017",
+      "text": "family history allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "father has allergies",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_018",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient denies smoking cigarettes",
+      "turn_id": "P-54"
+    },
+    {
+      "id": "N_019",
+      "text": "no drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient denies allergies to medications",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_020",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "patient denies past health issues",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_021",
+      "text": "absent asthma",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "doctor asks about asthma history, patient denies",
+      "turn_id": "P-29"
+    },
+    {
+      "id": "N_022",
+      "text": "family history cold",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "brother had a cold a few weeks ago",
+      "turn_id": "P-39"
+    },
+    {
+      "id": "N_023",
+      "text": "Claritin",
+      "type": "TREATMENT",
+      "evidence": "patient takes Claritin for allergies",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_024",
+      "text": "birth control",
+      "type": "TREATMENT",
+      "evidence": "patient takes birth control pills",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_025",
+      "text": "Deyo",
+      "type": "TREATMENT",
+      "evidence": "patient takes Deyo birth control pills",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_026",
+      "text": "marijuana",
+      "type": "TREATMENT",
+      "evidence": "patient tried marijuana once at party",
+      "turn_id": "P-57"
+    },
+    {
+      "id": "N_027",
+      "text": "viral infection / common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "doctor summarizes dry cough, fever, headache as viral illness",
+      "turn_id": "D-59"
+    },
+    {
+      "id": "N_028",
+      "text": "post nasal drip",
+      "type": "SYMPTOM",
+      "evidence": "like plugged up an like what's that called like post nasal drip",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_029",
+      "text": "seasonal allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I get really bad allergies like I usually in like the spring in the fall",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_030",
+      "text": "former alcohol use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Like before Covid... sometimes a little bit but like not really anymore",
+      "turn_id": "P-55"
+    },
+    {
+      "id": "N_031",
+      "text": "former marijuana use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Like I tried marijuana once at a party... but like I had I never did it again",
+      "turn_id": "P-57"
+    },
+    {
+      "id": "N_032",
+      "text": "last menstrual period",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Like like I just got done like a week ago",
+      "turn_id": "P-50"
+    },
+    {
+      "id": "N_033",
+      "text": "no travel history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No, like I just just came here",
+      "turn_id": "P-45"
+    },
+    {
+      "id": "N_034",
+      "text": "allergist visit",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I've seen an allergist",
+      "turn_id": "P-16"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "I’ve been having this really dry cough",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "my throat feels really scratchy",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "head’s pounding",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "I have felt really hot",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "I honestly felt hot at night",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_027",
+      "type": "INDICATES",
+      "evidence": "feel kinda crappy overall",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_014",
+      "type": "LOCATED_AT",
+      "evidence": "dry cough",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_014",
+      "type": "LOCATED_AT",
+      "evidence": "scratchy throat",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_013",
+      "type": "LOCATED_AT",
+      "evidence": "head’s pounding",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_015",
+      "type": "CAUSES",
+      "evidence": "I have allergies",
+      "turn_id": "P-15"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_027",
+      "type": "CAUSES",
+      "evidence": "My brother had a cold",
+      "turn_id": "P-39"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR",
+      "evidence": "I take Claritin for allergies",
+      "turn_id": "P-25"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_021",
+      "type": "CAUSES",
+      "evidence": "No smoking",
+      "turn_id": "P-54"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 27,
+    "pass2_nodes": 7,
+    "edges_raw": 13,
+    "final_nodes": 34,
+    "final_edges": 13
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 4144,
+      "completion_tokens": 11508
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 3502,
+      "completion_tokens": 6518
+    },
+    "pass3_relations": {
+      "prompt_tokens": 3280,
+      "completion_tokens": 7176
+    }
+  }
+}

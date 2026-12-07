@@ -1,0 +1,52 @@
+{
+  "patient_id": "RES0207",
+  "most_likely_diagnosis": "Pneumonia",
+  "summary": "The patient's fever and shortness of breath suggest a respiratory infection. The seizure could be related to the underlying condition or a post-ictal state.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Pneumonia",
+      "probability": 0.55,
+      "reasoning": "The patient's fever and shortness of breath are consistent with pneumonia. The seizure could be related to the underlying condition or a post-ictal state.",
+      "supporting_evidence": [
+        "fever",
+        "shortness of breath"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Epilepsy exacerbation",
+      "probability": 0.25,
+      "reasoning": "The patient has a history of epilepsy and missed medication dose, which could have triggered an exacerbation.",
+      "supporting_evidence": [
+        "epilepsy history",
+        "missed medication dose"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Status epilepticus",
+      "probability": 0.2,
+      "reasoning": "The patient's seizure could be a sign of status epilepticus, especially given the shortness of breath.",
+      "supporting_evidence": [
+        "seizure",
+        "shortness of breath"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Order chest X-ray to confirm pneumonia",
+    "Review medication regimen and adjust as needed",
+    "Monitor patient's seizure activity closely"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The diagnosis is uncertain due to the possibility of an underlying respiratory infection or an exacerbation of epilepsy.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 6.9,
+    "kg_nodes_used": 18
+  }
+}

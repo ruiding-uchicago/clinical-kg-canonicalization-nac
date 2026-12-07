@@ -1,0 +1,126 @@
+{
+  "experiment": "D2b_snomed_rescore",
+  "why": "original D2 47.0% conflated cross-namespace bridge lossiness with concept-selection error",
+  "diagnostics": {
+    "snomed_cuis_total": 364589,
+    "snomed_cuis_without_any_mesh_atom_pct": 89.1
+  },
+  "C1_exact_bridge_ORIGINAL": [
+    {
+      "threshold": 0.7,
+      "n_rewrites": 1044,
+      "wrong_rate": 0.637
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 893,
+      "wrong_rate": 0.6114
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 680,
+      "wrong_rate": 0.5662
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 381,
+      "wrong_rate": 0.4698
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 167,
+      "wrong_rate": 0.3174
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 36,
+      "wrong_rate": 0.3056
+    }
+  ],
+  "C2_scoreable_only": [
+    {
+      "threshold": 0.7,
+      "n_rewrites": 695,
+      "wrong_rate": 0.4547
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 588,
+      "wrong_rate": 0.4099
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 452,
+      "wrong_rate": 0.3473
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 265,
+      "wrong_rate": 0.2377
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 127,
+      "wrong_rate": 0.1024
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 28,
+      "wrong_rate": 0.1071
+    }
+  ],
+  "C3_scoreable_plus_normalized_string": [
+    {
+      "threshold": 0.7,
+      "n_rewrites": 695,
+      "wrong_rate": 0.4403
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 588,
+      "wrong_rate": 0.3929
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 452,
+      "wrong_rate": 0.3274
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 265,
+      "wrong_rate": 0.2189
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 127,
+      "wrong_rate": 0.0787
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 28,
+      "wrong_rate": 0.0357
+    }
+  ],
+  "C4_llm_adjudicated_at_085": {
+    "c3_wrong_pool": 58,
+    "sample_n": 58,
+    "majority_DIFFERENT": 53,
+    "frac_of_c3wrong_that_are_genuine": 0.9138,
+    "wilson95_on_frac": [
+      0.8136,
+      0.9626
+    ],
+    "estimated_genuine_wrong_rate_at_085": 0.2,
+    "estimated_genuine_wrong_rate_ci": [
+      0.1781,
+      0.2107
+    ],
+    "models": [
+      "gpt-5.2",
+      "claude-sonnet-4-5-20250929",
+      "gemini-3-flash-preview",
+      "grok-4-1-fast-reasoning"
+    ]
+  },
+  "runtime_sec": 1048.6
+}

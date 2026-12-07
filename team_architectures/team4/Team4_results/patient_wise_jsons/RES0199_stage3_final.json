@@ -1,0 +1,328 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "P-1: ...just been feeling really sick over the last three or four days. It started with just like a headache and cough four days ago..."
+    },
+    {
+      "id": "N_001",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "P-1: ...just been feeling really sick over the last three or four days. It started with just like a headache and cough four days ago..."
+    },
+    {
+      "id": "N_002",
+      "text": "nausea",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "P-1: ...just been feeling really sick over the last three or four days. It started with just like a headache and cough four days ago and then I started getting some nausea and vomiting few days back as well as diarrhea."
+    },
+    {
+      "id": "N_003",
+      "text": "vomiting",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "P-1: ...just been feeling really sick over the last three or four days. It started with just like a headache and cough four days ago and then I started getting some nausea and vomiting few days back as well as diarrhea."
+    },
+    {
+      "id": "N_004",
+      "text": "diarrhea",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "P-1: ...just been feeling really sick over the last three or four days. It started with just like a headache and cough four days ago and then I started getting some nausea and vomiting few days back as well as diarrhea."
+    },
+    {
+      "id": "N_005",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "turn_id": "P-24",
+      "evidence": "P-24: ...I've been kind of losing my smell over the last I would say one day."
+    },
+    {
+      "id": "N_006",
+      "text": "persistent headache",
+      "type": "SYMPTOM",
+      "turn_id": "P-3",
+      "evidence": "P-3: ...It's been pretty persistent. Besides, when I take some Tylenol."
+    },
+    {
+      "id": "N_007",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-12",
+      "evidence": "P-12: ...It's mostly a dry cough."
+    },
+    {
+      "id": "N_008",
+      "text": "no shortness of breath",
+      "type": "SYMPTOM",
+      "turn_id": "P-14",
+      "evidence": "P-14: ...No, not really,"
+    },
+    {
+      "id": "N_009",
+      "text": "no wheezing",
+      "type": "SYMPTOM",
+      "turn_id": "P-15",
+      "evidence": "P-15: ...No, no wheezing."
+    },
+    {
+      "id": "N_010",
+      "text": "no chest pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-16",
+      "evidence": "P-16: ...No."
+    },
+    {
+      "id": "N_011",
+      "text": "no fever or chills",
+      "type": "SYMPTOM",
+      "turn_id": "P-18",
+      "evidence": "P-18: ...No."
+    },
+    {
+      "id": "N_012",
+      "text": "no neck pain or stiffness",
+      "type": "SYMPTOM",
+      "turn_id": "P-7",
+      "evidence": "P-7: ...No, not really."
+    },
+    {
+      "id": "N_013",
+      "text": "no weight loss",
+      "type": "SYMPTOM",
+      "turn_id": "P-17",
+      "evidence": "P-17: ...No, I haven't had any weight loss over the past few months?"
+    },
+    {
+      "id": "N_014",
+      "text": "no rashes",
+      "type": "SYMPTOM",
+      "turn_id": "P-20",
+      "evidence": "P-20: ...No."
+    },
+    {
+      "id": "N_015",
+      "text": "no itchy eyes",
+      "type": "SYMPTOM",
+      "turn_id": "P-22",
+      "evidence": "P-22: ...No, nothing like that."
+    },
+    {
+      "id": "N_016",
+      "text": "no runny nose",
+      "type": "SYMPTOM",
+      "turn_id": "P-23",
+      "evidence": "P-23: ...No, nothing like that."
+    },
+    {
+      "id": "N_017",
+      "text": "no changes in vision or hearing",
+      "type": "SYMPTOM",
+      "turn_id": "P-21",
+      "evidence": "P-21: ...No."
+    },
+    {
+      "id": "N_018",
+      "text": "no sputum or blood",
+      "type": "SYMPTOM",
+      "turn_id": "P-13",
+      "evidence": "P-13: ...No, no sputum or blood?"
+    },
+    {
+      "id": "N_019",
+      "text": "no blood in stool",
+      "type": "SYMPTOM",
+      "turn_id": "P-29",
+      "evidence": "P-29: ...No, I haven't seen any blood."
+    },
+    {
+      "id": "N_020",
+      "text": "no bloating or gas",
+      "type": "SYMPTOM",
+      "turn_id": "P-36",
+      "evidence": "P-36: ...No, nothing like that."
+    },
+    {
+      "id": "N_021",
+      "text": "no constipation",
+      "type": "SYMPTOM",
+      "turn_id": "P-37",
+      "evidence": "P-37: ...No."
+    },
+    {
+      "id": "N_022",
+      "text": "no joint pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-27",
+      "evidence": "P-27: ...No."
+    },
+    {
+      "id": "N_023",
+      "text": "no muscle aches",
+      "type": "SYMPTOM",
+      "turn_id": "P-27",
+      "evidence": "P-27: ...No."
+    },
+    {
+      "id": "N_024",
+      "text": "no dizziness or fainting spells",
+      "type": "SYMPTOM",
+      "turn_id": "P-25",
+      "evidence": "P-25: ...No, nothing like that."
+    },
+    {
+      "id": "N_025",
+      "text": "no confusion or memory loss",
+      "type": "SYMPTOM",
+      "turn_id": "P-26",
+      "evidence": "P-26: ...No."
+    },
+    {
+      "id": "N_026",
+      "text": "no medications",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-38",
+      "evidence": "P-38: ...I don't really even take any medications."
+    },
+    {
+      "id": "N_027",
+      "text": "no allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-40",
+      "evidence": "P-40: ...No, not that I know."
+    },
+    {
+      "id": "N_028",
+      "text": "no family history of lung or heart conditions",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-41",
+      "evidence": "P-41: ...No, not that I know of."
+    },
+    {
+      "id": "N_029",
+      "text": "cough for 4 days",
+      "type": "SYMPTOM",
+      "turn_id": "P-11",
+      "evidence": "P-11: ...It's the cough is around the same as well."
+    },
+    {
+      "id": "N_030",
+      "text": "headache for 4 days",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "P-9: ...Besides, when I take some Tylenol."
+    },
+    {
+      "id": "N_031",
+      "text": "severe headache (level 7)",
+      "type": "SYMPTOM",
+      "turn_id": "P-8",
+      "evidence": "P-8: ...It's probably like 7."
+    },
+    {
+      "id": "N_032",
+      "text": "diarrhea 5-6 times a day",
+      "type": "SYMPTOM",
+      "turn_id": "P-28",
+      "evidence": "P-28: ...I've had diarrhea five or six times a day."
+    },
+    {
+      "id": "N_033",
+      "text": "loss of smell for 1 day",
+      "type": "SYMPTOM",
+      "turn_id": "P-24",
+      "evidence": "P-24: ...I've been kind of losing my smell over the last I would say one day."
+    },
+    {
+      "id": "N_034",
+      "text": "low appetite",
+      "type": "SYMPTOM",
+      "turn_id": "P-31",
+      "evidence": "P-31: ...No, I don't know that's just from the diarrhea and just being sick."
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_002",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "chest pain / likely cardiac issue"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_004",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "loss of smell indicates possible COVID-19"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_006",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "dry cough indicates possible respiratory issue"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_005",
+      "target_id": "N_031",
+      "type": "INDICATES",
+      "evidence": "persistent headache indicates possible neurological issue"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_030",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "headache duration indicates possible underlying condition"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_031",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "severe headache level indicates potential severity"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_004",
+      "target_id": "N_033",
+      "type": "INDICATES",
+      "evidence": "diarrhea frequency indicates possible bacterial infection"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_033",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "severe diarrhea indicates possible infection"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_033",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "prolonged loss of smell indicates possible chronic issue"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 9718,
+      "completion_tokens": 5552
+    },
+    "stage2": {
+      "prompt_tokens": 5799,
+      "completion_tokens": 2188
+    },
+    "stage3": {
+      "prompt_tokens": 3802,
+      "completion_tokens": 5890
+    }
+  }
+}

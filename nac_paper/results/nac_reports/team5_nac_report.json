@@ -1,0 +1,148 @@
+{
+  "unified_in": "/home/ruiding/Hackathon2026/participant_submissions/team5/my_kg_team5_v3_complete/unified_graph_my_kg_team5_v3.json",
+  "kb": "/home/ruiding/Hackathon2026/nac_paper/code/curator_kb.json",
+  "threshold": 0.85,
+  "negation_check": true,
+  "n_nodes_scanned": 249,
+  "n_no_curator_for_type": 2,
+  "n_below_threshold": 133,
+  "n_already_canonical": 95,
+  "n_rejected_negation": 0,
+  "n_rewritten": 19,
+  "rewrites": [
+    {
+      "node_id": "E_0018",
+      "type": "DIAGNOSIS",
+      "text_original": "viral infection",
+      "text_canonical": "viral illness",
+      "cosine": 0.8526
+    },
+    {
+      "node_id": "E_0031",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "cholesterol",
+      "text_canonical": "high cholesterol",
+      "cosine": 0.8845
+    },
+    {
+      "node_id": "E_0058",
+      "type": "TREATMENT",
+      "text_original": "long-acting beta agonist",
+      "text_canonical": "long acting beta agonist",
+      "cosine": 0.9343
+    },
+    {
+      "node_id": "E_0067",
+      "type": "SYMPTOM",
+      "text_original": "absence of wheezing",
+      "text_canonical": "absent wheezing",
+      "cosine": 0.9413
+    },
+    {
+      "node_id": "E_0068",
+      "type": "SYMPTOM",
+      "text_original": "absence of shortness of breath",
+      "text_canonical": "absent shortness of breath",
+      "cosine": 0.952
+    },
+    {
+      "node_id": "E_0069",
+      "type": "SYMPTOM",
+      "text_original": "absence of chest pain",
+      "text_canonical": "absent chest pain",
+      "cosine": 0.921
+    },
+    {
+      "node_id": "E_0070",
+      "type": "SYMPTOM",
+      "text_original": "absence of sore throat",
+      "text_canonical": "absent sore throat",
+      "cosine": 0.9363
+    },
+    {
+      "node_id": "E_0087",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "up to date immunizations",
+      "text_canonical": "immunizations up to date",
+      "cosine": 0.9546
+    },
+    {
+      "node_id": "E_0095",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "no smoking",
+      "text_canonical": "non-smoker",
+      "cosine": 0.8544
+    },
+    {
+      "node_id": "E_0101",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "asthma in family",
+      "text_canonical": "family history of asthma",
+      "cosine": 0.8781
+    },
+    {
+      "node_id": "E_0113",
+      "type": "TREATMENT",
+      "text_original": "diet modification",
+      "text_canonical": "dietary modification",
+      "cosine": 0.9532
+    },
+    {
+      "node_id": "E_0122",
+      "type": "TREATMENT",
+      "text_original": "inhaler",
+      "text_canonical": "inhalers",
+      "cosine": 0.9427
+    },
+    {
+      "node_id": "E_0146",
+      "type": "SYMPTOM",
+      "text_original": "loss of appetite",
+      "text_canonical": "decreased appetite",
+      "cosine": 0.9044
+    },
+    {
+      "node_id": "E_0180",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "brother's cold",
+      "text_canonical": "brother had cold",
+      "cosine": 0.8894
+    },
+    {
+      "node_id": "E_0182",
+      "type": "SYMPTOM",
+      "text_original": "greenish sputum",
+      "text_canonical": "green sputum",
+      "cosine": 0.9302
+    },
+    {
+      "node_id": "E_0194",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family history of heart attack",
+      "text_canonical": "family history heart attack",
+      "cosine": 0.9787
+    },
+    {
+      "node_id": "E_0199",
+      "type": "SYMPTOM",
+      "text_original": "pain on deep breathing",
+      "text_canonical": "sharp pain with deep breath",
+      "cosine": 0.8813
+    },
+    {
+      "node_id": "E_0237",
+      "type": "PROCEDURE",
+      "text_original": "tick identification",
+      "text_canonical": "tick species identification",
+      "cosine": 0.9222
+    },
+    {
+      "node_id": "E_0239",
+      "type": "LOCATION",
+      "text_original": "left knee",
+      "text_canonical": "behind left knee",
+      "cosine": 0.8795
+    }
+  ],
+  "rejected_by_negation": []
+}

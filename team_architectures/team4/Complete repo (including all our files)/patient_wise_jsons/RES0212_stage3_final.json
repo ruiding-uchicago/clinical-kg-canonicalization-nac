@@ -1,0 +1,251 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "cough that's been really bothering me"
+    },
+    {
+      "id": "N_001",
+      "text": "Productive Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-2",
+      "evidence": "gross and I've been coughing up this like gunk"
+    },
+    {
+      "id": "N_002",
+      "text": "Chronic Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-2",
+      "evidence": "cough for three months"
+    },
+    {
+      "id": "N_003",
+      "text": "Absence of Chest Pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-3",
+      "evidence": "um no, like it kinda hurts when I cough now but not not like on its own."
+    },
+    {
+      "id": "N_004",
+      "text": "Feverishness",
+      "type": "SYMPTOM",
+      "turn_id": "P-4",
+      "evidence": "feeling hot at night in the past couple days"
+    },
+    {
+      "id": "N_005",
+      "text": "No Night Sweats",
+      "type": "SYMPTOM",
+      "turn_id": "P-5",
+      "evidence": "absent night sweats"
+    },
+    {
+      "id": "N_006",
+      "text": "No Unexplained Weight Loss",
+      "type": "SYMPTOM",
+      "turn_id": "P-6",
+      "evidence": "absent unexplained weight loss"
+    },
+    {
+      "id": "N_007",
+      "text": "Greenish Sputum",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "greenish"
+    },
+    {
+      "id": "N_008",
+      "text": "Recent Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-12",
+      "evidence": "cough for the last three days"
+    },
+    {
+      "id": "N_009",
+      "text": "Dry Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-13",
+      "evidence": "dry cough"
+    },
+    {
+      "id": "N_010",
+      "text": "Cough Waking",
+      "type": "SYMPTOM",
+      "turn_id": "P-20",
+      "evidence": "cough does wake you up at night"
+    },
+    {
+      "id": "N_011",
+      "text": "Sleep Disturbance",
+      "type": "SYMPTOM",
+      "turn_id": "P-19",
+      "evidence": "sleep disturbance"
+    },
+    {
+      "id": "N_012",
+      "text": "Fatigue",
+      "type": "SYMPTOM",
+      "turn_id": "P-19",
+      "evidence": "tired"
+    },
+    {
+      "id": "N_013",
+      "text": "Exercise Limitation",
+      "type": "SYMPTOM",
+      "turn_id": "P-47",
+      "evidence": "exercise limitation due to cough"
+    },
+    {
+      "id": "N_014",
+      "text": "Eczema",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-22",
+      "evidence": "eczema"
+    },
+    {
+      "id": "N_015",
+      "text": "Moisturizing Creams",
+      "type": "TREATMENT",
+      "turn_id": "P-23",
+      "evidence": "moisturizing creams"
+    },
+    {
+      "id": "N_016",
+      "text": "No Surgeries",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-24",
+      "evidence": "no prior surgeries"
+    },
+    {
+      "id": "N_017",
+      "text": "No Allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-27",
+      "evidence": "no allergies"
+    },
+    {
+      "id": "N_018",
+      "text": "No Drug Allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-28",
+      "evidence": "no drug allergies"
+    },
+    {
+      "id": "N_019",
+      "text": "Smoking",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-36",
+      "evidence": "smoking"
+    },
+    {
+      "id": "N_020",
+      "text": "Substance Use",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-36",
+      "evidence": "smoking marijuana"
+    },
+    {
+      "id": "N_021",
+      "text": "Alcohol Use",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-41",
+      "evidence": "alcohol consumption"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_015",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "moisturizing creams used for eczema"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_000",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "cough due to smoking"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_001",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "productive cough due to smoking"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_002",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "chronic cough likely due to smoking"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_007",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "greenish sputum suggests smoking-related issue"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_008",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "recent cough due to smoking"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_009",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "dry cough possibly from smoking"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_010",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "cough waking may be from smoking"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_011",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "sleep disturbance due to smoking-related cough"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_012",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "fatigue possibly from smoking or substance use"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_013",
+      "target_id": "N_019",
+      "type": "INDICATES",
+      "evidence": "exercise limitation due to smoking-induced cough"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 9272,
+      "completion_tokens": 3485
+    },
+    "stage2": {
+      "prompt_tokens": 3479,
+      "completion_tokens": 3231
+    },
+    "stage3": {
+      "prompt_tokens": 2587,
+      "completion_tokens": 2424
+    }
+  }
+}

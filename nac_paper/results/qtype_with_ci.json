@@ -1,0 +1,290 @@
+{
+  "canon@0.70 vs orig": [
+    {
+      "qtype": "clinical_plan",
+      "n": 100,
+      "mean": -0.04020833333333334,
+      "ci_low": -0.12541666666666668,
+      "ci_high": 0.04291666666666667,
+      "p_bootstrap": 0.3382,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "diagnostic_reasoning",
+      "n": 100,
+      "mean": -0.22333333333333336,
+      "ci_low": -0.348125,
+      "ci_high": -0.10479166666666667,
+      "p_bootstrap": 0.0,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "risk_factors",
+      "n": 100,
+      "mean": -0.24104166666666665,
+      "ci_low": -0.351875,
+      "ci_high": -0.13270833333333332,
+      "p_bootstrap": 0.0,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "ruled_out",
+      "n": 100,
+      "mean": -0.08854166666666666,
+      "ci_low": -0.21125,
+      "ci_high": 0.03291666666666667,
+      "p_bootstrap": 0.1668,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "symptom_recall",
+      "n": 100,
+      "mean": -0.22708333333333336,
+      "ci_low": -0.3433333333333334,
+      "ci_high": -0.10875,
+      "p_bootstrap": 0.0002,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "temporal_progression",
+      "n": 100,
+      "mean": -0.274375,
+      "ci_low": -0.423125,
+      "ci_high": -0.13,
+      "p_bootstrap": 0.0,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "treatment_inventory",
+      "n": 100,
+      "mean": -0.08,
+      "ci_low": -0.21375,
+      "ci_high": 0.053125,
+      "p_bootstrap": 0.2456,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    }
+  ],
+  "canon@0.85 vs orig": [
+    {
+      "qtype": "clinical_plan",
+      "n": 100,
+      "mean": 0.02520833333333333,
+      "ci_low": -0.04854166666666667,
+      "ci_high": 0.10354166666666666,
+      "p_bootstrap": 0.5112,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "diagnostic_reasoning",
+      "n": 100,
+      "mean": -0.095625,
+      "ci_low": -0.20916666666666664,
+      "ci_high": 0.02083333333333334,
+      "p_bootstrap": 0.1066,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "risk_factors",
+      "n": 100,
+      "mean": 0.03770833333333334,
+      "ci_low": -0.04979166666666666,
+      "ci_high": 0.1272916666666667,
+      "p_bootstrap": 0.4098,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "ruled_out",
+      "n": 100,
+      "mean": 0.07208333333333333,
+      "ci_low": -0.03083333333333333,
+      "ci_high": 0.17916666666666667,
+      "p_bootstrap": 0.1764,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "symptom_recall",
+      "n": 100,
+      "mean": -0.036666666666666674,
+      "ci_low": -0.1325,
+      "ci_high": 0.05874999999999998,
+      "p_bootstrap": 0.4478,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "temporal_progression",
+      "n": 100,
+      "mean": -0.017916666666666664,
+      "ci_low": -0.13041666666666665,
+      "ci_high": 0.09479166666666668,
+      "p_bootstrap": 0.7588,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "treatment_inventory",
+      "n": 100,
+      "mean": 0.08416666666666667,
+      "ci_low": -0.01604166666666667,
+      "ci_high": 0.19375,
+      "p_bootstrap": 0.0954,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    }
+  ],
+  "NAC@0.70+pol vs orig": [
+    {
+      "qtype": "clinical_plan",
+      "n": 100,
+      "mean": -0.016666666666666666,
+      "ci_low": -0.10125,
+      "ci_high": 0.069375,
+      "p_bootstrap": 0.704,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "diagnostic_reasoning",
+      "n": 100,
+      "mean": -0.205,
+      "ci_low": -0.340625,
+      "ci_high": -0.07,
+      "p_bootstrap": 0.002,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "risk_factors",
+      "n": 100,
+      "mean": -0.18875,
+      "ci_low": -0.3104166666666666,
+      "ci_high": -0.070625,
+      "p_bootstrap": 0.001,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "ruled_out",
+      "n": 100,
+      "mean": -0.06229166666666667,
+      "ci_low": -0.17770833333333336,
+      "ci_high": 0.05333333333333333,
+      "p_bootstrap": 0.2774,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "symptom_recall",
+      "n": 100,
+      "mean": -0.13645833333333332,
+      "ci_low": -0.26375,
+      "ci_high": -0.016875,
+      "p_bootstrap": 0.0236,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "temporal_progression",
+      "n": 100,
+      "mean": -0.23875,
+      "ci_low": -0.390625,
+      "ci_high": -0.0925,
+      "p_bootstrap": 0.0012,
+      "sig_at_alpha_05": true,
+      "sig_after_bonferroni": true
+    },
+    {
+      "qtype": "treatment_inventory",
+      "n": 100,
+      "mean": -0.010625,
+      "ci_low": -0.140625,
+      "ci_high": 0.12125,
+      "p_bootstrap": 0.8754,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    }
+  ],
+  "NAC@0.70+pol vs canon@0.70 (recovery)": [
+    {
+      "qtype": "clinical_plan",
+      "n": 100,
+      "mean": 0.02354166666666667,
+      "ci_low": -0.045208333333333336,
+      "ci_high": 0.094375,
+      "p_bootstrap": 0.5252,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "diagnostic_reasoning",
+      "n": 100,
+      "mean": 0.018333333333333333,
+      "ci_low": -0.09625,
+      "ci_high": 0.13208333333333333,
+      "p_bootstrap": 0.7554,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "risk_factors",
+      "n": 100,
+      "mean": 0.05229166666666666,
+      "ci_low": -0.05208333333333334,
+      "ci_high": 0.15708333333333332,
+      "p_bootstrap": 0.3308,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "ruled_out",
+      "n": 100,
+      "mean": 0.026249999999999992,
+      "ci_low": -0.07687500000000001,
+      "ci_high": 0.12854166666666664,
+      "p_bootstrap": 0.612,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "symptom_recall",
+      "n": 100,
+      "mean": 0.090625,
+      "ci_low": -0.01041666666666666,
+      "ci_high": 0.193125,
+      "p_bootstrap": 0.0762,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "temporal_progression",
+      "n": 100,
+      "mean": 0.035625,
+      "ci_low": -0.0775,
+      "ci_high": 0.15625,
+      "p_bootstrap": 0.5512,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    },
+    {
+      "qtype": "treatment_inventory",
+      "n": 100,
+      "mean": 0.069375,
+      "ci_low": -0.018125,
+      "ci_high": 0.165,
+      "p_bootstrap": 0.1296,
+      "sig_at_alpha_05": false,
+      "sig_after_bonferroni": false
+    }
+  ]
+}

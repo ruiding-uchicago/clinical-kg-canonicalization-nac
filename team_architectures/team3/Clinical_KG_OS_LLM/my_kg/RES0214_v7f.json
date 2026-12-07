@@ -1,0 +1,336 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "evidence": "Patient reports fever for past three days",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "stuffy nose",
+      "type": "SYMPTOM",
+      "evidence": "Patient reports stuffy nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "Patient reports sore throat",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "muscle ache",
+      "type": "SYMPTOM",
+      "evidence": "Patient reports muscle ache for past two to three days",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_005",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies nausea",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_006",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies vomiting",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_007",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies headache",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_008",
+      "text": "absent cough",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies cough",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_009",
+      "text": "absent abdominal pain",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies abdominal pain",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_010",
+      "text": "absent joint pain",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies joint pain",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_011",
+      "text": "absent neck stiffness",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies neck stiffness",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_012",
+      "text": "absent rashes",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies rashes",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_013",
+      "text": "absent trouble breathing",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies trouble breathing",
+      "turn_id": "P-39"
+    },
+    {
+      "id": "N_014",
+      "text": "absent covid swab",
+      "type": "SYMPTOM",
+      "evidence": "Patient denies covid swab",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_015",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "Doctor suggests possibility of COVID-19",
+      "turn_id": "D-53"
+    },
+    {
+      "id": "N_016",
+      "text": "influenza",
+      "type": "DIAGNOSIS",
+      "evidence": "Doctor suggests possibility of influenza",
+      "turn_id": "D-54"
+    },
+    {
+      "id": "N_017",
+      "text": "gallbladder removal",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient reports gallbladder surgery five years ago",
+      "turn_id": "P-30"
+    },
+    {
+      "id": "N_018",
+      "text": "type 2 diabetes",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient reports pre diabetes and glucose monitoring",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_019",
+      "text": "penicillin allergy",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient reports penicillin allergy with rash",
+      "turn_id": "P-37"
+    },
+    {
+      "id": "N_020",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient denies smoking",
+      "turn_id": "P-43"
+    },
+    {
+      "id": "N_021",
+      "text": "alcohol use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient reports alcohol use occasionally",
+      "turn_id": "P-44"
+    },
+    {
+      "id": "N_022",
+      "text": "marijuana use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient reports history of marijuana use",
+      "turn_id": "P-47"
+    },
+    {
+      "id": "N_023",
+      "text": "absent flu shot",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Patient denies flu shot",
+      "turn_id": "P-53"
+    },
+    {
+      "id": "N_024",
+      "text": "multivitamin",
+      "type": "TREATMENT",
+      "evidence": "Patient takes multivitamin",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_025",
+      "text": "covid swab",
+      "type": "PROCEDURE",
+      "evidence": "Doctor orders covid swab",
+      "turn_id": "D-53"
+    },
+    {
+      "id": "N_026",
+      "text": "pre diabetes",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I'm pre diabetic",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_027",
+      "text": "glucose monitoring",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I've been checking my glucose levels",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_028",
+      "text": "age 50",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "around when you were 50 years old",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_029",
+      "text": "common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "colds",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_030",
+      "text": "hiking trail",
+      "type": "LOCATION",
+      "evidence": "hiking trail",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_031",
+      "text": "moderate alcohol use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "once in a while... one or two glasses of wine",
+      "turn_id": "P-44"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "terrible fever for the past three days",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_016",
+      "type": "INDICATES",
+      "evidence": "terrible fever for the past three days",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "stuffy nose before fever",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_016",
+      "type": "INDICATES",
+      "evidence": "stuffy nose before fever",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "sore throat 3 days",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_016",
+      "type": "INDICATES",
+      "evidence": "sore throat 3 days",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "muscle ache 2-3 days",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_016",
+      "type": "INDICATES",
+      "evidence": "muscle ache 2-3 days",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_015",
+      "type": "RULES_OUT",
+      "evidence": "ordering a covid swab",
+      "turn_id": "D-53"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_016",
+      "type": "CAUSES",
+      "evidence": "have not gotten your flu shot",
+      "turn_id": "D-53"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_015",
+      "type": "CAUSES",
+      "evidence": "I am pre diabetic",
+      "turn_id": "D-33"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR",
+      "evidence": "I just take multivitamins",
+      "turn_id": "D-40"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_016",
+      "type": "TAKEN_FOR",
+      "evidence": "I just take multivitamins",
+      "turn_id": "D-40"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 25,
+    "pass2_nodes": 6,
+    "edges_raw": 13,
+    "final_nodes": 31,
+    "final_edges": 13
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 3797,
+      "completion_tokens": 10409
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 3142,
+      "completion_tokens": 12756
+    },
+    "pass3_relations": {
+      "prompt_tokens": 2936,
+      "completion_tokens": 4879
+    }
+  }
+}

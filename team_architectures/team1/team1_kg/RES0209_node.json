@@ -1,0 +1,209 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-1",
+      "evidence": "coughing a lot"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "Dry cough",
+      "turn_id": "P-1",
+      "evidence": "pretty dry... coughing a lot"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-1",
+      "evidence": "very short of breath"
+    },
+    {
+      "id": "N_004",
+      "type": "TREATMENT",
+      "text": "Bronchodilator puffer",
+      "turn_id": "P-1",
+      "evidence": "my bronchodilator helps"
+    },
+    {
+      "id": "N_005",
+      "type": "MEDICAL_HISTORY",
+      "text": "Asthma",
+      "turn_id": "P-2",
+      "evidence": "I was diagnosed when I was eight"
+    },
+    {
+      "id": "N_006",
+      "type": "MEDICAL_HISTORY",
+      "text": "Cold air trigger",
+      "turn_id": "P-9",
+      "evidence": "the cold also makes it worse"
+    },
+    {
+      "id": "N_007",
+      "type": "MEDICAL_HISTORY",
+      "text": "Exercise trigger",
+      "turn_id": "P-9",
+      "evidence": "right after I like, run around"
+    },
+    {
+      "id": "N_008",
+      "type": "MEDICAL_HISTORY",
+      "text": "Cold weather trigger",
+      "turn_id": "P-11",
+      "evidence": "winter makes it worse"
+    },
+    {
+      "id": "N_009",
+      "type": "MEDICAL_HISTORY",
+      "text": "Pollen trigger",
+      "turn_id": "P-11",
+      "evidence": "spring with like pollen and stuff like that"
+    },
+    {
+      "id": "N_010",
+      "type": "MEDICAL_HISTORY",
+      "text": "Suspected allergies",
+      "turn_id": "P-12",
+      "evidence": "I haven't ever been like formally diagnosed"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "Wheezing",
+      "turn_id": "P-15",
+      "evidence": "I've been wheezing a lot, actually"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "Nighttime symptoms",
+      "turn_id": "P-18",
+      "evidence": "having it maybe like every other day"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "Chest tightness",
+      "turn_id": "P-20",
+      "evidence": "tight in your chest"
+    },
+    {
+      "id": "N_014",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "P-20",
+      "evidence": "tight in your chest"
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "absent loss of taste/smell",
+      "turn_id": "P-25",
+      "evidence": "No"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-26",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "absent abdominal pain",
+      "turn_id": "P-28",
+      "evidence": "No"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "family history of asthma",
+      "turn_id": "P-32",
+      "evidence": "my sister has asthma too"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-40",
+      "evidence": "No"
+    },
+    {
+      "id": "N_020",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-29",
+      "evidence": "We probably will do a covid swab"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "MEDICAL_HISTORY",
+      "text": "family hx asthma (sister)",
+      "turn_id": "P-32"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_004",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_005",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "A2_N_001",
+      "target_id": "N_005",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_011",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_011",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_011",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_011",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_014",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_014",
+      "type": "LOCATED_AT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 20,
+    "agent2_added": 1
+  },
+  "_usage": {
+    "prompt_tokens": 19862,
+    "completion_tokens": 14377
+  }
+}

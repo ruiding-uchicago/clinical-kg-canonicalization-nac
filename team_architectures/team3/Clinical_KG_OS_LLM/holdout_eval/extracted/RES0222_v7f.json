@@ -1,0 +1,343 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "evidence": "My cough has gotten worse",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "green mucus",
+      "type": "SYMPTOM",
+      "evidence": "bringing up green mucus",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "yellow-green mucus",
+      "type": "SYMPTOM",
+      "evidence": "sometimes yellow-green",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_004",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "more winded than usual",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_005",
+      "text": "chest tightness",
+      "type": "SYMPTOM",
+      "evidence": "The tightness comes back",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_006",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "No fever",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_007",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "I haven't had chills either",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_008",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "Absent chest pain",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_009",
+      "text": "absent hemoptysis",
+      "type": "SYMPTOM",
+      "evidence": "no hemoptysis",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_010",
+      "text": "absent heart problems",
+      "type": "SYMPTOM",
+      "evidence": "I don't have heart problems",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_011",
+      "text": "COPD",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I've had COPD for years",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_012",
+      "text": "smoking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I used to smoke",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_013",
+      "text": "antibiotic use history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Maybe last winter",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_014",
+      "text": "no known drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No known drug allergies",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_015",
+      "text": "lung examination",
+      "type": "PROCEDURE",
+      "evidence": "listen to your lungs",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_016",
+      "text": "oxygen saturation 91%",
+      "type": "LAB_RESULT",
+      "evidence": "oxygen saturation is 91%",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_017",
+      "text": "COPD exacerbation",
+      "type": "DIAGNOSIS",
+      "evidence": "sounds like a COPD exacerbation",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_018",
+      "text": "pneumonia",
+      "type": "DIAGNOSIS",
+      "evidence": "Pneumonia is one thing we need to check for",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_019",
+      "text": "chest x-ray",
+      "type": "PROCEDURE",
+      "evidence": "chest x-ray",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_020",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "rule out COVID-19",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_021",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "COVID swab",
+      "turn_id": "D-19"
+    },
+    {
+      "id": "N_022",
+      "text": "albuterol",
+      "type": "TREATMENT",
+      "evidence": "have albuterol for flare-ups",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_023",
+      "text": "daily inhaler",
+      "type": "TREATMENT",
+      "evidence": "daily inhaler every morning",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_024",
+      "text": "antibiotics",
+      "type": "TREATMENT",
+      "evidence": "start antibiotics",
+      "turn_id": "D-21"
+    },
+    {
+      "id": "N_025",
+      "text": "prednisone",
+      "type": "TREATMENT",
+      "evidence": "short course of prednisone",
+      "turn_id": "D-21"
+    },
+    {
+      "id": "N_026",
+      "text": "former smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I used to smoke, but I quit a long time ago",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_027",
+      "text": "respiratory infection",
+      "type": "DIAGNOSIS",
+      "evidence": "likely triggered by a respiratory infection",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_028",
+      "text": "common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "My neighbor had a cold",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_029",
+      "text": "confusion",
+      "type": "SYMPTOM",
+      "evidence": "develop chest pain or confusion",
+      "turn_id": "D-23"
+    },
+    {
+      "id": "N_030",
+      "text": "urgent care",
+      "type": "LOCATION",
+      "evidence": "stable enough for urgent care treatment",
+      "turn_id": "D-20"
+    },
+    {
+      "id": "N_031",
+      "text": "emergency department",
+      "type": "LOCATION",
+      "evidence": "go to the emergency department",
+      "turn_id": "D-23"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_012",
+      "target_id": "N_011",
+      "type": "CAUSES",
+      "evidence": "used to smoke",
+      "turn_id": "D-7"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_017",
+      "type": "TAKEN_FOR",
+      "evidence": "I have albuterol for flare-ups",
+      "turn_id": "D-8"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "daily inhaler every morning",
+      "turn_id": "D-8"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_017",
+      "type": "TAKEN_FOR",
+      "evidence": "start antibiotics",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_017",
+      "type": "TAKEN_FOR",
+      "evidence": "short course prednisone",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_018",
+      "type": "RULES_OUT",
+      "evidence": "chest x-ray not pneumonia",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_020",
+      "type": "RULES_OUT",
+      "evidence": "COVID swab to rule out",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_017",
+      "type": "INDICATES",
+      "evidence": "cough has gotten worse",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_017",
+      "type": "INDICATES",
+      "evidence": "green mucus",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_018",
+      "type": "INDICATES",
+      "evidence": "yellow-green sputum",
+      "turn_id": "D-3"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_017",
+      "type": "INDICATES",
+      "evidence": "mostly with activity",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_017",
+      "type": "INDICATES",
+      "evidence": "tightness comes back",
+      "turn_id": "D-9"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_004",
+      "type": "CONFIRMS",
+      "evidence": "oxygen reading fits",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_018",
+      "type": "INDICATES",
+      "evidence": "green mucus",
+      "turn_id": "D-1"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 25,
+    "pass2_nodes": 6,
+    "edges_raw": 14,
+    "final_nodes": 31,
+    "final_edges": 14
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 2655,
+      "completion_tokens": 8353
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 2003,
+      "completion_tokens": 8521
+    },
+    "pass3_relations": {
+      "prompt_tokens": 1806,
+      "completion_tokens": 4437
+    }
+  }
+}

@@ -1,0 +1,102 @@
+{
+  "unified_in": "/home/ruiding/Hackathon2026/participant_submissions/team6_extracted/LLM_team6/Clinical_KG_OS_LLM/EIR_260426/eir_results/v10_for_organizer/260427_082723/unified_graph_v10_260427_082723.json",
+  "kb": "/home/ruiding/Hackathon2026/nac_paper/code/curator_kb.json",
+  "threshold": 0.85,
+  "negation_check": true,
+  "n_nodes_scanned": 329,
+  "n_no_curator_for_type": 0,
+  "n_below_threshold": 130,
+  "n_already_canonical": 187,
+  "n_rejected_negation": 1,
+  "n_rewritten": 11,
+  "rewrites": [
+    {
+      "node_id": "E_0008",
+      "type": "SYMPTOM",
+      "text_original": "absent cough",
+      "text_canonical": "absent nausea",
+      "cosine": 0.8611
+    },
+    {
+      "node_id": "E_0009",
+      "type": "SYMPTOM",
+      "text_original": "absent diarrhea",
+      "text_canonical": "absent nausea",
+      "cosine": 0.8879
+    },
+    {
+      "node_id": "E_0010",
+      "type": "SYMPTOM",
+      "text_original": "absent loss of smell",
+      "text_canonical": "absent loss of taste/smell",
+      "cosine": 0.9158
+    },
+    {
+      "node_id": "E_0017",
+      "type": "DIAGNOSIS",
+      "text_original": "covid 19",
+      "text_canonical": "covid-19",
+      "cosine": 0.9334
+    },
+    {
+      "node_id": "E_0027",
+      "type": "LOCATION",
+      "text_original": "lung",
+      "text_canonical": "lungs",
+      "cosine": 0.916
+    },
+    {
+      "node_id": "E_0062",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "no past illnesses",
+      "text_canonical": "no chronic conditions",
+      "cosine": 0.8627
+    },
+    {
+      "node_id": "E_0136",
+      "type": "LAB_RESULT",
+      "text_original": "temperature 101",
+      "text_canonical": "temperature ~101 f",
+      "cosine": 0.8602
+    },
+    {
+      "node_id": "E_0166",
+      "type": "SYMPTOM",
+      "text_original": "absent night sweats",
+      "text_canonical": "absent chills/night sweats",
+      "cosine": 0.8756
+    },
+    {
+      "node_id": "E_0172",
+      "type": "LOCATION",
+      "text_original": "sinus",
+      "text_canonical": "sinuses",
+      "cosine": 0.9422
+    },
+    {
+      "node_id": "E_0198",
+      "type": "SYMPTOM",
+      "text_original": "wheezy",
+      "text_canonical": "wheezing",
+      "cosine": 0.8727
+    },
+    {
+      "node_id": "E_0325",
+      "type": "LOCATION",
+      "text_original": "behind my knee",
+      "text_canonical": "behind left knee",
+      "cosine": 0.9412
+    }
+  ],
+  "rejected_by_negation": [
+    {
+      "node_id": "E_0047",
+      "type": "SYMPTOM",
+      "text_original": "absent runny nose",
+      "text_proposed": "runny nose",
+      "cosine": 0.8559,
+      "student_is_negative": true,
+      "label_is_negative": false
+    }
+  ]
+}

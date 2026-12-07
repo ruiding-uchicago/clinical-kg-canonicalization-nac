@@ -1,0 +1,58 @@
+{
+  "clinical_plan": {
+    "n": 15,
+    "mean_human": 3.783333333333333,
+    "mean_llm": 3.761111111111111,
+    "delta": 0.022222222222222143,
+    "spearman": 0.7749999999999999,
+    "hard_disagreements": 1
+  },
+  "diagnostic_reasoning": {
+    "n": 15,
+    "mean_human": 3.5833333333333335,
+    "mean_llm": 3.4055555555555554,
+    "delta": 0.17777777777777803,
+    "spearman": 0.7,
+    "hard_disagreements": 1
+  },
+  "risk_factors": {
+    "n": 15,
+    "mean_human": 2.816666666666667,
+    "mean_llm": 2.495833333333333,
+    "delta": 0.32083333333333375,
+    "spearman": 0.6249999999999999,
+    "hard_disagreements": 4
+  },
+  "ruled_out": {
+    "n": 15,
+    "mean_human": 2.816666666666667,
+    "mean_llm": 2.875,
+    "delta": -0.058333333333333126,
+    "spearman": 0.7785714285714285,
+    "hard_disagreements": 2
+  },
+  "symptom_recall": {
+    "n": 15,
+    "mean_human": 3.183333333333333,
+    "mean_llm": 2.8333333333333335,
+    "delta": 0.34999999999999964,
+    "spearman": 0.7499999999999999,
+    "hard_disagreements": 2
+  },
+  "temporal_progression": {
+    "n": 15,
+    "mean_human": 2.9166666666666665,
+    "mean_llm": 2.8208333333333333,
+    "delta": 0.09583333333333321,
+    "spearman": 0.4142857142857142,
+    "hard_disagreements": 2
+  },
+  "treatment_inventory": {
+    "n": 10,
+    "mean_human": 3.025,
+    "mean_llm": 2.904166666666667,
+    "delta": 0.12083333333333313,
+    "spearman": 0.43030303030303024,
+    "hard_disagreements": 1
+  }
+}

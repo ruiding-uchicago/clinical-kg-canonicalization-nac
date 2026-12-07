@@ -1,0 +1,265 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "Dry Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "I’ve been having this really dry cough"
+    },
+    {
+      "id": "N_001",
+      "text": "Pharyngitis",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "my throat feels really scratchy"
+    },
+    {
+      "id": "N_002",
+      "text": "Malaise",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "I just feel kinda crappy overall"
+    },
+    {
+      "id": "N_003",
+      "text": "Headache",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "my head’s pounding"
+    },
+    {
+      "id": "N_004",
+      "text": "No sputum production",
+      "type": "SYMPTOM",
+      "turn_id": "P-5",
+      "evidence": "you haven't been bringing anything up with it?"
+    },
+    {
+      "id": "N_005",
+      "text": "No sputum",
+      "type": "SYMPTOM",
+      "turn_id": "P-6",
+      "evidence": "no nothing."
+    },
+    {
+      "id": "N_006",
+      "text": "Subjective fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-7",
+      "evidence": "I have felt really hot."
+    },
+    {
+      "id": "N_007",
+      "text": "No night sweats",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "I feel hot but during the day too."
+    },
+    {
+      "id": "N_008",
+      "text": "Seasonal Allergic Rhinitis",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-15",
+      "evidence": "I have allergies. Usually in like the spring in the fall."
+    },
+    {
+      "id": "N_009",
+      "text": "No drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-16",
+      "evidence": "no nothing like that. It's just like I get, really bad allergies."
+    },
+    {
+      "id": "N_010",
+      "text": "Family history of Asthma",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-30",
+      "evidence": "any family history of asthma? Like my cousin."
+    },
+    {
+      "id": "N_011",
+      "text": "Family history of Allergic Rhinitis",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-33",
+      "evidence": "anyone in the family have eczema? No. Likesame kind as me."
+    },
+    {
+      "id": "N_012",
+      "text": "No prior surgeries",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-24",
+      "evidence": "any surgeries in your life? Uh, no, no."
+    },
+    {
+      "id": "N_013",
+      "text": "Sick contact exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-39",
+      "evidence": "Has anyone in the family been sick recently? I think my brother we had like a cold a few weeks ago."
+    },
+    {
+      "id": "N_014",
+      "text": "Farm exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-43",
+      "evidence": "You keep any animals on the farm? We have like a dog, but it's not like an animal farm."
+    },
+    {
+      "id": "N_015",
+      "text": "Claritin",
+      "type": "TREATMENT",
+      "turn_id": "P-25",
+      "evidence": "I take Claritin for allergies"
+    },
+    {
+      "id": "N_016",
+      "text": "Deyo",
+      "type": "TREATMENT",
+      "turn_id": "P-26",
+      "evidence": "What type of birth control do you take? Deyo"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_015",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR",
+      "evidence": "takes Claritin for seasonal allergies"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_008",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause dry cough"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_008",
+      "target_id": "N_001",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause pharyngitis"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_008",
+      "target_id": "N_002",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause malaise"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_008",
+      "target_id": "N_003",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause headaches"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_008",
+      "target_id": "N_004",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause no sputum production"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_008",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause no sputum"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_008",
+      "target_id": "N_006",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause subjective fever"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_008",
+      "target_id": "N_007",
+      "type": "CAUSES",
+      "evidence": "seasonal allergies cause no night sweats"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_000",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "Dry Cough associated with allergies"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_001",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "Pharyngitis suggesting allergies"
+    },
+    {
+      "id": "E_011",
+      "source_id": "N_006",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "Feeling hot linked to allergic response"
+    },
+    {
+      "id": "E_012",
+      "source_id": "N_013",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "sick contact exposure causes dry cough"
+    },
+    {
+      "id": "E_013",
+      "source_id": "N_013",
+      "target_id": "N_001",
+      "type": "CAUSES",
+      "evidence": "sick contact exposure causes pharyngitis"
+    },
+    {
+      "id": "E_014",
+      "source_id": "N_013",
+      "target_id": "N_002",
+      "type": "CAUSES",
+      "evidence": "sick contact exposure causes malaise"
+    },
+    {
+      "id": "E_015",
+      "source_id": "N_013",
+      "target_id": "N_003",
+      "type": "CAUSES",
+      "evidence": "sick contact exposure causes headache"
+    },
+    {
+      "id": "E_016",
+      "source_id": "N_010",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "family history of asthma causes dry cough"
+    },
+    {
+      "id": "E_017",
+      "source_id": "N_010",
+      "target_id": "N_006",
+      "type": "CAUSES",
+      "evidence": "family history of asthma causes subjective fever"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 10359,
+      "completion_tokens": 8888
+    },
+    "stage2": {
+      "prompt_tokens": 3103,
+      "completion_tokens": 2990
+    },
+    "stage3": {
+      "prompt_tokens": 2441,
+      "completion_tokens": 4946
+    }
+  }
+}

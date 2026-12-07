@@ -1,0 +1,237 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "dyspnea",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "feeling really short of breath"
+    },
+    {
+      "id": "N_001",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "super tired"
+    },
+    {
+      "id": "N_002",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-4",
+      "evidence": "feeling hot"
+    },
+    {
+      "id": "N_003",
+      "text": "anosmia",
+      "type": "SYMPTOM",
+      "turn_id": "P-6",
+      "evidence": "reduced sense of smell"
+    },
+    {
+      "id": "N_004",
+      "text": "loss of taste",
+      "type": "SYMPTOM",
+      "turn_id": "P-4",
+      "evidence": "couldn't really taste my breakfast"
+    },
+    {
+      "id": "N_005",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-7",
+      "evidence": "could be starting one"
+    },
+    {
+      "id": "N_006",
+      "text": "pharyngitis",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "sore throat"
+    },
+    {
+      "id": "N_007",
+      "text": "muscle aches",
+      "type": "SYMPTOM",
+      "turn_id": "P-20",
+      "evidence": "muscle aches"
+    },
+    {
+      "id": "N_008",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "turn_id": "P-11",
+      "evidence": "have had a little bit"
+    },
+    {
+      "id": "N_009",
+      "text": "Gastroesophageal Reflux Disease",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-25",
+      "evidence": "have some reflux"
+    },
+    {
+      "id": "N_010",
+      "text": "Urinary Difficulty",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-25",
+      "evidence": "difficulties with urinating"
+    },
+    {
+      "id": "N_011",
+      "text": "Benign Prostatic Hyperplasia",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-25",
+      "evidence": "prostate's a little big"
+    },
+    {
+      "id": "N_012",
+      "text": "Avodart",
+      "type": "TREATMENT",
+      "turn_id": "P-26",
+      "evidence": "take avodart"
+    },
+    {
+      "id": "N_013",
+      "text": "Tums",
+      "type": "TREATMENT",
+      "turn_id": "P-27",
+      "evidence": "take a tums here and there"
+    },
+    {
+      "id": "N_014",
+      "text": "Chest X-ray",
+      "type": "PROCEDURE",
+      "turn_id": "D-37",
+      "evidence": "do a chest X Ray"
+    },
+    {
+      "id": "N_015",
+      "text": "COVID-19 Test",
+      "type": "PROCEDURE",
+      "turn_id": "D-37",
+      "evidence": "covid swab"
+    },
+    {
+      "id": "N_016",
+      "text": "Past Smoking History",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-33",
+      "evidence": "did smoke for three years in my 20s"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_012",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "used for prostate issues"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_013",
+      "target_id": "N_009",
+      "type": "TAKEN_FOR",
+      "evidence": "used for acid reflux"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_016",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "smoking history / shortness of breath"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_016",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "smoking history / chronic cough"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_011",
+      "target_id": "N_010",
+      "type": "CAUSES",
+      "evidence": "prostate size / urination difficulties"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_012",
+      "target_id": "N_008",
+      "type": "CAUSES",
+      "evidence": "medication side effects"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_000",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "feeling really short of breath leading to chest X-ray"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_002",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "fever indicative of COVID-19, leading to test"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_003",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "anosmia indicative of COVID-19, leading to test"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_004",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "loss of taste indicative of COVID-19, leading to test"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_005",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "cough indicative of COVID-19, leading to test"
+    },
+    {
+      "id": "E_011",
+      "source_id": "N_009",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "GERD treated with Tums"
+    },
+    {
+      "id": "E_012",
+      "source_id": "N_010",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "urinary difficulties suggest BPH"
+    },
+    {
+      "id": "E_013",
+      "source_id": "N_011",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "BPH treated with Avodart"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 8991,
+      "completion_tokens": 3086
+    },
+    "stage2": {
+      "prompt_tokens": 2895,
+      "completion_tokens": 4914
+    },
+    "stage3": {
+      "prompt_tokens": 2461,
+      "completion_tokens": 3974
+    }
+  }
+}

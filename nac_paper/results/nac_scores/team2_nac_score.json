@@ -1,0 +1,177 @@
+{
+  "composite_score": 0.893,
+  "component_scores": {
+    "entity_f1": 0.572,
+    "population_completeness": 1.0,
+    "relation_completeness": 1.0,
+    "schema_completeness": 1.0
+  },
+  "node_overlap": {
+    "matched_count": 174,
+    "student_total": 365,
+    "baseline_total": 221,
+    "precision": 0.4767,
+    "recall": 0.7149,
+    "f1": 0.572
+  },
+  "node_jaccard": 0.3502,
+  "edge_jaccard": 0.1204,
+  "type_distribution_similarity": 0.9638,
+  "student_types": {
+    "SYMPTOM": 116,
+    "TREATMENT": 45,
+    "DIAGNOSIS": 20,
+    "PROCEDURE": 20,
+    "LOCATION": 21,
+    "MEDICAL_HISTORY": 145,
+    "LAB_RESULT": 3
+  },
+  "baseline_types": {
+    "SYMPTOM": 73,
+    "LOCATION": 10,
+    "DIAGNOSIS": 17,
+    "MEDICAL_HISTORY": 61,
+    "TREATMENT": 43,
+    "PROCEDURE": 16,
+    "LAB_RESULT": 2
+  },
+  "structural": {
+    "student": {
+      "node_count": 370,
+      "edge_count": 407,
+      "avg_degree": 2.2,
+      "edge_density": 1.1
+    },
+    "baseline": {
+      "node_count": 222,
+      "edge_count": 171,
+      "avg_degree": 1.54,
+      "edge_density": 0.77
+    }
+  },
+  "per_patient_coverage": {
+    "per_patient": {
+      "RES0198": {
+        "recall": 0.75,
+        "matched": 9,
+        "student_count": 39,
+        "baseline_count": 12
+      },
+      "RES0199": {
+        "recall": 1.0,
+        "matched": 18,
+        "student_count": 43,
+        "baseline_count": 18
+      },
+      "RES0200": {
+        "recall": 0.9259,
+        "matched": 25,
+        "student_count": 38,
+        "baseline_count": 27
+      },
+      "RES0201": {
+        "recall": 0.6316,
+        "matched": 12,
+        "student_count": 38,
+        "baseline_count": 19
+      },
+      "RES0202": {
+        "recall": 0.8235,
+        "matched": 14,
+        "student_count": 32,
+        "baseline_count": 17
+      },
+      "RES0203": {
+        "recall": 0.9,
+        "matched": 18,
+        "student_count": 36,
+        "baseline_count": 20
+      },
+      "RES0204": {
+        "recall": 0.65,
+        "matched": 13,
+        "student_count": 34,
+        "baseline_count": 20
+      },
+      "RES0205": {
+        "recall": 0.6842,
+        "matched": 13,
+        "student_count": 31,
+        "baseline_count": 19
+      },
+      "RES0206": {
+        "recall": 0.5556,
+        "matched": 15,
+        "student_count": 32,
+        "baseline_count": 27
+      },
+      "RES0207": {
+        "recall": 0.8,
+        "matched": 8,
+        "student_count": 33,
+        "baseline_count": 10
+      },
+      "RES0208": {
+        "recall": 0.8,
+        "matched": 20,
+        "student_count": 41,
+        "baseline_count": 25
+      },
+      "RES0209": {
+        "recall": 0.9286,
+        "matched": 13,
+        "student_count": 36,
+        "baseline_count": 14
+      },
+      "RES0210": {
+        "recall": 0.5714,
+        "matched": 12,
+        "student_count": 24,
+        "baseline_count": 21
+      },
+      "RES0211": {
+        "recall": 0.5909,
+        "matched": 13,
+        "student_count": 36,
+        "baseline_count": 22
+      },
+      "RES0212": {
+        "recall": 0.7857,
+        "matched": 11,
+        "student_count": 41,
+        "baseline_count": 14
+      },
+      "RES0213": {
+        "recall": 0.4706,
+        "matched": 8,
+        "student_count": 31,
+        "baseline_count": 17
+      },
+      "RES0214": {
+        "recall": 0.6875,
+        "matched": 11,
+        "student_count": 36,
+        "baseline_count": 16
+      },
+      "RES0215": {
+        "recall": 0.9091,
+        "matched": 10,
+        "student_count": 39,
+        "baseline_count": 11
+      },
+      "RES0216": {
+        "recall": 0.8421,
+        "matched": 16,
+        "student_count": 37,
+        "baseline_count": 19
+      },
+      "RES0217": {
+        "recall": 0.8,
+        "matched": 16,
+        "student_count": 27,
+        "baseline_count": 20
+      }
+    },
+    "avg_recall": 0.7553
+  }
+}

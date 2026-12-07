@@ -1,0 +1,19 @@
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lccc}
+\toprule
+Condition & A composite & Entity F1 (95\% CI) & B (95\% CI, clustered) \\
+\midrule
+Team 1 (original) & 0.828 & 0.681 [0.654, 0.737] & 3.301 [3.125, 3.472] \\
+Team 2 (original) & 0.884 & 0.537 [0.518, 0.601] & 3.498 [3.279, 3.695] \\
+Team 3 (original) & 0.873 & 0.560 [0.537, 0.625] & 3.250 [3.099, 3.402] \\
+Team 4 (original) & 0.796 & 0.473 [0.456, 0.547] & 2.810 [2.617, 3.010] \\
+Team 5 (original) & 0.816 & 0.516 [0.486, 0.576] & 3.293 [3.067, 3.499] \\
+Team 6 (original, canon@0.70) & 0.936 & 0.754 [0.726, 0.802] & 2.933 [2.661, 3.193] \\
+LCGT (LangChain default LLM) & 0.840 & 0.361 [0.331, 0.415] & 2.770 [2.599, 2.946] \\
+medspaCy (non-LLM baseline) & 0.807 & 0.229 [0.208, 0.270] & 3.131 [2.952, 3.309] \\
+\bottomrule
+\end{tabular}
+\caption{Main comparison across 8 hackathon and baseline conditions.}
+\label{tab:main}
+\end{table}

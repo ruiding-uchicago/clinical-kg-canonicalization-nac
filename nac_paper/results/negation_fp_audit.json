@@ -1,0 +1,100 @@
+{
+  "total_triggered": 289,
+  "unique_triggered": 255,
+  "by_class": {
+    "tp": 277,
+    "ambig": 11,
+    "fp_compositional_non": 1
+  },
+  "tp_unique_count": 243,
+  "fp_examples_unique": {
+    "fp_compositional_non": [
+      "non-smoker"
+    ],
+    "fp_clinical_qualifier": [],
+    "fp_qualifier": [],
+    "fp_administrative": [],
+    "ambig": [
+      "asthma ruled out",
+      "can't taste of banana",
+      "chest pain (absent)",
+      "doesn't seem to be getting any better",
+      "negative covid test",
+      "no, not that i can think of",
+      "no.",
+      "no. i live with my wife.",
+      "nothing that she's been tested for",
+      "oh no",
+      "um no, no medications"
+    ]
+  },
+  "tp_examples_sample": [
+    "absent alcohol sometimes",
+    "absent allergies",
+    "absent animal farm",
+    "absent antenatal care",
+    "absent antibiotics",
+    "absent anxiety",
+    "absent anxiety attack",
+    "absent arrhythmias",
+    "absent asthma",
+    "absent autoimmune diseases",
+    "absent banana",
+    "absent bank",
+    "absent beers",
+    "absent belly",
+    "absent belly pain",
+    "absent big appetite right",
+    "absent birth control",
+    "absent bites",
+    "absent blood",
+    "absent body",
+    "absent bowel movements",
+    "absent cannabis",
+    "absent changes",
+    "absent checkups",
+    "absent chest area",
+    "absent chest pain",
+    "absent chills",
+    "absent chronic conditions",
+    "absent circle rash",
+    "absent city",
+    "absent cocaine",
+    "absent cold",
+    "absent cold air",
+    "absent color",
+    "absent complications",
+    "absent concerns",
+    "absent constitutional symptoms",
+    "absent contact with",
+    "absent content",
+    "absent cough",
+    "absent country",
+    "absent couple weeks",
+    "absent daughter's birthday",
+    "absent daycare",
+    "absent diarrhea",
+    "absent differential",
+    "absent directions",
+    "absent dizziness",
+    "absent doctor",
+    "absent dog"
+  ],
+  "per_kg_summary": [
+    {
+      "kg": "team6_raw",
+      "n_nodes": 329,
+      "n_triggered": 37
+    },
+    {
+      "kg": "medspacy",
+      "n_nodes": 787,
+      "n_triggered": 181
+    },
+    {
+      "kg": "lcgt",
+      "n_nodes": 364,
+      "n_triggered": 71
+    }
+  ]
+}

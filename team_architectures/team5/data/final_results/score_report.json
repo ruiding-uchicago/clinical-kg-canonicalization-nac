@@ -1,0 +1,193 @@
+{
+  "composite_score": 0.7547,
+  "component_scores": {
+    "entity_f1": 0.373,
+    "population_completeness": 0.7958,
+    "relation_completeness": 0.8499,
+    "schema_completeness": 1.0
+  },
+  "node_overlap": {
+    "matched_count": 89,
+    "student_total": 243,
+    "baseline_total": 221,
+    "precision": 0.3663,
+    "recall": 0.3801,
+    "f1": 0.373
+  },
+  "node_jaccard": 0.1807,
+  "edge_jaccard": 0.0531,
+  "type_distribution_similarity": 0.9891,
+  "student_types": {
+    "SYMPTOM": 73,
+    "MEDICAL_HISTORY": 73,
+    "TREATMENT": 40,
+    "DIAGNOSIS": 14,
+    "PROCEDURE": 13,
+    "LOCATION": 18,
+    "LIFESTYLE": 4,
+    "FAMILY_MEMBER": 1,
+    "HEALTHCARE_PROVIDER": 1,
+    "RECOMMENDATION": 1,
+    "LAB_RESULT": 6,
+    "VACCINATION": 1,
+    "ENVIRONMENTAL": 2,
+    "OCCUPATION": 2,
+    "RISK_FACTOR": 1,
+    "TRIGGER": 3,
+    "BEHAVIOR": 2,
+    "PET": 1,
+    "ACTIVITY": 3,
+    "RELATIONSHIP": 1,
+    "PATIENT_INFORMATION": 2,
+    "EXPOSURE": 2,
+    "ASSESSMENT": 1
+  },
+  "baseline_types": {
+    "SYMPTOM": 73,
+    "LOCATION": 10,
+    "DIAGNOSIS": 17,
+    "MEDICAL_HISTORY": 61,
+    "TREATMENT": 43,
+    "PROCEDURE": 16,
+    "LAB_RESULT": 2
+  },
+  "structural": {
+    "student": {
+      "node_count": 265,
+      "edge_count": 218,
+      "avg_degree": 1.65,
+      "edge_density": 0.823
+    },
+    "baseline": {
+      "node_count": 222,
+      "edge_count": 171,
+      "avg_degree": 1.54,
+      "edge_density": 0.77
+    }
+  },
+  "per_patient_coverage": {
+    "per_patient": {
+      "RES0198": {
+        "recall": 0.5,
+        "matched": 6,
+        "student_count": 16,
+        "baseline_count": 12
+      },
+      "RES0199": {
+        "recall": 0.3889,
+        "matched": 7,
+        "student_count": 29,
+        "baseline_count": 18
+      },
+      "RES0200": {
+        "recall": 0.4815,
+        "matched": 13,
+        "student_count": 34,
+        "baseline_count": 27
+      },
+      "RES0201": {
+        "recall": 0.5263,
+        "matched": 10,
+        "student_count": 20,
+        "baseline_count": 19
+      },
+      "RES0202": {
+        "recall": 0.4118,
+        "matched": 7,
+        "student_count": 19,
+        "baseline_count": 17
+      },
+      "RES0203": {
+        "recall": 0.0,
+        "matched": 0,
+        "student_count": 0,
+        "baseline_count": 20
+      },
+      "RES0204": {
+        "recall": 0.2,
+        "matched": 4,
+        "student_count": 9,
+        "baseline_count": 20
+      },
+      "RES0205": {
+        "recall": 0.4737,
+        "matched": 9,
+        "student_count": 14,
+        "baseline_count": 19
+      },
+      "RES0206": {
+        "recall": 0.0,
+        "matched": 0,
+        "student_count": 0,
+        "baseline_count": 27
+      },
+      "RES0207": {
+        "recall": 0.7,
+        "matched": 7,
+        "student_count": 20,
+        "baseline_count": 10
+      },
+      "RES0208": {
+        "recall": 0.48,
+        "matched": 12,
+        "student_count": 18,
+        "baseline_count": 25
+      },
+      "RES0209": {
+        "recall": 0.5,
+        "matched": 7,
+        "student_count": 20,
+        "baseline_count": 14
+      },
+      "RES0210": {
+        "recall": 0.4286,
+        "matched": 9,
+        "student_count": 22,
+        "baseline_count": 21
+      },
+      "RES0211": {
+        "recall": 0.2273,
+        "matched": 5,
+        "student_count": 15,
+        "baseline_count": 22
+      },
+      "RES0212": {
+        "recall": 0.5,
+        "matched": 7,
+        "student_count": 20,
+        "baseline_count": 14
+      },
+      "RES0213": {
+        "recall": 0.4118,
+        "matched": 7,
+        "student_count": 16,
+        "baseline_count": 17
+      },
+      "RES0214": {
+        "recall": 0.0,
+        "matched": 0,
+        "student_count": 0,
+        "baseline_count": 16
+      },
+      "RES0215": {
+        "recall": 0.4545,
+        "matched": 5,
+        "student_count": 28,
+        "baseline_count": 11
+      },
+      "RES0216": {
+        "recall": 0.3158,
+        "matched": 6,
+        "student_count": 18,
+        "baseline_count": 19
+      },
+      "RES0217": {
+        "recall": 0.3,
+        "matched": 6,
+        "student_count": 19,
+        "baseline_count": 20
+      }
+    },
+    "avg_recall": 0.365
+  }
+}

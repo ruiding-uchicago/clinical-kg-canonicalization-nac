@@ -1,0 +1,124 @@
+{
+  "threshold": 0.85,
+  "n_test_mentions": 2318,
+  "strategies": [
+    {
+      "strategy": "baseline (no abstention)",
+      "accepted": 261,
+      "wrong_among_accepted": 67,
+      "coverage": 0.1126,
+      "wrong_rate_among_accepted": 0.2567,
+      "population_false_rewrite_rate": 0.0289
+    },
+    {
+      "strategy": "margin >= 0.005",
+      "accepted": 257,
+      "wrong_among_accepted": 64,
+      "coverage": 0.1109,
+      "wrong_rate_among_accepted": 0.249,
+      "population_false_rewrite_rate": 0.0276
+    },
+    {
+      "strategy": "margin >= 0.01",
+      "accepted": 256,
+      "wrong_among_accepted": 64,
+      "coverage": 0.1104,
+      "wrong_rate_among_accepted": 0.25,
+      "population_false_rewrite_rate": 0.0276
+    },
+    {
+      "strategy": "margin >= 0.02",
+      "accepted": 250,
+      "wrong_among_accepted": 59,
+      "coverage": 0.1079,
+      "wrong_rate_among_accepted": 0.236,
+      "population_false_rewrite_rate": 0.0255
+    },
+    {
+      "strategy": "margin >= 0.03",
+      "accepted": 242,
+      "wrong_among_accepted": 57,
+      "coverage": 0.1044,
+      "wrong_rate_among_accepted": 0.2355,
+      "population_false_rewrite_rate": 0.0246
+    },
+    {
+      "strategy": "margin >= 0.05",
+      "accepted": 230,
+      "wrong_among_accepted": 52,
+      "coverage": 0.0992,
+      "wrong_rate_among_accepted": 0.2261,
+      "population_false_rewrite_rate": 0.0224
+    },
+    {
+      "strategy": "margin >= 0.08",
+      "accepted": 204,
+      "wrong_among_accepted": 40,
+      "coverage": 0.088,
+      "wrong_rate_among_accepted": 0.1961,
+      "population_false_rewrite_rate": 0.0173
+    },
+    {
+      "strategy": "jaccard >= 0.1",
+      "accepted": 135,
+      "wrong_among_accepted": 39,
+      "coverage": 0.0582,
+      "wrong_rate_among_accepted": 0.2889,
+      "population_false_rewrite_rate": 0.0168
+    },
+    {
+      "strategy": "jaccard >= 0.2",
+      "accepted": 135,
+      "wrong_among_accepted": 39,
+      "coverage": 0.0582,
+      "wrong_rate_among_accepted": 0.2889,
+      "population_false_rewrite_rate": 0.0168
+    },
+    {
+      "strategy": "jaccard >= 0.3",
+      "accepted": 127,
+      "wrong_among_accepted": 38,
+      "coverage": 0.0548,
+      "wrong_rate_among_accepted": 0.2992,
+      "population_false_rewrite_rate": 0.0164
+    },
+    {
+      "strategy": "jaccard >= 0.5",
+      "accepted": 68,
+      "wrong_among_accepted": 18,
+      "coverage": 0.0293,
+      "wrong_rate_among_accepted": 0.2647,
+      "population_false_rewrite_rate": 0.0078
+    },
+    {
+      "strategy": "margin>=0.02 AND jaccard>=0.2",
+      "accepted": 131,
+      "wrong_among_accepted": 37,
+      "coverage": 0.0565,
+      "wrong_rate_among_accepted": 0.2824,
+      "population_false_rewrite_rate": 0.016
+    },
+    {
+      "strategy": "margin>=0.03 AND jaccard>=0.3",
+      "accepted": 119,
+      "wrong_among_accepted": 35,
+      "coverage": 0.0513,
+      "wrong_rate_among_accepted": 0.2941,
+      "population_false_rewrite_rate": 0.0151
+    },
+    {
+      "strategy": "margin>=0.05 AND jaccard>=0.3",
+      "accepted": 111,
+      "wrong_among_accepted": 32,
+      "coverage": 0.0479,
+      "wrong_rate_among_accepted": 0.2883,
+      "population_false_rewrite_rate": 0.0138
+    }
+  ],
+  "notes": [
+    "All strategies evaluated at fixed tau=0.85 on BC5CDR-test (n=2318), in-type cosine.",
+    "wrong_rate_among_accepted = (#wrong rewrites) / (#accepted rewrites).",
+    "population_false_rewrite_rate = (#wrong rewrites) / (#all test mentions).",
+    "Compare against \u00a73.1 headline: baseline = 25.7% wrong-among-accepted / 2.9% population."
+  ]
+}

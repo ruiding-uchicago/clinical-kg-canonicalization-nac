@@ -1,0 +1,78 @@
+{
+  "non_audit": {
+    "n_total_non_hits": 2,
+    "compositional": 0,
+    "negation_pseudo_compositional": 2,
+    "ambiguous": 0,
+    "examples": [
+      {
+        "kg": "team4",
+        "text": "non-smoker",
+        "id": "E_0216",
+        "class": "negation_pseudo_compositional"
+      },
+      {
+        "kg": "team6_raw",
+        "text": "non-smoker",
+        "id": "E_0032",
+        "class": "negation_pseudo_compositional"
+      }
+    ]
+  },
+  "sign_tests": {
+    "canon@0.70 vs orig": {
+      "deltas": [
+        -0.07767857142857171,
+        -0.20133928571428594,
+        -0.1418154761904762,
+        -0.3031250000000001,
+        -0.11502976190476177
+      ],
+      "n_neg": 5,
+      "n_pos": 0,
+      "one_sided_p": 0.03125,
+      "two_sided_p": 0.0625
+    },
+    "canon@0.85 vs orig": {
+      "deltas": [
+        -0.03675595238095264,
+        -0.012351190476190599,
+        -0.016517857142857473,
+        0.08988095238095228,
+        0.025000000000000355
+      ],
+      "n_neg": 3,
+      "n_pos": 2,
+      "one_sided_p": 0.5,
+      "two_sided_p": 1.0
+    },
+    "NAC@0.70+pol vs canon@0.70 (recovery)": {
+      "deltas": [
+        0.00267857142857153,
+        0.09330357142857171,
+        0.051636904761904745,
+        0.02604166666666652,
+        0.05208333333333348
+      ],
+      "n_neg": 0,
+      "n_pos": 5,
+      "one_sided_p": 0.03125,
+      "two_sided_p": 0.0625
+    }
+  },
+  "mixed_effects_light": {
+    "n_obs": 700,
+    "naive_iid_mean": -0.16779761904761906,
+    "naive_iid_ci": [
+      -0.21392779172696036,
+      -0.12166744636827775
+    ],
+    "cluster_by_patient": {
+      "mean": -0.16779761904761906,
+      "ci": [
+        -0.24205357142857142,
+        -0.10544642857142857
+      ]
+    }
+  }
+}

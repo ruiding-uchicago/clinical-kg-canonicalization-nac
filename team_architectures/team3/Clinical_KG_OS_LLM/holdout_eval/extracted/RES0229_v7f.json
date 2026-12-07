@@ -1,0 +1,371 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "fainting",
+      "type": "SYMPTOM",
+      "evidence": "almost passed out at work",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "shaking",
+      "type": "SYMPTOM",
+      "evidence": "coworker said I had a little shaking",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "sweating",
+      "type": "SYMPTOM",
+      "evidence": "felt sweaty",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_004",
+      "text": "lightheadedness",
+      "type": "SYMPTOM",
+      "evidence": "felt lightheaded",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_005",
+      "text": "blurred vision",
+      "type": "SYMPTOM",
+      "evidence": "vision got kind of gray",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_006",
+      "text": "jerking",
+      "type": "SYMPTOM",
+      "evidence": "arms jerked a couple of times",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_007",
+      "text": "rapid heart rate",
+      "type": "SYMPTOM",
+      "evidence": "heart was beating fast after",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_008",
+      "text": "seizure",
+      "type": "DIAGNOSIS",
+      "evidence": "worry it was a seizure",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_009",
+      "text": "near-syncope",
+      "type": "DIAGNOSIS",
+      "evidence": "near-syncope from low blood sugar",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_010",
+      "text": "ECG",
+      "type": "PROCEDURE",
+      "evidence": "do an ECG",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_011",
+      "text": "arms",
+      "type": "LOCATION",
+      "evidence": "arms jerked a couple of times",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_012",
+      "text": "hunger shakiness",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "get shaky if I skip meals",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_013",
+      "text": "coffee intake",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "only had coffee",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_014",
+      "text": "alcohol use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "had one drink last night",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_015",
+      "text": "heart rhythm problem",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "uncle had a heart rhythm issue",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_016",
+      "text": "hydration",
+      "type": "TREATMENT",
+      "evidence": "hydrate",
+      "turn_id": "D-20"
+    },
+    {
+      "id": "N_017",
+      "text": "absent tongue bite",
+      "type": "SYMPTOM",
+      "evidence": "absent tongue bite",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_018",
+      "text": "absent bladder control",
+      "type": "SYMPTOM",
+      "evidence": "no bladder issue",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_019",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "chest pain is absent",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_020",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "no headache",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_021",
+      "text": "absent weakness",
+      "type": "SYMPTOM",
+      "evidence": "no weakness",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_022",
+      "text": "absent numbness",
+      "type": "SYMPTOM",
+      "evidence": "no numbness",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_023",
+      "text": "no diabetes history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No diabetes",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_024",
+      "text": "no seizure history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_025",
+      "text": "no drug use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No drugs",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_026",
+      "text": "regular meals",
+      "type": "TREATMENT",
+      "evidence": "Eat regular meals",
+      "turn_id": "D-20"
+    },
+    {
+      "id": "N_027",
+      "text": "family history heart rhythm issue",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "My uncle had a heart rhythm issue",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_028",
+      "text": "alcohol 1 drink",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I had one drink last night",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_029",
+      "text": "coffee",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "only had coffee",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_030",
+      "text": "hypoglycemia",
+      "type": "DIAGNOSIS",
+      "evidence": "near-syncope from low blood sugar",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_031",
+      "text": "dehydration",
+      "type": "DIAGNOSIS",
+      "evidence": "near-syncope from... dehydration",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_032",
+      "text": "gray vision",
+      "type": "SYMPTOM",
+      "evidence": "vision got kind of gray",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_033",
+      "text": "palpitations",
+      "type": "SYMPTOM",
+      "evidence": "screening for a rhythm problem",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_034",
+      "text": "blood glucose",
+      "type": "PROCEDURE",
+      "evidence": "check your blood glucose",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_035",
+      "text": "electrolytes",
+      "type": "PROCEDURE",
+      "evidence": "check your... electrolytes",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_036",
+      "text": "floor",
+      "type": "LOCATION",
+      "evidence": "sitting on the floor",
+      "turn_id": "P-4"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "almost passed out; shaking",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "shaking indicated seizure",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "felt sweaty",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "lightheaded",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "vision gray",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "arms jerked",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "fast heart after",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_011",
+      "type": "LOCATED_AT",
+      "evidence": "jerk arms",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_009",
+      "type": "TAKEN_FOR",
+      "evidence": "focus on hydration",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_009",
+      "type": "TAKEN_FOR",
+      "evidence": "eat regular meals",
+      "turn_id": "D-20"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_009",
+      "type": "CAUSES",
+      "evidence": "missed meal near-syncope",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "jerking can happen fainting",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_015",
+      "target_id": "N_009",
+      "type": "CAUSES",
+      "evidence": "family heart rhythm issue",
+      "turn_id": "D-14"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 26,
+    "pass2_nodes": 10,
+    "edges_raw": 13,
+    "final_nodes": 36,
+    "final_edges": 13
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 2466,
+      "completion_tokens": 7060
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 1817,
+      "completion_tokens": 10885
+    },
+    "pass3_relations": {
+      "prompt_tokens": 1643,
+      "completion_tokens": 7394
+    }
+  }
+}

@@ -1,0 +1,294 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-2",
+      "evidence": "cough for the past two weeks"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "clear mucus",
+      "turn_id": "P-6",
+      "evidence": "whitish clear kind of mucus"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "absent difficulty breathing",
+      "turn_id": "P-11",
+      "evidence": "No... difficulty breathing"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-12",
+      "evidence": "Uhm, no"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "throat",
+      "turn_id": "P-13",
+      "evidence": "did initially for the first two or three days"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "runny nose",
+      "turn_id": "P-14",
+      "evidence": "did initially"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "chest pain",
+      "turn_id": "P-15",
+      "evidence": "chest hurts a little bit"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "chest soreness",
+      "turn_id": "P-15",
+      "evidence": "feels kind of sore"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent nausea",
+      "turn_id": "P-19",
+      "evidence": "No... nausea or vomiting"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent vomiting",
+      "turn_id": "P-19",
+      "evidence": "No... nausea or vomiting"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent abdominal pain",
+      "turn_id": "P-20",
+      "evidence": "Uhm, no"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "past viral infections",
+      "turn_id": "P-3",
+      "evidence": "get a cold once a year"
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "hospital worker",
+      "turn_id": "P-17",
+      "evidence": "I work at the hospital"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "reflux",
+      "turn_id": "P-22",
+      "evidence": "I've got acid reflux"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "anxiety",
+      "turn_id": "P-22",
+      "evidence": "I also have anxiety"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "past anxiety medications",
+      "turn_id": "P-24",
+      "evidence": "used to take something for anxiety"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "hay fever",
+      "turn_id": "P-27",
+      "evidence": "Just hay fever"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent family history respiratory/heart problems",
+      "turn_id": "P-28",
+      "evidence": "No"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-31",
+      "evidence": "Uh I don’t, no"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-32",
+      "evidence": "Um occasionally. On Christmas"
+    },
+    {
+      "id": "N_021",
+      "type": "MEDICAL_HISTORY",
+      "text": "clerk",
+      "turn_id": "P-34",
+      "evidence": "I’m a clerk at the hospital"
+    },
+    {
+      "id": "N_022",
+      "type": "MEDICAL_HISTORY",
+      "text": "hospital worker",
+      "turn_id": "P-34",
+      "evidence": "I’m a clerk at the hospital"
+    },
+    {
+      "id": "N_023",
+      "type": "LAB_RESULT",
+      "text": "negative covid test",
+      "turn_id": "P-35",
+      "evidence": "I don't have it"
+    },
+    {
+      "id": "N_024",
+      "type": "DIAGNOSIS",
+      "text": "covid-19",
+      "turn_id": "P-35",
+      "evidence": "I don't have it"
+    },
+    {
+      "id": "N_025",
+      "type": "DIAGNOSIS",
+      "text": "viral illness",
+      "turn_id": "P-14",
+      "evidence": "all those flu symptoms"
+    },
+    {
+      "id": "N_026",
+      "type": "PROCEDURE",
+      "text": "physical exam",
+      "turn_id": "D-37",
+      "evidence": "I'll do a quick physical exam"
+    },
+    {
+      "id": "N_027",
+      "type": "PROCEDURE",
+      "text": "chest auscultation",
+      "turn_id": "D-37",
+      "evidence": "listen to your heart and lungs"
+    },
+    {
+      "id": "N_028",
+      "type": "PROCEDURE",
+      "text": "heart auscultation",
+      "turn_id": "D-37",
+      "evidence": "listen to your heart and lungs"
+    },
+    {
+      "id": "N_029",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "P-35",
+      "evidence": "I have had the covid test"
+    },
+    {
+      "id": "N_030",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "P-15",
+      "evidence": "chest hurts a little bit"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "TREATMENT",
+      "text": "medication for cough",
+      "turn_id": "P-35"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "A2_N_001",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_030",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_030",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_025",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_025",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_006",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_008",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_024",
+      "type": "RULES_OUT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 30,
+    "agent2_added": 1
+  },
+  "_usage": {
+    "prompt_tokens": 19643,
+    "completion_tokens": 10811
+  }
+}

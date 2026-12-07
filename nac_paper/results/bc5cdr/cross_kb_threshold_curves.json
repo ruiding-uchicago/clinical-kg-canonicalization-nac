@@ -1,0 +1,364 @@
+{
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "test_n": 2318,
+  "kbs": {
+    "BC5CDR-train": {
+      "size": 1316,
+      "by_type": {
+        "Chemical": 663,
+        "Disease": 653
+      },
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.7666091458153581,
+          "accuracy": 0.1530669667979741,
+          "wrong_rate": 0.846933033202026,
+          "effective": 0.11734253666954271,
+          "n_rewrites": 1777,
+          "n_correct": 272
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.688955996548749,
+          "accuracy": 0.1696931747025673,
+          "wrong_rate": 0.8303068252974327,
+          "effective": 0.11691113028472822,
+          "n_rewrites": 1597,
+          "n_correct": 271
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.44348576358930114,
+          "accuracy": 0.2490272373540856,
+          "wrong_rate": 0.7509727626459144,
+          "effective": 0.11044003451251079,
+          "n_rewrites": 1028,
+          "n_correct": 256
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.30327868852459017,
+          "accuracy": 0.3314366998577525,
+          "wrong_rate": 0.6685633001422475,
+          "effective": 0.10051768766177739,
+          "n_rewrites": 703,
+          "n_correct": 233
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.19370146678170838,
+          "accuracy": 0.41870824053452116,
+          "wrong_rate": 0.5812917594654788,
+          "effective": 0.0811044003451251,
+          "n_rewrites": 449,
+          "n_correct": 188
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.11345987920621226,
+          "accuracy": 0.5133079847908745,
+          "wrong_rate": 0.48669201520912553,
+          "effective": 0.05823986194995686,
+          "n_rewrites": 263,
+          "n_correct": 135
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.05176876617773943,
+          "accuracy": 0.6333333333333333,
+          "wrong_rate": 0.3666666666666667,
+          "effective": 0.03278688524590164,
+          "n_rewrites": 120,
+          "n_correct": 76
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.014236410698878344,
+          "accuracy": 0.5757575757575758,
+          "wrong_rate": 0.4242424242424242,
+          "effective": 0.00819672131147541,
+          "n_rewrites": 33,
+          "n_correct": 19
+        }
+      ]
+    },
+    "NCBI-Disease": {
+      "size": 907,
+      "by_type": {
+        "DiseaseClass": 248,
+        "SpecificDisease": 464,
+        "CompositeMention": 44,
+        "Modifier": 151
+      },
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.9270923209663503,
+          "accuracy": 0.03862261516984644,
+          "wrong_rate": 0.9613773848301536,
+          "effective": 0.035806729939603106,
+          "n_rewrites": 2149,
+          "n_correct": 83
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.5901639344262295,
+          "accuracy": 0.06067251461988304,
+          "wrong_rate": 0.939327485380117,
+          "effective": 0.035806729939603106,
+          "n_rewrites": 1368,
+          "n_correct": 83
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.2886108714408973,
+          "accuracy": 0.10762331838565023,
+          "wrong_rate": 0.8923766816143498,
+          "effective": 0.031061259706643658,
+          "n_rewrites": 669,
+          "n_correct": 72
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.1798964624676445,
+          "accuracy": 0.1486810551558753,
+          "wrong_rate": 0.8513189448441247,
+          "effective": 0.026747195858498704,
+          "n_rewrites": 417,
+          "n_correct": 62
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.09275237273511648,
+          "accuracy": 0.22790697674418606,
+          "wrong_rate": 0.772093023255814,
+          "effective": 0.02113891285591027,
+          "n_rewrites": 215,
+          "n_correct": 49
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.039257981018119066,
+          "accuracy": 0.26373626373626374,
+          "wrong_rate": 0.7362637362637363,
+          "effective": 0.010353753235547885,
+          "n_rewrites": 91,
+          "n_correct": 24
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.017687661777394306,
+          "accuracy": 0.3170731707317073,
+          "wrong_rate": 0.6829268292682926,
+          "effective": 0.0056082830025884385,
+          "n_rewrites": 41,
+          "n_correct": 13
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.0030198446937014668,
+          "accuracy": 0.14285714285714285,
+          "wrong_rate": 0.8571428571428572,
+          "effective": 0.0004314063848144953,
+          "n_rewrites": 7,
+          "n_correct": 1
+        }
+      ]
+    },
+    "MedMentions": {
+      "size": 25419,
+      "by_type": {
+        "T103": 5440,
+        "T038": 5172,
+        "T033": 2433,
+        "T062": 424,
+        "T098": 213,
+        "T092": 257,
+        "T017": 2870,
+        "T007": 375,
+        "T037": 254,
+        "T031": 106,
+        "T082": 1249,
+        "T074": 329,
+        "T058": 3245,
+        "T170": 888,
+        "T097": 240,
+        "T204": 1209,
+        "T168": 154,
+        "T201": 203,
+        "T091": 176,
+        "T005": 129,
+        "T022": 53
+      },
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.7075064710957722,
+          "accuracy": 0.13841463414634148,
+          "wrong_rate": 0.8615853658536585,
+          "effective": 0.09792924935289042,
+          "n_rewrites": 1640,
+          "n_correct": 227
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.6971527178602244,
+          "accuracy": 0.14047029702970298,
+          "wrong_rate": 0.8595297029702971,
+          "effective": 0.09792924935289042,
+          "n_rewrites": 1616,
+          "n_correct": 227
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.5405522001725626,
+          "accuracy": 0.17956903431763768,
+          "wrong_rate": 0.8204309656823623,
+          "effective": 0.09706643658326143,
+          "n_rewrites": 1253,
+          "n_correct": 225
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.4055220017256255,
+          "accuracy": 0.22234042553191488,
+          "wrong_rate": 0.7776595744680851,
+          "effective": 0.09016393442622951,
+          "n_rewrites": 940,
+          "n_correct": 209
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.2825711820534944,
+          "accuracy": 0.28091603053435116,
+          "wrong_rate": 0.7190839694656488,
+          "effective": 0.07937877480586712,
+          "n_rewrites": 655,
+          "n_correct": 184
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.15271786022433131,
+          "accuracy": 0.3954802259887006,
+          "wrong_rate": 0.6045197740112994,
+          "effective": 0.060396893874029335,
+          "n_rewrites": 354,
+          "n_correct": 140
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.0729076790336497,
+          "accuracy": 0.5562130177514792,
+          "wrong_rate": 0.44378698224852076,
+          "effective": 0.04055220017256255,
+          "n_rewrites": 169,
+          "n_correct": 94
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.020276100086281276,
+          "accuracy": 0.46808510638297873,
+          "wrong_rate": 0.5319148936170213,
+          "effective": 0.009490940465918895,
+          "n_rewrites": 47,
+          "n_correct": 22
+        }
+      ]
+    },
+    "BC5CDR+NCBI": {
+      "size": 2218,
+      "by_type": {
+        "Chemical": 662,
+        "Disease": 652,
+        "DiseaseClass": 248,
+        "SpecificDisease": 463,
+        "CompositeMention": 43,
+        "Modifier": 150
+      },
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.7502157031924073,
+          "accuracy": 0.1541115583668775,
+          "wrong_rate": 0.8458884416331225,
+          "effective": 0.11561691113028473,
+          "n_rewrites": 1739,
+          "n_correct": 268
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.6906816220880069,
+          "accuracy": 0.16739537788881947,
+          "wrong_rate": 0.8326046221111805,
+          "effective": 0.11561691113028473,
+          "n_rewrites": 1601,
+          "n_correct": 268
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.4624676445211389,
+          "accuracy": 0.23787313432835822,
+          "wrong_rate": 0.7621268656716418,
+          "effective": 0.1100086281276963,
+          "n_rewrites": 1072,
+          "n_correct": 255
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.33347713546160485,
+          "accuracy": 0.3078913324708926,
+          "wrong_rate": 0.6921086675291074,
+          "effective": 0.10267471958584987,
+          "n_rewrites": 773,
+          "n_correct": 238
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.21527178602243313,
+          "accuracy": 0.3907815631262525,
+          "wrong_rate": 0.6092184368737474,
+          "effective": 0.08412424503882658,
+          "n_rewrites": 499,
+          "n_correct": 195
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.12338222605694564,
+          "accuracy": 0.486013986013986,
+          "wrong_rate": 0.513986013986014,
+          "effective": 0.05996548748921484,
+          "n_rewrites": 286,
+          "n_correct": 139
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.05823986194995686,
+          "accuracy": 0.6,
+          "wrong_rate": 0.4,
+          "effective": 0.034943917169974116,
+          "n_rewrites": 135,
+          "n_correct": 81
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.014667817083692839,
+          "accuracy": 0.5588235294117647,
+          "wrong_rate": 0.4411764705882353,
+          "effective": 0.00819672131147541,
+          "n_rewrites": 34,
+          "n_correct": 19
+        }
+      ]
+    }
+  }
+}

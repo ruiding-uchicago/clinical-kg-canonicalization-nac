@@ -1,0 +1,229 @@
+{
+  "n_teams": 5,
+  "n_pairs_total": 700,
+  "per_team": {
+    "team1": {
+      "n_pairs": 140,
+      "mean_single": 3.264136904761905,
+      "mean_dual": 3.204017857142857,
+      "mean_delta": -0.06011904761904763
+    },
+    "team2": {
+      "n_pairs": 140,
+      "mean_single": 3.485267857142857,
+      "mean_dual": 3.4107142857142856,
+      "mean_delta": -0.07455357142857143
+    },
+    "team3": {
+      "n_pairs": 140,
+      "mean_single": 3.2339285714285713,
+      "mean_dual": 3.219642857142857,
+      "mean_delta": -0.014285714285714284
+    },
+    "team4": {
+      "n_pairs": 140,
+      "mean_single": 2.9001488095238095,
+      "mean_dual": 2.708482142857143,
+      "mean_delta": -0.19166666666666665
+    },
+    "team5": {
+      "n_pairs": 140,
+      "mean_single": 3.317857142857143,
+      "mean_dual": 3.2139880952380953,
+      "mean_delta": -0.10386904761904762
+    }
+  },
+  "headline": {
+    "mean_team_delta_b": -0.08889880952380952,
+    "ci95_team_clustered_bootstrap": [
+      -0.15687500000000001,
+      -0.026250000000000002
+    ],
+    "n_bootstrap": 10000,
+    "seed": 42
+  },
+  "paired_t": {
+    "n": 700,
+    "mean_delta_b": -0.08889880952380952,
+    "t_stat": -4.202506467434262
+  },
+  "sign_test": {
+    "n_dual_better": 281,
+    "n_single_better": 356,
+    "n_tied": 63,
+    "p_two_sided_normal_approx": 0.002962444730269409
+  },
+  "per_qtype": {
+    "risk_factors": {
+      "n": 100,
+      "mean_delta_b": -0.06916666666666667,
+      "ci95": [
+        -0.1875,
+        0.04270833333333333
+      ],
+      "n_dual_better": 41,
+      "n_single_better": 54,
+      "n_tied": 5
+    },
+    "ruled_out": {
+      "n": 100,
+      "mean_delta_b": -0.14104166666666665,
+      "ci95": [
+        -0.24875,
+        -0.03625
+      ],
+      "n_dual_better": 35,
+      "n_single_better": 56,
+      "n_tied": 9
+    },
+    "clinical_plan": {
+      "n": 100,
+      "mean_delta_b": -0.07020833333333333,
+      "ci95": [
+        -0.15791666666666665,
+        0.00916666666666667
+      ],
+      "n_dual_better": 42,
+      "n_single_better": 46,
+      "n_tied": 12
+    },
+    "symptom_recall": {
+      "n": 100,
+      "mean_delta_b": -0.164375,
+      "ci95": [
+        -0.2783333333333333,
+        -0.05208333333333333
+      ],
+      "n_dual_better": 31,
+      "n_single_better": 57,
+      "n_tied": 12
+    },
+    "temporal_progression": {
+      "n": 100,
+      "mean_delta_b": 0.00020833333333333037,
+      "ci95": [
+        -0.10270833333333335,
+        0.09791666666666667
+      ],
+      "n_dual_better": 49,
+      "n_single_better": 44,
+      "n_tied": 7
+    },
+    "diagnostic_reasoning": {
+      "n": 100,
+      "mean_delta_b": -0.02270833333333334,
+      "ci95": [
+        -0.13541666666666669,
+        0.09104166666666667
+      ],
+      "n_dual_better": 44,
+      "n_single_better": 47,
+      "n_tied": 9
+    },
+    "treatment_inventory": {
+      "n": 100,
+      "mean_delta_b": -0.155,
+      "ci95": [
+        -0.284375,
+        -0.027500000000000004
+      ],
+      "n_dual_better": 39,
+      "n_single_better": 52,
+      "n_tied": 9
+    }
+  },
+  "top_5_dual_helps": [
+    {
+      "team": "team3",
+      "res_id": "RES0206",
+      "qid": "Q5",
+      "qtype": "risk_factors",
+      "b_single": 2.3125,
+      "b_dual": 4.0,
+      "delta": 1.6875
+    },
+    {
+      "team": "team3",
+      "res_id": "RES0208",
+      "qid": "Q1",
+      "qtype": "symptom_recall",
+      "b_single": 2.9375,
+      "b_dual": 4.4375,
+      "delta": 1.5
+    },
+    {
+      "team": "team3",
+      "res_id": "RES0211",
+      "qid": "Q5",
+      "qtype": "risk_factors",
+      "b_single": 2.25,
+      "b_dual": 3.625,
+      "delta": 1.375
+    },
+    {
+      "team": "team4",
+      "res_id": "RES0212",
+      "qid": "Q5",
+      "qtype": "risk_factors",
+      "b_single": 2.75,
+      "b_dual": 4.125,
+      "delta": 1.375
+    },
+    {
+      "team": "team1",
+      "res_id": "RES0217",
+      "qid": "Q1",
+      "qtype": "symptom_recall",
+      "b_single": 1.9375,
+      "b_dual": 3.25,
+      "delta": 1.3125
+    }
+  ],
+  "bottom_5_dual_hurts": [
+    {
+      "team": "team2",
+      "res_id": "RES0216",
+      "qid": "Q4",
+      "qtype": "ruled_out",
+      "b_single": 2.9375,
+      "b_dual": 1.0,
+      "delta": -1.9375
+    },
+    {
+      "team": "team3",
+      "res_id": "RES0209",
+      "qid": "Q2",
+      "qtype": "treatment_inventory",
+      "b_single": 3.1875,
+      "b_dual": 1.0,
+      "delta": -2.1875
+    },
+    {
+      "team": "team4",
+      "res_id": "RES0199",
+      "qid": "Q4",
+      "qtype": "ruled_out",
+      "b_single": 3.1875,
+      "b_dual": 1.0,
+      "delta": -2.1875
+    },
+    {
+      "team": "team4",
+      "res_id": "RES0202",
+      "qid": "Q3",
+      "qtype": "diagnostic_reasoning",
+      "b_single": 4.1875,
+      "b_dual": 2.0,
+      "delta": -2.1875
+    },
+    {
+      "team": "team4",
+      "res_id": "RES0208",
+      "qid": "Q4",
+      "qtype": "ruled_out",
+      "b_single": 3.4375,
+      "b_dual": 1.0,
+      "delta": -2.4375
+    }
+  ]
+}

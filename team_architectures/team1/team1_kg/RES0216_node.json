@@ -1,0 +1,314 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "chest tightness",
+      "turn_id": "P-1",
+      "evidence": "feels a bit tight in my chest area"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-1",
+      "evidence": "harder to breathe"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-7",
+      "evidence": "harder to get a whole breath"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-16",
+      "evidence": "trouble breathing before"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "hoarseness",
+      "turn_id": "P-11",
+      "evidence": "I feel a little more hoarse"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "phlegm",
+      "turn_id": "P-11",
+      "evidence": "maybe some more phlegm"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "headache",
+      "turn_id": "P-27",
+      "evidence": "if I have a headache or something"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-12",
+      "evidence": "No, can't say that, no"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent chills/night sweats",
+      "turn_id": "P-13",
+      "evidence": "No"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent chills/night sweats",
+      "turn_id": "P-14",
+      "evidence": "No"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent weight loss",
+      "turn_id": "P-15",
+      "evidence": "Nope"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-5",
+      "evidence": "No, there's not there's not pain"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "absent sweating",
+      "turn_id": "P-6",
+      "evidence": "no I can't say that I did"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "absent anxiety",
+      "turn_id": "P-6",
+      "evidence": "no I can't say that I did"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "asthma",
+      "turn_id": "P-16",
+      "evidence": "I have asthma um so I've had some trouble breathing before"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "hypertension",
+      "turn_id": "P-24",
+      "evidence": "I have uh high blood pressure"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "financial advisor",
+      "turn_id": "P-21",
+      "evidence": "I'm a financial advisor, I'm like semi retired"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-30",
+      "evidence": "No, never"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-31",
+      "evidence": "I I have um you know a few beers on the weekend"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "hay fever",
+      "turn_id": "P-32",
+      "evidence": "I I like I, it's really been uh many years since I've noticed that"
+    },
+    {
+      "id": "N_021",
+      "type": "TREATMENT",
+      "text": "maintenance inhaler",
+      "turn_id": "P-17",
+      "evidence": "the one that um I take every day"
+    },
+    {
+      "id": "N_022",
+      "type": "TREATMENT",
+      "text": "ramipril",
+      "turn_id": "P-26",
+      "evidence": "I take um Ramipril"
+    },
+    {
+      "id": "N_023",
+      "type": "TREATMENT",
+      "text": "salbutamol",
+      "turn_id": "P-25",
+      "evidence": "I take the, uh, salbutamol"
+    },
+    {
+      "id": "N_024",
+      "type": "TREATMENT",
+      "text": "tylenol",
+      "turn_id": "P-27",
+      "evidence": "sometimes a Tylenol if you know, if I have a headache or something"
+    },
+    {
+      "id": "N_025",
+      "type": "TREATMENT",
+      "text": "rescue puffers",
+      "turn_id": "D-35",
+      "evidence": "try having those rescue puffers available"
+    },
+    {
+      "id": "N_026",
+      "type": "DIAGNOSIS",
+      "text": "asthma exacerbation",
+      "turn_id": "D-35",
+      "evidence": "might be your asthma reoccurring in some capacity"
+    },
+    {
+      "id": "N_027",
+      "type": "DIAGNOSIS",
+      "text": "cardiac ischemia",
+      "turn_id": "D-36",
+      "evidence": "cardiac ischemic pictures kind of lower on the differential"
+    },
+    {
+      "id": "N_028",
+      "type": "PROCEDURE",
+      "text": "physical exam",
+      "turn_id": "D-35",
+      "evidence": "do a quick physical exam"
+    },
+    {
+      "id": "N_029",
+      "type": "PROCEDURE",
+      "text": "lung auscultation",
+      "turn_id": "D-35",
+      "evidence": "take a listen to your lungs"
+    },
+    {
+      "id": "N_030",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "P-1",
+      "evidence": "chest area"
+    },
+    {
+      "id": "N_031",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "D-36",
+      "evidence": "chest tightness"
+    },
+    {
+      "id": "N_032",
+      "type": "LOCATION",
+      "text": "lungs",
+      "turn_id": "P-29",
+      "evidence": "nothing major, just the asthma"
+    },
+    {
+      "id": "N_033",
+      "type": "LOCATION",
+      "text": "lungs",
+      "turn_id": "D-35",
+      "evidence": "take a listen to your lungs"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_015",
+      "target_id": "N_026",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_026",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_016",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_007",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_030",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_032",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_031",
+      "type": "LOCATED_AT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 33,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 21689,
+    "completion_tokens": 13214
+  }
+}

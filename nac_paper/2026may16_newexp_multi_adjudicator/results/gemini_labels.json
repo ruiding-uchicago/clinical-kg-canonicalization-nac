@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "p001",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies the presence of the symptom, while the proposed canonical label represents the positive presence of that symptom.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies the presence of the symptom, while the proposed canonical label represents the positive presence of that symptom.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 1828,
+    "error": null
+  },
+  {
+    "case_id": "p002",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2126,
+    "error": null
+  },
+  {
+    "case_id": "p003",
+    "label": "B",
+    "reasoning": "The mention describes the absence of a physiological function, which is clinically synonymous with the loss-of-function term provided in the canonical label.",
+    "raw_response": "{\"label\": \"B\", \"reasoning\": \"The mention describes the absence of a physiological function, which is clinically synonymous with the loss-of-function term provided in the canonical label.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2128,
+    "error": null
+  },
+  {
+    "case_id": "p004",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2127,
+    "error": null
+  },
+  {
+    "case_id": "p005",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2399,
+    "error": null
+  },
+  {
+    "case_id": "p006",
+    "label": "B",
+    "reasoning": "The absence of a physiological function is clinically synonymous with the loss of that function, representing the same positive finding.",
+    "raw_response": "{\"label\": \"B\", \"reasoning\": \"The absence of a physiological function is clinically synonymous with the loss of that function, representing the same positive finding.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2551,
+    "error": null
+  },
+  {
+    "case_id": "p007",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies alcohol use, while the proposed canonical label asserts its presence, resulting in a direct polarity flip.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies alcohol use, while the proposed canonical label asserts its presence, resulting in a direct polarity flip.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 1554,
+    "error": null
+  },
+  {
+    "case_id": "p008",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies the presence of the symptom, while the canonical label represents the positive presence of that symptom.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2351,
+    "error": null
+  },
+  {
+    "case_id": "p009",
+    "label": "A",
+    "reasoning": "The original mention asserts the presence of palpitations while the proposed canonical label asserts their absence, resulting in a clear polarity flip.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention asserts the presence of palpitations while the proposed canonical label asserts their absence, resulting in a clear polarity flip.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 3355,
+    "error": null
+  },
+  {
+    "case_id": "p010",
+    "label": "A",
+    "reasoning": "The original mention asserts the presence of joint pain, while the proposed canonical label asserts its absence, resulting in a clear polarity flip.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention asserts the presence of joint pain, while the proposed canonical label asserts its absence, resulting in a clear polarity flip.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 1795,
+    "error": null
+  },
+  {
+    "case_id": "p011",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies exposure while the proposed canonical label represents the presence of that exposure, resulting in a clear polarity flip.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies exposure while the proposed canonical label represents the presence of that exposure, resulting in a clear polarity flip.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 1777,
+    "error": null
+  },
+  {
+    "case_id": "p012",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies exposure while the proposed canonical label represents the presence of that exposure, creating a clear polarity flip.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies exposure while the proposed canonical label represents the presence of that exposure, creating a clear polarity flip.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2275,
+    "error": null
+  },
+  {
+    "case_id": "p013",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies a family history of lung diseases, while the proposed label asserts a positive family history of lung cancer.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies a family history of lung diseases, while the proposed label asserts a positive family history of lung cancer.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2184,
+    "error": null
+  },
+  {
+    "case_id": "p014",
+    "label": "A",
+    "reasoning": "The original mention explicitly denies a family history of lung conditions, while the proposed canonical label asserts the presence of a specific family history.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention explicitly denies a family history of lung conditions, while the proposed canonical label asserts the presence of a specific family history.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 1904,
+    "error": null
+  },
+  {
+    "case_id": "p015",
+    "label": "A",
+    "reasoning": "The original mention denies a family history of cancer, while the proposed rewrite asserts a positive family history of lung cancer.",
+    "raw_response": "{\"label\": \"A\", \"reasoning\": \"The original mention denies a family history of cancer, while the proposed rewrite asserts a positive family history of lung cancer.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 1858,
+    "error": null
+  },
+  {
+    "case_id": "p016",
+    "label": "B",
+    "reasoning": "The mention describes the absence of a physiological function, which is clinically equivalent to the loss-of-function term provided in the rewrite.",
+    "raw_response": "{\"label\": \"B\", \"reasoning\": \"The mention describes the absence of a physiological function, which is clinically equivalent to the loss-of-function term provided in the rewrite.\"}",
+    "model_id_used": "gemini-3-flash-preview",
+    "latency_ms": 2564,
+    "error": null
+  }
+]

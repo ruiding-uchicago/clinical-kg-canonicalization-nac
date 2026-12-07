@@ -1,0 +1,326 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "Cough",
+      "turn_id": "P-1",
+      "evidence": "he started to have a bit of like a cough"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "Fever",
+      "turn_id": "P-1",
+      "evidence": "it got like a little high today"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "Fatigue",
+      "turn_id": "P-1",
+      "evidence": "he was really tired"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "Dry cough",
+      "turn_id": "P-5",
+      "evidence": "I think it's dry"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "Absent shortness of breath",
+      "turn_id": "P-8",
+      "evidence": "I don't think so like he usually he's a really active kid"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "Absent chest pain",
+      "turn_id": "P-13",
+      "evidence": "No, I don't think so"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "Absent sore throat",
+      "turn_id": "P-14",
+      "evidence": "Mm I don't think so"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "Decreased appetite",
+      "turn_id": "P-15",
+      "evidence": "he doesn't seem to have a big appetite right now"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "Runny nose",
+      "turn_id": "P-16",
+      "evidence": "Maybe a bit of like a look at runny nose"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "Loss of taste",
+      "turn_id": "P-17",
+      "evidence": "he really seemed like he wasn't like into his breakfast"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "Absent chills/night sweats",
+      "turn_id": "P-19",
+      "evidence": "No"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "Absent diarrhea",
+      "turn_id": "P-22",
+      "evidence": "No"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "Absent constipation",
+      "turn_id": "P-22",
+      "evidence": "No"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "Absent nausea",
+      "turn_id": "P-23",
+      "evidence": "No"
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "Absent vomiting",
+      "turn_id": "P-23",
+      "evidence": "No"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "Absent dizziness",
+      "turn_id": "P-25",
+      "evidence": "No"
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "Absent fainting spells",
+      "turn_id": "P-25",
+      "evidence": "No, just like fatigue"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "Broken arm",
+      "turn_id": "P-27",
+      "evidence": "he broke his arm once"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "immunizations up to date",
+      "turn_id": "P-33",
+      "evidence": "Is he up to date with all his immunizations"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "No known allergies",
+      "turn_id": "P-32",
+      "evidence": "I mean like he hasn't really taken a lot of medicine"
+    },
+    {
+      "id": "N_021",
+      "type": "MEDICAL_HISTORY",
+      "text": "No family history lung conditions",
+      "turn_id": "P-34",
+      "evidence": "Uh no everyone is really healthy"
+    },
+    {
+      "id": "N_022",
+      "type": "MEDICAL_HISTORY",
+      "text": "No family history heart conditions",
+      "turn_id": "P-34",
+      "evidence": "Uh no everyone is really healthy"
+    },
+    {
+      "id": "N_023",
+      "type": "MEDICAL_HISTORY",
+      "text": "School exposure",
+      "turn_id": "P-38",
+      "evidence": "he goes to school right now so"
+    },
+    {
+      "id": "N_024",
+      "type": "MEDICAL_HISTORY",
+      "text": "No recent travel",
+      "turn_id": "P-40",
+      "evidence": "No"
+    },
+    {
+      "id": "N_025",
+      "type": "DIAGNOSIS",
+      "text": "COVID-19",
+      "turn_id": "P-2",
+      "evidence": "maybe got covid and like at school or something"
+    },
+    {
+      "id": "N_026",
+      "type": "DIAGNOSIS",
+      "text": "viral infection / common cold",
+      "turn_id": "D-45",
+      "evidence": "right now it sounds like it sounds like an infection"
+    },
+    {
+      "id": "N_027",
+      "type": "DIAGNOSIS",
+      "text": "asthma",
+      "turn_id": "D-45",
+      "evidence": "we would add other things like asthma to the list"
+    },
+    {
+      "id": "N_028",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-44",
+      "evidence": "first thing is, first we need to do a covid swab"
+    },
+    {
+      "id": "N_029",
+      "type": "LAB_RESULT",
+      "text": "Temperature ~101 F",
+      "turn_id": "P-2",
+      "evidence": "101 or something or maybe 100.1"
+    },
+    {
+      "id": "N_030",
+      "type": "LOCATION",
+      "text": "Chest",
+      "turn_id": "P-1",
+      "evidence": "cough"
+    },
+    {
+      "id": "N_031",
+      "type": "LOCATION",
+      "text": "Nose",
+      "turn_id": "P-16",
+      "evidence": "runny nose"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-44"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_025",
+      "type": "RULES_OUT"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_026",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_002",
+      "type": "CONFIRMS"
+    },
+    {
+      "source_id": "A2_N_001",
+      "target_id": "N_025",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_026",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_031",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_031",
+      "type": "LOCATED_AT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 31,
+    "agent2_added": 1
+  },
+  "_usage": {
+    "prompt_tokens": 21823,
+    "completion_tokens": 8216
+  }
+}

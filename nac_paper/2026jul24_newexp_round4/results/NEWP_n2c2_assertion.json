@@ -1,0 +1,84 @@
+{
+  "experiment": "NEWP_n2c2_2010_assertion",
+  "nac_function": "code/nac.py has_negation() (exact paper implementation)",
+  "n_problem_assertions": 7073,
+  "gold_distribution": {
+    "present": 4624,
+    "absent": 1596,
+    "hypothetical": 382,
+    "possible": 309,
+    "associated_with_someone_else": 89,
+    "conditional": 73
+  },
+  "binary_task": "detect gold 'absent' (negated) vs all other assertions",
+  "metrics_by_scope": {
+    "span": {
+      "precision": 0.2881,
+      "recall": 0.0107,
+      "f1": 0.0205,
+      "tp": 17,
+      "fp": 42,
+      "fn": 1579,
+      "tn": 5435,
+      "accuracy": 0.7708
+    },
+    "window": {
+      "precision": 0.8879,
+      "recall": 0.7738,
+      "f1": 0.8269,
+      "tp": 1235,
+      "fp": 156,
+      "fn": 361,
+      "tn": 5321,
+      "accuracy": 0.9269
+    },
+    "sentence": {
+      "precision": 0.6684,
+      "recall": 0.8878,
+      "f1": 0.7626,
+      "tp": 1417,
+      "fp": 703,
+      "fn": 179,
+      "tn": 4774,
+      "accuracy": 0.8753
+    }
+  },
+  "span_internal_cue_rate_among_negated": {
+    "n_negated": 1596,
+    "cue_in_span": 17,
+    "rate": 0.0107,
+    "note": "NAC as deployed reads node text; this is its ceiling recall when negation is not written into the node span"
+  },
+  "sentence_fire_rate_by_gold_category": {
+    "present": {
+      "fired": 581,
+      "total": 4624,
+      "fire_rate": 0.126
+    },
+    "absent": {
+      "fired": 1417,
+      "total": 1596,
+      "fire_rate": 0.888
+    },
+    "hypothetical": {
+      "fired": 22,
+      "total": 382,
+      "fire_rate": 0.058
+    },
+    "possible": {
+      "fired": 73,
+      "total": 309,
+      "fire_rate": 0.236
+    },
+    "associated_with_someone_else": {
+      "fired": 17,
+      "total": 89,
+      "fire_rate": 0.191
+    },
+    "conditional": {
+      "fired": 10,
+      "total": 73,
+      "fire_rate": 0.137
+    }
+  }
+}

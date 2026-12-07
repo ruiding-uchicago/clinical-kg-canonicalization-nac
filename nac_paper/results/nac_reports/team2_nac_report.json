@@ -1,0 +1,195 @@
+{
+  "unified_in": "/home/ruiding/Hackathon2026/participant_submissions/team2_extracted/LLM_team2/Clinical_KG_OS_LLM/unified_graph_zeyujin.json",
+  "kb": "/home/ruiding/Hackathon2026/nac_paper/code/curator_kb.json",
+  "threshold": 0.85,
+  "negation_check": true,
+  "n_nodes_scanned": 370,
+  "n_no_curator_for_type": 0,
+  "n_below_threshold": 213,
+  "n_already_canonical": 132,
+  "n_rejected_negation": 2,
+  "n_rewritten": 23,
+  "rewrites": [
+    {
+      "node_id": "E_0009",
+      "type": "SYMPTOM",
+      "text_original": "absent pain",
+      "text_canonical": "absent joint pain",
+      "cosine": 0.9146
+    },
+    {
+      "node_id": "E_0030",
+      "type": "SYMPTOM",
+      "text_original": "absent cough",
+      "text_canonical": "absent nausea",
+      "cosine": 0.8611
+    },
+    {
+      "node_id": "E_0034",
+      "type": "SYMPTOM",
+      "text_original": "absent diarrhea",
+      "text_canonical": "absent nausea",
+      "cosine": 0.8879
+    },
+    {
+      "node_id": "E_0064",
+      "type": "SYMPTOM",
+      "text_original": "absent wheeze",
+      "text_canonical": "absent wheezing",
+      "cosine": 0.8893
+    },
+    {
+      "node_id": "E_0075",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "cholesterol",
+      "text_canonical": "high cholesterol",
+      "cosine": 0.8845
+    },
+    {
+      "node_id": "E_0077",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family history of lung cancer",
+      "text_canonical": "family history lung cancer",
+      "cosine": 0.9782
+    },
+    {
+      "node_id": "E_0095",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "history of hypertension",
+      "text_canonical": "hypertension history",
+      "cosine": 0.9708
+    },
+    {
+      "node_id": "E_0103",
+      "type": "SYMPTOM",
+      "text_original": "laborious breathing",
+      "text_canonical": "difficulty breathing",
+      "cosine": 0.8602
+    },
+    {
+      "node_id": "E_0104",
+      "type": "SYMPTOM",
+      "text_original": "reduced sense of taste",
+      "text_canonical": "loss of taste",
+      "cosine": 0.8636
+    },
+    {
+      "node_id": "E_0116",
+      "type": "TREATMENT",
+      "text_original": "salt water gargling",
+      "text_canonical": "salt water gargle",
+      "cosine": 0.8916
+    },
+    {
+      "node_id": "E_0130",
+      "type": "SYMPTOM",
+      "text_original": "absent night sweats",
+      "text_canonical": "absent chills/night sweats",
+      "cosine": 0.8756
+    },
+    {
+      "node_id": "E_0135",
+      "type": "SYMPTOM",
+      "text_original": "absent joint aches",
+      "text_canonical": "absent joint pain",
+      "cosine": 0.934
+    },
+    {
+      "node_id": "E_0162",
+      "type": "DIAGNOSIS",
+      "text_original": "suspected respiratory infection",
+      "text_canonical": "suspected infection",
+      "cosine": 0.9027
+    },
+    {
+      "node_id": "E_0175",
+      "type": "SYMPTOM",
+      "text_original": "flu symptoms",
+      "text_canonical": "flu-like symptoms",
+      "cosine": 0.9063
+    },
+    {
+      "node_id": "E_0197",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "missed anticonvulsant dose",
+      "text_canonical": "missed medication dose",
+      "cosine": 0.8534
+    },
+    {
+      "node_id": "E_0230",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "no smoking",
+      "text_canonical": "non-smoker",
+      "cosine": 0.8544
+    },
+    {
+      "node_id": "E_0246",
+      "type": "PROCEDURE",
+      "text_original": "lab tests",
+      "text_canonical": "laboratory tests",
+      "cosine": 0.9317
+    },
+    {
+      "node_id": "E_0275",
+      "type": "SYMPTOM",
+      "text_original": "chest pain on cough",
+      "text_canonical": "chest pain with coughing",
+      "cosine": 0.9115
+    },
+    {
+      "node_id": "E_0281",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "vaping",
+      "text_canonical": "marijuana vaping",
+      "cosine": 0.8983
+    },
+    {
+      "node_id": "E_0291",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family history of heart attack",
+      "text_canonical": "family history heart attack",
+      "cosine": 0.9787
+    },
+    {
+      "node_id": "E_0327",
+      "type": "SYMPTOM",
+      "text_original": "wheezy at night",
+      "text_canonical": "nocturnal wheezing",
+      "cosine": 0.8917
+    },
+    {
+      "node_id": "E_0343",
+      "type": "DIAGNOSIS",
+      "text_original": "cardiac ischemic",
+      "text_canonical": "cardiac ischemia",
+      "cosine": 0.9469
+    },
+    {
+      "node_id": "E_0357",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "prior tick exposure",
+      "text_canonical": "prior tick bite",
+      "cosine": 0.8836
+    }
+  ],
+  "rejected_by_negation": [
+    {
+      "node_id": "E_0106",
+      "type": "SYMPTOM",
+      "text_original": "absent runny nose",
+      "text_proposed": "runny nose",
+      "cosine": 0.8559,
+      "student_is_negative": true,
+      "label_is_negative": false
+    },
+    {
+      "node_id": "E_0122",
+      "type": "SYMPTOM",
+      "text_original": "absent sense of smell",
+      "text_proposed": "loss of smell",
+      "cosine": 0.8727,
+      "student_is_negative": true,
+      "label_is_negative": false
+    }
+  ]
+}

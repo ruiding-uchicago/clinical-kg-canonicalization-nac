@@ -1,0 +1,322 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "I've had a sore throat for two days",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "feverish",
+      "type": "SYMPTOM",
+      "evidence": "today I feel feverish",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "achy",
+      "type": "SYMPTOM",
+      "evidence": "achy",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "throat",
+      "type": "LOCATION",
+      "evidence": "Is the throat pain on one side or both sides",
+      "turn_id": "D-3"
+    },
+    {
+      "id": "N_005",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "A little dry cough",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_006",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "evidence": "Any runny nose?",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_007",
+      "text": "absent shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "Any shortness of breath?",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_008",
+      "text": "absent rash",
+      "type": "SYMPTOM",
+      "evidence": "Any rash...?",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_009",
+      "text": "absent stiff neck",
+      "type": "SYMPTOM",
+      "evidence": "Or stiff neck...?",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_010",
+      "text": "absent trouble opening mouth",
+      "type": "SYMPTOM",
+      "evidence": "Or trouble opening your mouth?",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_011",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "Any nausea...?",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_012",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "Any nausea, vomiting...?",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_013",
+      "text": "absent diarrhea",
+      "type": "SYMPTOM",
+      "evidence": "Or diarrhea?",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_014",
+      "text": "viral syndrome",
+      "type": "DIAGNOSIS",
+      "evidence": "consistent with a viral syndrome",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_015",
+      "text": "influenza-like illness",
+      "type": "DIAGNOSIS",
+      "evidence": "influenza-like illness",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_016",
+      "text": "acetaminophen",
+      "type": "TREATMENT",
+      "evidence": "I took acetaminophen last night",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_017",
+      "text": "throat exam",
+      "type": "PROCEDURE",
+      "evidence": "throat exam",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_018",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "arrange the COVID and flu swabs",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_019",
+      "text": "flu swab",
+      "type": "PROCEDURE",
+      "evidence": "arrange the COVID and flu swabs",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_020",
+      "text": "temperature 101",
+      "type": "LAB_RESULT",
+      "evidence": "it was about 101 last night",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_021",
+      "text": "no drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Any medication allergies?",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_022",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Do you have any chronic medical problems?",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_023",
+      "text": "swallowing pain",
+      "type": "SYMPTOM",
+      "evidence": "It hurts when I swallow",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_024",
+      "text": "strep throat",
+      "type": "DIAGNOSIS",
+      "evidence": "If your throat exam shows findings that suggest strep",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_025",
+      "text": "fluids",
+      "type": "TREATMENT",
+      "evidence": "fluids",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_026",
+      "text": "rest",
+      "type": "TREATMENT",
+      "evidence": "rest",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_027",
+      "text": "viral illness",
+      "type": "DIAGNOSIS",
+      "evidence": "viral illness is still very possible",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_028",
+      "text": "illness exposure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Several people at work have been out sick this week",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_029",
+      "text": "bacterial infection",
+      "type": "DIAGNOSIS",
+      "evidence": "unless testing or exam points to a bacterial infection",
+      "turn_id": "D-16"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "sore throat",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "sore throat",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "feverish",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "feverish",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "achy",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "achy",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "dry cough",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "dry cough",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_004",
+      "type": "LOCATED_AT",
+      "evidence": "throat pain",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "acetaminophen",
+      "turn_id": "P-11"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_015",
+      "type": "RULES_OUT",
+      "evidence": "flu swab",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_014",
+      "type": "CONFIRMS",
+      "evidence": "temperature 101",
+      "turn_id": "P-2"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_015",
+      "type": "CONFIRMS",
+      "evidence": "temperature 101",
+      "turn_id": "P-2"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 22,
+    "pass2_nodes": 7,
+    "edges_raw": 13,
+    "final_nodes": 29,
+    "final_edges": 13
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 2315,
+      "completion_tokens": 6583
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 1610,
+      "completion_tokens": 4626
+    },
+    "pass3_relations": {
+      "prompt_tokens": 1453,
+      "completion_tokens": 4686
+    }
+  }
+}

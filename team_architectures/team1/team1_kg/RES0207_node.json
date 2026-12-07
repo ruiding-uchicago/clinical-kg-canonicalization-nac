@@ -1,0 +1,190 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-1",
+      "evidence": "feeling very short of breath"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "dry cough",
+      "turn_id": "P-4",
+      "evidence": "it's a dry cough"
+    },
+    {
+      "id": "N_003",
+      "type": "LAB_RESULT",
+      "text": "temperature 37.4 C",
+      "turn_id": "P-5",
+      "evidence": "was kind of mild, so 37.4 I think"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "seizure",
+      "turn_id": "P-8",
+      "evidence": "I had a seizure last night"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-7",
+      "evidence": "No"
+    },
+    {
+      "id": "N_006",
+      "type": "MEDICAL_HISTORY",
+      "text": "epilepsy",
+      "turn_id": "P-8",
+      "evidence": "I do have a seizure disorder I have epilepsy"
+    },
+    {
+      "id": "N_007",
+      "type": "MEDICAL_HISTORY",
+      "text": "missed medication dose",
+      "turn_id": "P-9",
+      "evidence": "kind of forgot to take my med"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent nausea",
+      "turn_id": "P-13",
+      "evidence": "No"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent abdominal pain",
+      "turn_id": "P-14",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent diarrhea",
+      "turn_id": "P-15",
+      "evidence": "Uh no, no I don't"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent loss of taste/smell",
+      "turn_id": "P-19",
+      "evidence": "No, I haven't"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "absent sore throat",
+      "turn_id": "P-20",
+      "evidence": "No"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "absent runny nose",
+      "turn_id": "P-21",
+      "evidence": "No"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "family history of epilepsy",
+      "turn_id": "P-26",
+      "evidence": "epilepsy runs in the family. My mom had it."
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "accountant",
+      "turn_id": "P-31",
+      "evidence": "I’m an accountant"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "working from home",
+      "turn_id": "P-33",
+      "evidence": "I’m working from home yeah"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-34",
+      "evidence": "I don’t, no"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-35",
+      "evidence": "one or two class says a wine"
+    },
+    {
+      "id": "N_019",
+      "type": "TREATMENT",
+      "text": "Keppra",
+      "turn_id": "P-23",
+      "evidence": "I'm taking Keppra"
+    },
+    {
+      "id": "N_020",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "P-7",
+      "evidence": "chest pain"
+    },
+    {
+      "id": "N_021",
+      "type": "LOCATION",
+      "text": "throat",
+      "turn_id": "P-20",
+      "evidence": "sore throat"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_020",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_004",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_006",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_004",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_006",
+      "type": "TAKEN_FOR"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 21,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 18561,
+    "completion_tokens": 13803
+  }
+}

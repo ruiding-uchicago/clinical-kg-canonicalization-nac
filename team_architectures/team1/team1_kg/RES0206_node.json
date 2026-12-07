@@ -1,0 +1,412 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "MEDICAL_HISTORY",
+      "text": "COPD",
+      "turn_id": "P-1",
+      "evidence": "have COPD"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "COPD exacerbation",
+      "turn_id": "P-1",
+      "evidence": "gotten a lot worse"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "Cough",
+      "turn_id": "P-1",
+      "evidence": "coughing more often"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "Phlegm",
+      "turn_id": "P-1",
+      "evidence": "producing more sputum"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "Green-yellow sputum",
+      "turn_id": "P-1",
+      "evidence": "green yellowy sputum"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "Hemoptysis",
+      "turn_id": "P-1",
+      "evidence": "bit of a blood"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "Shortness of breath",
+      "turn_id": "P-1",
+      "evidence": "harder to breathe"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "Cough",
+      "turn_id": "P-3",
+      "evidence": "the cough is gotten pretty bad"
+    },
+    {
+      "id": "N_009",
+      "type": "MEDICAL_HISTORY",
+      "text": "Emergency room visits",
+      "turn_id": "P-5",
+      "evidence": "come to emerge a couple times"
+    },
+    {
+      "id": "N_010",
+      "type": "MEDICAL_HISTORY",
+      "text": "Emergency room visits",
+      "turn_id": "P-6",
+      "evidence": "come to emerge"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "Fever",
+      "turn_id": "P-9",
+      "evidence": "may have had a fever"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "Sinus pressure",
+      "turn_id": "P-12",
+      "evidence": "pressure in the sinus area"
+    },
+    {
+      "id": "N_013",
+      "type": "LOCATION",
+      "text": "Sinuses",
+      "turn_id": "P-12",
+      "evidence": "sinus area"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "Absent sore throat",
+      "turn_id": "P-13",
+      "evidence": "Oh no."
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "Headache",
+      "turn_id": "P-14",
+      "evidence": "Maybe a little bit"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "Absent nausea",
+      "turn_id": "P-15",
+      "evidence": "No."
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "Absent vomiting",
+      "turn_id": "P-15",
+      "evidence": "No."
+    },
+    {
+      "id": "N_018",
+      "type": "SYMPTOM",
+      "text": "Absent diarrhea",
+      "turn_id": "P-16",
+      "evidence": "No."
+    },
+    {
+      "id": "N_019",
+      "type": "SYMPTOM",
+      "text": "Absent constipation",
+      "turn_id": "P-16",
+      "evidence": "No."
+    },
+    {
+      "id": "N_020",
+      "type": "SYMPTOM",
+      "text": "Absent abdominal pain",
+      "turn_id": "P-17",
+      "evidence": "No."
+    },
+    {
+      "id": "N_021",
+      "type": "SYMPTOM",
+      "text": "Absent night sweats",
+      "turn_id": "P-19",
+      "evidence": "Uh, no, nothing like that"
+    },
+    {
+      "id": "N_022",
+      "type": "MEDICAL_HISTORY",
+      "text": "Sick contact exposure",
+      "turn_id": "P-20",
+      "evidence": "one of them was a bit sick"
+    },
+    {
+      "id": "N_023",
+      "type": "MEDICAL_HISTORY",
+      "text": "Hypertension",
+      "turn_id": "P-22",
+      "evidence": "have a high blood pressure"
+    },
+    {
+      "id": "N_024",
+      "type": "MEDICAL_HISTORY",
+      "text": "Lifestyle modifications",
+      "turn_id": "P-23",
+      "evidence": "change my lifestyle"
+    },
+    {
+      "id": "N_025",
+      "type": "MEDICAL_HISTORY",
+      "text": "Weight loss",
+      "turn_id": "P-24",
+      "evidence": "lost weight"
+    },
+    {
+      "id": "N_026",
+      "type": "TREATMENT",
+      "text": "Maintenance inhaler",
+      "turn_id": "P-26",
+      "evidence": "one that I use every day"
+    },
+    {
+      "id": "N_027",
+      "type": "TREATMENT",
+      "text": "Rescue puffer",
+      "turn_id": "P-26",
+      "evidence": "one that I use when kind of just when I need it"
+    },
+    {
+      "id": "N_028",
+      "type": "SYMPTOM",
+      "text": "Absent loss of smell",
+      "turn_id": "P-32",
+      "evidence": "Uh no, I don't think so"
+    },
+    {
+      "id": "N_029",
+      "type": "SYMPTOM",
+      "text": "Absent loss of taste",
+      "turn_id": "P-33",
+      "evidence": "Uhm? No, I don't think so"
+    },
+    {
+      "id": "N_030",
+      "type": "SYMPTOM",
+      "text": "Absent muscle ache",
+      "turn_id": "P-35",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_031",
+      "type": "MEDICAL_HISTORY",
+      "text": "Work from home",
+      "turn_id": "P-37",
+      "evidence": "working from home"
+    },
+    {
+      "id": "N_032",
+      "type": "MEDICAL_HISTORY",
+      "text": "Alcohol use",
+      "turn_id": "P-39",
+      "evidence": "very rarely"
+    },
+    {
+      "id": "N_033",
+      "type": "MEDICAL_HISTORY",
+      "text": "Smoking history",
+      "turn_id": "P-40",
+      "evidence": "quit once they said I have COPD"
+    },
+    {
+      "id": "N_034",
+      "type": "DIAGNOSIS",
+      "text": "COPD exacerbation",
+      "turn_id": "D-43",
+      "evidence": "what you have right now is COPD exacerbation"
+    },
+    {
+      "id": "N_035",
+      "type": "DIAGNOSIS",
+      "text": "Infection",
+      "turn_id": "D-43",
+      "evidence": "just a like an infection that you got"
+    },
+    {
+      "id": "N_036",
+      "type": "PROCEDURE",
+      "text": "Physical exam",
+      "turn_id": "D-43",
+      "evidence": "do it physical exam"
+    },
+    {
+      "id": "N_037",
+      "type": "PROCEDURE",
+      "text": "Vital signs",
+      "turn_id": "D-43",
+      "evidence": "look at your vitals"
+    },
+    {
+      "id": "N_038",
+      "type": "PROCEDURE",
+      "text": "Chest auscultation",
+      "turn_id": "D-43",
+      "evidence": "listen to your chest"
+    },
+    {
+      "id": "N_039",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-43",
+      "evidence": "doing a covid swab"
+    },
+    {
+      "id": "N_040",
+      "type": "PROCEDURE",
+      "text": "Laboratory tests",
+      "turn_id": "D-43",
+      "evidence": "based on the on your labs"
+    },
+    {
+      "id": "N_041",
+      "type": "MEDICAL_HISTORY",
+      "text": "Past viral infections",
+      "turn_id": "P-3",
+      "evidence": "when I've been sick before"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "MEDICAL_HISTORY",
+      "text": "no known allergies",
+      "turn_id": "P-29"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "MEDICAL_HISTORY",
+      "text": "no alcohol use",
+      "turn_id": "P-39"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_003",
+      "target_id": "N_034",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_034",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_035",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_034",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_034",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_035",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_013",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_036",
+      "target_id": "N_013",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_038",
+      "target_id": "N_013",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_034",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_033",
+      "target_id": "N_001",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_035",
+      "type": "RULES_OUT"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_001",
+      "type": "RULES_OUT"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_035",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_035",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_035",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_035",
+      "type": "INDICATES"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 41,
+    "agent2_added": 2
+  },
+  "_usage": {
+    "prompt_tokens": 21459,
+    "completion_tokens": 14651
+  }
+}

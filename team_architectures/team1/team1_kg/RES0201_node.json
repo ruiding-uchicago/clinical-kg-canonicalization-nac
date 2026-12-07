@@ -1,0 +1,299 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "throat",
+      "turn_id": "D-2",
+      "evidence": "it says here that you have been having a sore throat"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "difficulty swallowing",
+      "turn_id": "P-2",
+      "evidence": "issues swallowing food"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "difficulty taking deep breaths",
+      "turn_id": "P-7",
+      "evidence": "difficulty breathing"
+    },
+    {
+      "id": "N_004",
+      "type": "MEDICAL_HISTORY",
+      "text": "mono",
+      "turn_id": "P-5",
+      "evidence": "had mono"
+    },
+    {
+      "id": "N_005",
+      "type": "TREATMENT",
+      "text": "salt water gargle",
+      "turn_id": "P-6",
+      "evidence": "gargling with salt water"
+    },
+    {
+      "id": "N_006",
+      "type": "TREATMENT",
+      "text": "painkillers",
+      "turn_id": "P-6",
+      "evidence": "painkillers"
+    },
+    {
+      "id": "N_007",
+      "type": "MEDICAL_HISTORY",
+      "text": "immunizations up to date",
+      "turn_id": "P-14",
+      "evidence": "everything's up to date"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent cough",
+      "turn_id": "P-15",
+      "evidence": "No"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent runny nose",
+      "turn_id": "P-16",
+      "evidence": "No runny nose"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent headache",
+      "turn_id": "P-17",
+      "evidence": "No"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-18",
+      "evidence": "Ah nope, no chest pain"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "loss of smell",
+      "turn_id": "P-19",
+      "evidence": "not smell"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "loss of taste",
+      "turn_id": "P-19",
+      "evidence": "maybe taste a little bit"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-23",
+      "evidence": "I don't think so"
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "absent chills/night sweats",
+      "turn_id": "P-24",
+      "evidence": "No"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-25",
+      "evidence": "I felt tired"
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "muscle ache",
+      "turn_id": "P-25",
+      "evidence": "my muscles all ache"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "mild COPD",
+      "turn_id": "P-27",
+      "evidence": "mild COPD"
+    },
+    {
+      "id": "N_019",
+      "type": "TREATMENT",
+      "text": "long acting beta agonist",
+      "turn_id": "P-28",
+      "evidence": "on a long acting beta agonist"
+    },
+    {
+      "id": "N_020",
+      "type": "TREATMENT",
+      "text": "vitamins",
+      "turn_id": "P-30",
+      "evidence": "couple of vitamins"
+    },
+    {
+      "id": "N_021",
+      "type": "MEDICAL_HISTORY",
+      "text": "no known allergies",
+      "turn_id": "P-31",
+      "evidence": "no, no allergies"
+    },
+    {
+      "id": "N_022",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking history",
+      "turn_id": "P-35",
+      "evidence": "smoked for 40 years"
+    },
+    {
+      "id": "N_023",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-36",
+      "evidence": "drink occasionally"
+    },
+    {
+      "id": "N_024",
+      "type": "MEDICAL_HISTORY",
+      "text": "retired",
+      "turn_id": "P-39",
+      "evidence": "I am retired"
+    },
+    {
+      "id": "N_025",
+      "type": "DIAGNOSIS",
+      "text": "suspected COVID-19",
+      "turn_id": "D-43",
+      "evidence": "symptoms are in line with common symptoms of covid 19"
+    },
+    {
+      "id": "N_026",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-43",
+      "evidence": "do a covid swab"
+    },
+    {
+      "id": "N_027",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-43",
+      "evidence": "will have to isolate until the result"
+    },
+    {
+      "id": "N_028",
+      "type": "PROCEDURE",
+      "text": "chest X-ray",
+      "turn_id": "D-43",
+      "evidence": "get you a chest xray"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_025",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_018",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_018",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_025",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_011",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_007",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_018",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_025",
+      "type": "RULES_OUT"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_004",
+      "type": "RULES_OUT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 28,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 19954,
+    "completion_tokens": 10224
+  }
+}

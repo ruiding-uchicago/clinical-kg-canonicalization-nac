@@ -1,0 +1,54 @@
+{
+  "patient_id": "RES0201",
+  "most_likely_diagnosis": "COVID-19",
+  "summary": "The patient presents with symptoms consistent with COVID-19, including loss of smell, sore throat, difficulty swallowing food, and difficulty breathing. The patient's medical history of mild COPD and former smoking status may contribute to the severity of respiratory symptoms.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "COVID-19",
+      "probability": 0.65,
+      "reasoning": "The presence of loss of smell, sore throat, difficulty swallowing food, and difficulty breathing strongly suggests COVID-19. The patient's symptoms are consistent with the typical presentation of COVID-19.",
+      "supporting_evidence": [
+        "sore throat \u2192 covid-19",
+        "difficulty swallowing food \u2192 covid-19",
+        "loss of smell \u2192 covid-19"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Mononucleosis",
+      "probability": 0.2,
+      "reasoning": "The patient's history of mononucleosis and current symptoms such as fatigue, sore throat, and difficulty swallowing food may suggest a recurrence or complication of mononucleosis.",
+      "supporting_evidence": [
+        "mononucleosis in medical history",
+        "fatigue"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Pneumonia",
+      "probability": 0.15,
+      "reasoning": "The patient's difficulty breathing and cough (denied) may suggest pneumonia, particularly given the patient's history of mild COPD.",
+      "supporting_evidence": [
+        "difficulty breathing"
+      ],
+      "against_evidence": [
+        "cough denied"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a COVID-19 swab to confirm diagnosis",
+    "Review chest X-ray results for signs of pneumonia or other respiratory conditions",
+    "Consider further evaluation for mononucleosis, including blood tests"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "The patient's symptoms and medical history strongly suggest COVID-19, but a definitive diagnosis requires confirmation with a COVID-19 swab.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 7.9,
+    "kg_nodes_used": 21
+  }
+}

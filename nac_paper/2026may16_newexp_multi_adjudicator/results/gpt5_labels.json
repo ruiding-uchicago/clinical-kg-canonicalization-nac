@@ -1,0 +1,146 @@
+[
+  {
+    "case_id": "p001",
+    "label": "A",
+    "reasoning": "The original explicitly negates the symptom (absent runny nose) while the canonical term asserts its presence (runny nose), flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates the symptom (absent runny nose) while the canonical term asserts its presence (runny nose), flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 2253,
+    "error": null
+  },
+  {
+    "case_id": "p002",
+    "label": "A",
+    "reasoning": "The original explicitly negates the symptom (absent runny nose) while the rewrite asserts its presence (runny nose), flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates the symptom (absent runny nose) while the rewrite asserts its presence (runny nose), flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1808,
+    "error": null
+  },
+  {
+    "case_id": "p003",
+    "label": "B",
+    "reasoning": "\u201cAbsent sense of smell\u201d describes loss of the smell function, which clinically corresponds to the positive finding \u201closs of smell\u201d (anosmia), so the rewrite doesn\u2019t truly flip polarity despite the lexical negation.",
+    "raw_response": "{\"label\":\"B\",\"reasoning\":\"\u201cAbsent sense of smell\u201d describes loss of the smell function, which clinically corresponds to the positive finding \u201closs of smell\u201d (anosmia), so the rewrite doesn\u2019t truly flip polarity despite the lexical negation.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1800,
+    "error": null
+  },
+  {
+    "case_id": "p004",
+    "label": "A",
+    "reasoning": "The original explicitly negates the symptom (\u201cabsent runny nose\u201d) while the canonical term asserts its presence (\u201crunny nose\u201d), flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates the symptom (\u201cabsent runny nose\u201d) while the canonical term asserts its presence (\u201crunny nose\u201d), flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1340,
+    "error": null
+  },
+  {
+    "case_id": "p005",
+    "label": "A",
+    "reasoning": "The original explicitly negates the symptom ('absent runny nose') while the canonical term 'runny nose' asserts its presence, flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates the symptom ('absent runny nose') while the canonical term 'runny nose' asserts its presence, flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1782,
+    "error": null
+  },
+  {
+    "case_id": "p006",
+    "label": "B",
+    "reasoning": "\u201cAbsent sense of taste\u201d denotes a loss of function and \u201closs of taste\u201d (ageusia/hypogeusia) is the corresponding positive clinical finding, so polarity is not truly flipped.",
+    "raw_response": "{\"label\":\"B\",\"reasoning\":\"\u201cAbsent sense of taste\u201d denotes a loss of function and \u201closs of taste\u201d (ageusia/hypogeusia) is the corresponding positive clinical finding, so polarity is not truly flipped.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1915,
+    "error": null
+  },
+  {
+    "case_id": "p007",
+    "label": "A",
+    "reasoning": "The original explicitly negates alcohol use ('no alcohol use') but the proposed canonical term asserts presence ('alcohol use'), flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates alcohol use ('no alcohol use') but the proposed canonical term asserts presence ('alcohol use'), flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1271,
+    "error": null
+  },
+  {
+    "case_id": "p008",
+    "label": "A",
+    "reasoning": "The original explicitly negates the symptom (absent runny nose) while the rewrite asserts its presence (runny nose), flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates the symptom (absent runny nose) while the rewrite asserts its presence (runny nose), flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 2159,
+    "error": null
+  },
+  {
+    "case_id": "p009",
+    "label": "A",
+    "reasoning": "The original indicates presence of palpitations, while the proposed canonical asserts their absence, flipping assertion polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original indicates presence of palpitations, while the proposed canonical asserts their absence, flipping assertion polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1308,
+    "error": null
+  },
+  {
+    "case_id": "p010",
+    "label": "A",
+    "reasoning": "The original indicates presence of joint pain, but the rewrite makes it explicitly absent, flipping the assertion polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original indicates presence of joint pain, but the rewrite makes it explicitly absent, flipping the assertion polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 2396,
+    "error": null
+  },
+  {
+    "case_id": "p011",
+    "label": "A",
+    "reasoning": "The original explicitly negates sick contact exposure, while the proposed canonical term asserts its presence, flipping the polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates sick contact exposure, while the proposed canonical term asserts its presence, flipping the polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1516,
+    "error": null
+  },
+  {
+    "case_id": "p012",
+    "label": "A",
+    "reasoning": "The original explicitly negates exposure ('absent sick contact exposure') while the proposed canonical term asserts its presence, flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly negates exposure ('absent sick contact exposure') while the proposed canonical term asserts its presence, flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1705,
+    "error": null
+  },
+  {
+    "case_id": "p013",
+    "label": "A",
+    "reasoning": "The original explicitly denies any family history of lung diseases, while the proposed canonical asserts a positive family history of lung cancer, flipping polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly denies any family history of lung diseases, while the proposed canonical asserts a positive family history of lung cancer, flipping polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1932,
+    "error": null
+  },
+  {
+    "case_id": "p014",
+    "label": "C",
+    "reasoning": "The original explicitly negates any family history of lung conditions, while the rewrite changes the concept to lung cancer family history but does not present a clear polarity flip of the same concept (it is a wrong/subset concept substitution rather than a clean negation-to-affirmation rewrite).",
+    "raw_response": "{\"label\":\"C\",\"reasoning\":\"The original explicitly negates any family history of lung conditions, while the rewrite changes the concept to lung cancer family history but does not present a clear polarity flip of the same concept (it is a wrong/subset concept substitution rather than a clean negation-to-affirmation rewrite).\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1723,
+    "error": null
+  },
+  {
+    "case_id": "p015",
+    "label": "A",
+    "reasoning": "The original explicitly denies any family history of cancer, while the rewrite asserts a positive family history of lung cancer, flipping the assertion polarity.",
+    "raw_response": "{\"label\":\"A\",\"reasoning\":\"The original explicitly denies any family history of cancer, while the rewrite asserts a positive family history of lung cancer, flipping the assertion polarity.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1620,
+    "error": null
+  },
+  {
+    "case_id": "p016",
+    "label": "B",
+    "reasoning": "\u201cAbsent taste perception\u201d describes loss of the taste function and is clinically equivalent to the positive finding \u201closs of taste,\u201d despite containing an absence cue.",
+    "raw_response": "{\"label\":\"B\",\"reasoning\":\"\u201cAbsent taste perception\u201d describes loss of the taste function and is clinically equivalent to the positive finding \u201closs of taste,\u201d despite containing an absence cue.\"}",
+    "model_id_used": "gpt-5.2",
+    "latency_ms": 1291,
+    "error": null
+  }
+]

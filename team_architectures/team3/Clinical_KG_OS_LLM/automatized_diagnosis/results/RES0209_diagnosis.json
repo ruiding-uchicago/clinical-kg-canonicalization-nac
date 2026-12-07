@@ -1,0 +1,58 @@
+{
+  "patient_id": "RES0209",
+  "most_likely_diagnosis": "Asthma Exacerbation",
+  "summary": "The patient's symptoms of cough, wheezy, and chest tightness, combined with a family history of asthma and allergies, suggest an asthma exacerbation. The use of bronchodilator medication also supports this diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Asthma Exacerbation",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms and family history are consistent with an asthma exacerbation, and the use of bronchodilator medication supports this diagnosis.",
+      "supporting_evidence": [
+        "cough",
+        "wheezy",
+        "chest tightness",
+        "family history of asthma"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Viral Illness",
+      "probability": 0.25,
+      "reasoning": "The patient's symptoms could also be consistent with a viral illness, but the presence of wheezy and chest tightness makes asthma more likely.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath"
+      ],
+      "against_evidence": [
+        "family history of allergies"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Common Cold",
+      "probability": 0.2,
+      "reasoning": "The patient's symptoms are consistent with a common cold, but the presence of wheezy and chest tightness makes asthma more likely.",
+      "supporting_evidence": [
+        "cough",
+        "shortness of breath"
+      ],
+      "against_evidence": [
+        "family history of allergies"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Order additional pulmonary function tests to confirm diagnosis",
+    "Consider a trial of inhaled corticosteroids to manage symptoms",
+    "Follow up with patient in 1-2 weeks to assess response to treatment"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "High confidence due to consistent symptoms and family history, but further testing may be needed for definitive diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.0,
+    "kg_nodes_used": 18
+  }
+}

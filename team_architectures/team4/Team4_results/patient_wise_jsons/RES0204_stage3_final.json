@@ -1,0 +1,153 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-2",
+      "evidence": "I've had this cough for the past four or five days"
+    },
+    {
+      "id": "N_001",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-5",
+      "evidence": "Yeah, that's right."
+    },
+    {
+      "id": "N_002",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "turn_id": "P-11",
+      "evidence": "Oh yes, I have had that for the past couple of days as well."
+    },
+    {
+      "id": "N_003",
+      "text": "No Fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-13",
+      "evidence": "He didn't seem hot. He didn't have any chills."
+    },
+    {
+      "id": "N_004",
+      "text": "No Chest Pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-15",
+      "evidence": "No chest pain."
+    },
+    {
+      "id": "N_005",
+      "text": "Family History of Asthma",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-28",
+      "evidence": "his grandparents had um asthma"
+    },
+    {
+      "id": "N_006",
+      "text": "Chest X-ray",
+      "type": "PROCEDURE",
+      "turn_id": "D-37",
+      "evidence": "I think we should probably do a covid swab"
+    },
+    {
+      "id": "N_007",
+      "text": "COVID-19 Nasal Swab Test",
+      "type": "PROCEDURE",
+      "turn_id": "D-39",
+      "evidence": "we're doing that with anyone that comes in with these symptoms lately"
+    },
+    {
+      "id": "N_008",
+      "text": "No Prior Imaging",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-37",
+      "evidence": "I don't think so, no."
+    },
+    {
+      "id": "N_009",
+      "text": "No Current Medications",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-27",
+      "evidence": "No."
+    },
+    {
+      "id": "N_010",
+      "text": "No Prior Hospitalizations",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-25",
+      "evidence": "No."
+    },
+    {
+      "id": "N_011",
+      "text": "School Exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "D-21",
+      "evidence": "Are you going to school right now or staying home?"
+    },
+    {
+      "id": "N_012",
+      "text": "No Pets",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-33",
+      "evidence": "No, no pets."
+    },
+    {
+      "id": "N_013",
+      "text": "No Smoking in Home",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-34",
+      "evidence": "Nope, no."
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_005",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "Family history of asthma contributes to cough."
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_000",
+      "target_id": "N_007",
+      "type": "INDICATES",
+      "evidence": "cough suggests need for COVID testing"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_001",
+      "target_id": "N_007",
+      "type": "INDICATES",
+      "evidence": "dry cough suggests need for COVID testing"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_002",
+      "target_id": "N_007",
+      "type": "INDICATES",
+      "evidence": "runny nose suggests need for COVID testing"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_000",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "cough indicates need for chest x-ray"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 7598,
+      "completion_tokens": 6179
+    },
+    "stage2": {
+      "prompt_tokens": 2631,
+      "completion_tokens": 4259
+    },
+    "stage3": {
+      "prompt_tokens": 1859,
+      "completion_tokens": 2252
+    }
+  }
+}

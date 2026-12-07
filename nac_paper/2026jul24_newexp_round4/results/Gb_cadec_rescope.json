@@ -1,0 +1,101 @@
+{
+  "experiment": "Gb_cadec_rescope",
+  "correction": "CONCEPT_LESS marks spans outside the .sct layer's clinical-finding scope, not spans SNOMED lacks; drug/anatomy spans excluded. Valid-mention link rate now reported alongside.",
+  "n_conceptless_spans": 445,
+  "conceptless_unique_by_type": {
+    "drug": 90,
+    "finding": 281
+  },
+  "n_unmatched_to_type_layer": 0,
+  "n_valid_unique_surfaces": 3751,
+  "link_rates": [
+    {
+      "threshold": 0.7,
+      "conceptless_finding_only": 0.9146,
+      "conceptless_drug_only": 0.6444,
+      "conceptless_all_ORIGINAL": 0.8491,
+      "valid_mentions": 0.9507,
+      "ratio_valid_over_finding": 1.04
+    },
+    {
+      "threshold": 0.75,
+      "conceptless_finding_only": 0.7153,
+      "conceptless_drug_only": 0.4222,
+      "conceptless_all_ORIGINAL": 0.6442,
+      "valid_mentions": 0.8608,
+      "ratio_valid_over_finding": 1.2
+    },
+    {
+      "threshold": 0.8,
+      "conceptless_finding_only": 0.4306,
+      "conceptless_drug_only": 0.3222,
+      "conceptless_all_ORIGINAL": 0.4043,
+      "valid_mentions": 0.6836,
+      "ratio_valid_over_finding": 1.59
+    },
+    {
+      "threshold": 0.85,
+      "conceptless_finding_only": 0.1993,
+      "conceptless_drug_only": 0.1778,
+      "conceptless_all_ORIGINAL": 0.1941,
+      "valid_mentions": 0.4308,
+      "ratio_valid_over_finding": 2.16
+    },
+    {
+      "threshold": 0.9,
+      "conceptless_finding_only": 0.0961,
+      "conceptless_drug_only": 0.1111,
+      "conceptless_all_ORIGINAL": 0.0997,
+      "valid_mentions": 0.229,
+      "ratio_valid_over_finding": 2.38
+    },
+    {
+      "threshold": 0.95,
+      "conceptless_finding_only": 0.032,
+      "conceptless_drug_only": 0.0222,
+      "conceptless_all_ORIGINAL": 0.0296,
+      "valid_mentions": 0.085,
+      "ratio_valid_over_finding": 2.66
+    }
+  ],
+  "drug_examples_excluded": [
+    "actose",
+    "advicor",
+    "alpha lipoic acid",
+    "alpha lipoid acid",
+    "ambien",
+    "antibiotic",
+    "asper-cream",
+    "astaxanthan",
+    "b3",
+    "baycol",
+    "baycor",
+    "benadryl",
+    "benedryl",
+    "bextra",
+    "bezalip"
+  ],
+  "finding_examples_retained": [
+    "arch problem",
+    "areas of fat under the skin became sore to the touch",
+    "arms have little or no grip",
+    "as if i have rigor mortis and am being resurrected from death (no exaggeration)",
+    "back does feel better",
+    "back of neck",
+    "balance",
+    "bizarre muscular sensations",
+    "block the mevalonate pathway",
+    "blockage",
+    "blockages",
+    "blood clots",
+    "blood pressure",
+    "blood sugar",
+    "blood work showed mildly higher levels"
+  ],
+  "VERDICT_forced_linking_claim": {
+    "status": "RETRACTED as an abstention-failure measurement",
+    "reason": "Even after restricting to clinical-finding-typed spans, the high-confidence force-links are overwhelmingly concepts SNOMED genuinely HAS (sex drive->Sex drive, back of neck->Back of neck, blood pressure->Blood pressure, short attention span->Short attention span). CADEC CONCEPT_LESS marks annotator scope decisions, not concept non-existence. The metric therefore does not measure the systems failure to abstain.",
+    "what_survives": "(1) the valid-vs-CONCEPT_LESS link-rate ratio (2.16x at tau=0.85) shows cosine confidence tracks annotatability only weakly; (2) CADEC remains a qualitative demonstration of the lay-clinical surface gap.",
+    "correct_instrument": "A corpus with true CUI-less / NIL annotations (ShARe/CLEF eHealth 2013, SemEval-2014 Task 7) is required to measure forced-linking; DUA-gated, future work."
+  }
+}

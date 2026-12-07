@@ -1,0 +1,202 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "dyspnea",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "I just was feeling just a bit short of breath"
+    },
+    {
+      "id": "N_001",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "I normally have a cough, but I've just been coughing a lot more"
+    },
+    {
+      "id": "N_002",
+      "text": "COPD",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-1",
+      "evidence": "I do have a COPD diagnosis"
+    },
+    {
+      "id": "N_003",
+      "text": "Hyperlipidemia",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-33",
+      "evidence": "I have a like high cholesterol"
+    },
+    {
+      "id": "N_004",
+      "text": "Phlegm Color Change",
+      "type": "SYMPTOM",
+      "turn_id": "P-6",
+      "evidence": "it's been more yellow in color"
+    },
+    {
+      "id": "N_005",
+      "text": "Chest Discomfort",
+      "type": "SYMPTOM",
+      "turn_id": "P-13",
+      "evidence": "I feel some discomfort"
+    },
+    {
+      "id": "N_006",
+      "text": "Ventilin",
+      "type": "TREATMENT",
+      "turn_id": "P-11",
+      "evidence": "I'm on this one called Ventilin"
+    },
+    {
+      "id": "N_007",
+      "text": "Spiriva",
+      "type": "TREATMENT",
+      "turn_id": "P-11",
+      "evidence": "I'm on this other puffer thing. It's called spiriva"
+    },
+    {
+      "id": "N_008",
+      "text": "Torvastatin",
+      "type": "TREATMENT",
+      "turn_id": "P-38",
+      "evidence": "Just a Torva Staten"
+    },
+    {
+      "id": "N_009",
+      "text": "CBC",
+      "type": "PROCEDURE",
+      "turn_id": "D-51",
+      "evidence": "basic blood work like CBC"
+    },
+    {
+      "id": "N_010",
+      "text": "Electrolytes",
+      "type": "PROCEDURE",
+      "turn_id": "D-51",
+      "evidence": "electrolytes"
+    },
+    {
+      "id": "N_011",
+      "text": "ABG",
+      "type": "PROCEDURE",
+      "turn_id": "D-51",
+      "evidence": "ABG's"
+    },
+    {
+      "id": "N_012",
+      "text": "Chest X-ray",
+      "type": "PROCEDURE",
+      "turn_id": "D-51",
+      "evidence": "chest X Ray"
+    },
+    {
+      "id": "N_013",
+      "text": "COVID Swab",
+      "type": "PROCEDURE",
+      "turn_id": "D-51",
+      "evidence": "covid swab"
+    },
+    {
+      "id": "N_014",
+      "text": "Smoking History: 0.5 Packs/Day",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-44",
+      "evidence": "smoking exposure"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_006",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR",
+      "evidence": "prescribed Ventilin for COPD"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_007",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR",
+      "evidence": "prescribed Spiriva for COPD"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_008",
+      "target_id": "N_003",
+      "type": "TAKEN_FOR",
+      "evidence": "prescribed Torvastatin for hyperlipidemia"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_002",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "COPD causes dyspnea"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_002",
+      "target_id": "N_001",
+      "type": "CAUSES",
+      "evidence": "COPD causes cough"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_014",
+      "target_id": "N_002",
+      "type": "CAUSES",
+      "evidence": "Smoking history leads to COPD"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_014",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "Smoking causes chest discomfort"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_000",
+      "target_id": "N_002",
+      "type": "INDICATES",
+      "evidence": "shortness of breath common in COPD"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_001",
+      "target_id": "N_002",
+      "type": "INDICATES",
+      "evidence": "cough related to COPD"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_004",
+      "target_id": "N_002",
+      "type": "INDICATES",
+      "evidence": "phlegm change suggesting COPD exacerbation"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_014",
+      "target_id": "N_002",
+      "type": "INDICATES",
+      "evidence": "smoking linked to COPD"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 9760,
+      "completion_tokens": 3537
+    },
+    "stage2": {
+      "prompt_tokens": 2737,
+      "completion_tokens": 3477
+    },
+    "stage3": {
+      "prompt_tokens": 2218,
+      "completion_tokens": 3420
+    }
+  }
+}

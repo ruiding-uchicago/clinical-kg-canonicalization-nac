@@ -1,0 +1,193 @@
+{
+  "n_graded": 100,
+  "human_vs_ensemble": {
+    "spearman": 0.7679087908790878,
+    "qkappa": 0.6929824561403508,
+    "icc_3k2": 0.8042551650760982,
+    "mean_human": 3.1675,
+    "mean_ensemble": 3.0191666666666666,
+    "mean_abs_diff": 0.5583333333333333
+  },
+  "per_judge": {
+    "gpt": {
+      "spearman": 0.7374589779653071,
+      "qkappa": 0.7142857142857143,
+      "n": 80,
+      "mean_llm": 3.040625
+    },
+    "claude": {
+      "spearman": 0.7258325832583258,
+      "qkappa": 0.6423763042746551,
+      "n": 100,
+      "mean_llm": 2.785
+    },
+    "gemini": {
+      "spearman": 0.7603600360036002,
+      "qkappa": 0.688895979578813,
+      "n": 100,
+      "mean_llm": 3.2475
+    },
+    "grok": {
+      "spearman": 0.7201560156015601,
+      "qkappa": 0.6519210433556574,
+      "n": 100,
+      "mean_llm": 3.0625
+    }
+  },
+  "per_dim": {
+    "correctness": {
+      "spearman": 0.6773837383738373,
+      "qkappa": 0.6483118971061093
+    },
+    "completeness": {
+      "spearman": 0.5210681068106809,
+      "qkappa": 0.5190205509400962
+    },
+    "faithfulness": {
+      "spearman": 0.6512571257125712,
+      "qkappa": 0.6288374433819828
+    },
+    "relevance": {
+      "spearman": 0.5374497449744974,
+      "qkappa": 0.5333050487908357
+    }
+  },
+  "per_condition": {
+    "LCGT": {
+      "n": 20,
+      "spearman": 0.6661654135338345,
+      "mean_h": 2.95,
+      "mean_e": 2.745833333333333
+    },
+    "team6_orig": {
+      "n": 20,
+      "spearman": 0.5804511278195488,
+      "mean_h": 2.925,
+      "mean_e": 2.81875
+    },
+    "team6_NAC0.85": {
+      "n": 20,
+      "spearman": 0.8646616541353382,
+      "mean_h": 3.025,
+      "mean_e": 2.753125
+    },
+    "medspaCy": {
+      "n": 20,
+      "spearman": 0.8466165413533834,
+      "mean_h": 3.475,
+      "mean_e": 3.21875
+    },
+    "team1_orig": {
+      "n": 20,
+      "spearman": 0.7548872180451127,
+      "mean_h": 3.4625,
+      "mean_e": 3.559375
+    }
+  },
+  "hard_disagreements": [
+    {
+      "seq": 6,
+      "condition": "LCGT",
+      "res_id": "RES0215",
+      "qid": "Q7",
+      "h_avg": 1.5,
+      "llm_avg": 2.5833333333333335
+    },
+    {
+      "seq": 8,
+      "condition": "team6_orig",
+      "res_id": "RES0208",
+      "qid": "Q4",
+      "h_avg": 3.0,
+      "llm_avg": 1.625
+    },
+    {
+      "seq": 9,
+      "condition": "team6_NAC0.85",
+      "res_id": "RES0199",
+      "qid": "Q1",
+      "h_avg": 2.5,
+      "llm_avg": 1.125
+    },
+    {
+      "seq": 20,
+      "condition": "team6_orig",
+      "res_id": "RES0198",
+      "qid": "Q5",
+      "h_avg": 2.25,
+      "llm_avg": 1.1875
+    },
+    {
+      "seq": 25,
+      "condition": "team6_orig",
+      "res_id": "RES0203",
+      "qid": "Q5",
+      "h_avg": 1.75,
+      "llm_avg": 3.0625
+    },
+    {
+      "seq": 28,
+      "condition": "team6_orig",
+      "res_id": "RES0206",
+      "qid": "Q4",
+      "h_avg": 3.0,
+      "llm_avg": 4.5625
+    },
+    {
+      "seq": 34,
+      "condition": "team1_orig",
+      "res_id": "RES0205",
+      "qid": "Q7",
+      "h_avg": 2.25,
+      "llm_avg": 3.75
+    },
+    {
+      "seq": 37,
+      "condition": "team1_orig",
+      "res_id": "RES0215",
+      "qid": "Q5",
+      "h_avg": 4.25,
+      "llm_avg": 2.5625
+    },
+    {
+      "seq": 49,
+      "condition": "team6_orig",
+      "res_id": "RES0209",
+      "qid": "Q2",
+      "h_avg": 4.5,
+      "llm_avg": 3.1875
+    },
+    {
+      "seq": 50,
+      "condition": "medspaCy",
+      "res_id": "RES0208",
+      "qid": "Q3",
+      "h_avg": 5.0,
+      "llm_avg": 3.6875
+    },
+    {
+      "seq": 54,
+      "condition": "medspaCy",
+      "res_id": "RES0208",
+      "qid": "Q5",
+      "h_avg": 3.75,
+      "llm_avg": 2.4375
+    },
+    {
+      "seq": 63,
+      "condition": "LCGT",
+      "res_id": "RES0212",
+      "qid": "Q6",
+      "h_avg": 2.75,
+      "llm_avg": 1.1666666666666667
+    },
+    {
+      "seq": 99,
+      "condition": "LCGT",
+      "res_id": "RES0212",
+      "qid": "Q1",
+      "h_avg": 4.25,
+      "llm_avg": 2.75
+    }
+  ]
+}

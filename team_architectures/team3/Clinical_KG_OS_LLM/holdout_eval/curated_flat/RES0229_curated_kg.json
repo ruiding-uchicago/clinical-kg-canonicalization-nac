@@ -1,0 +1,195 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "brief collapse",
+      "type": "SYMPTOM",
+      "evidence": "I almost passed out at work",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "brief shaking",
+      "type": "SYMPTOM",
+      "evidence": "had a little shaking",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "missed meal",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I had skipped breakfast",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_004",
+      "text": "lightheadedness",
+      "type": "SYMPTOM",
+      "evidence": "I felt sweaty, lightheaded",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_005",
+      "text": "sweating",
+      "type": "SYMPTOM",
+      "evidence": "I felt sweaty",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_006",
+      "text": "absent post-event confusion",
+      "type": "SYMPTOM",
+      "evidence": "No, not really. I knew where I was right away",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_007",
+      "text": "absent tongue bite",
+      "type": "SYMPTOM",
+      "evidence": "Absent tongue bite",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_008",
+      "text": "chest pain (absent)",
+      "type": "SYMPTOM",
+      "evidence": "Chest pain is absent",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_009",
+      "text": "near-syncope",
+      "type": "DIAGNOSIS",
+      "evidence": "near-syncope from low blood sugar or dehydration is plausible",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_010",
+      "text": "possible hypoglycemia",
+      "type": "DIAGNOSIS",
+      "evidence": "from low blood sugar",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_011",
+      "text": "dehydration",
+      "type": "DIAGNOSIS",
+      "evidence": "or dehydration is plausible",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_012",
+      "text": "seizure",
+      "type": "DIAGNOSIS",
+      "evidence": "seizure is still part of the differential",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_013",
+      "text": "arrhythmia",
+      "type": "DIAGNOSIS",
+      "evidence": "screen for a rhythm problem",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_014",
+      "text": "blood glucose",
+      "type": "PROCEDURE",
+      "evidence": "check your blood glucose",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_015",
+      "text": "electrolytes",
+      "type": "PROCEDURE",
+      "evidence": "and electrolytes",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_016",
+      "text": "ECG",
+      "type": "PROCEDURE",
+      "evidence": "do an ECG",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_017",
+      "text": "eat regular meals",
+      "type": "TREATMENT",
+      "evidence": "Eat regular meals",
+      "turn_id": "D-20"
+    },
+    {
+      "id": "N_018",
+      "text": "hydration",
+      "type": "TREATMENT",
+      "evidence": "hydrate",
+      "turn_id": "D-20"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "near-syncope from low blood sugar or dehydration is plausible",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_010",
+      "type": "INDICATES",
+      "evidence": "Based on the missed meal",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "standing, sweating, and quick recovery, near-syncope",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_009",
+      "type": "INDICATES",
+      "evidence": "standing, sweating, and quick recovery, near-syncope",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "seizure is still part of the differential",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_010",
+      "type": "RULES_OUT",
+      "evidence": "check your blood glucose",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_013",
+      "type": "RULES_OUT",
+      "evidence": "ECG to screen for a rhythm problem",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_010",
+      "type": "TAKEN_FOR",
+      "evidence": "Eat regular meals",
+      "turn_id": "D-20"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "hydrate",
+      "turn_id": "D-20"
+    }
+  ]
+}

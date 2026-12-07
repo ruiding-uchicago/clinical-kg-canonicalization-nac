@@ -1,0 +1,125 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "I lost my sense of smell yesterday",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "COVID exposure",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "a coworker tested positive for COVID",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "nasal congestion",
+      "type": "SYMPTOM",
+      "evidence": "Mild congestion started two days ago",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_004",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "A mild dry cough",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "Absent fever",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_006",
+      "text": "no shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "No shortness of breath",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_007",
+      "text": "possible COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "makes COVID-19 possible",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_008",
+      "text": "viral upper respiratory infection",
+      "type": "DIAGNOSIS",
+      "evidence": "A viral upper respiratory infection can cause congestion and smell changes too",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_009",
+      "text": "COVID test",
+      "type": "PROCEDURE",
+      "evidence": "I recommend a COVID test",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_010",
+      "text": "self-isolation",
+      "type": "TREATMENT",
+      "evidence": "self-isolation while the result is pending",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_011",
+      "text": "fluids and rest",
+      "type": "TREATMENT",
+      "evidence": "fluids, rest",
+      "turn_id": "D-17"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_007",
+      "type": "INDICATES",
+      "evidence": "Loss of smell after a COVID exposure makes COVID-19 possible",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_007",
+      "type": "INDICATES",
+      "evidence": "after a COVID exposure makes COVID-19 possible",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "A viral upper respiratory infection can cause congestion and smell changes too",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_007",
+      "type": "RULES_OUT",
+      "evidence": "COVID testing is important here",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_007",
+      "type": "TAKEN_FOR",
+      "evidence": "self-isolation while the result is pending",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR",
+      "evidence": "fluids, rest",
+      "turn_id": "D-17"
+    }
+  ]
+}

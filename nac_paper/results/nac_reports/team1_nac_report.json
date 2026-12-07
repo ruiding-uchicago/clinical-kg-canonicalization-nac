@@ -1,0 +1,123 @@
+{
+  "unified_in": "/home/ruiding/Hackathon2026/participant_submissions/team1_extracted/LLM_team1/Clinical_KG_OS_LLM/team1_unified/unified_graph_team1_kg.json",
+  "kb": "/home/ruiding/Hackathon2026/nac_paper/code/curator_kb.json",
+  "threshold": 0.85,
+  "negation_check": true,
+  "n_nodes_scanned": 268,
+  "n_no_curator_for_type": 0,
+  "n_below_threshold": 106,
+  "n_already_canonical": 147,
+  "n_rejected_negation": 1,
+  "n_rewritten": 14,
+  "rewrites": [
+    {
+      "node_id": "E_0003",
+      "type": "SYMPTOM",
+      "text_original": "absent cough",
+      "text_canonical": "absent nausea",
+      "cosine": 0.8611
+    },
+    {
+      "node_id": "E_0008",
+      "type": "SYMPTOM",
+      "text_original": "absent loss of taste",
+      "text_canonical": "absent loss of taste/smell",
+      "cosine": 0.929
+    },
+    {
+      "node_id": "E_0009",
+      "type": "SYMPTOM",
+      "text_original": "absent pain",
+      "text_canonical": "absent joint pain",
+      "cosine": 0.9146
+    },
+    {
+      "node_id": "E_0059",
+      "type": "SYMPTOM",
+      "text_original": "absent loss of smell",
+      "text_canonical": "absent loss of taste/smell",
+      "cosine": 0.9158
+    },
+    {
+      "node_id": "E_0064",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "cholesterol",
+      "text_canonical": "high cholesterol",
+      "cosine": 0.8845
+    },
+    {
+      "node_id": "E_0094",
+      "type": "SYMPTOM",
+      "text_original": "difficulty taking deep breaths",
+      "text_canonical": "difficulty deep breathing",
+      "cosine": 0.9648
+    },
+    {
+      "node_id": "E_0136",
+      "type": "SYMPTOM",
+      "text_original": "green-yellow sputum",
+      "text_canonical": "green sputum",
+      "cosine": 0.8818
+    },
+    {
+      "node_id": "E_0142",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "sick contact",
+      "text_canonical": "sick contact exposure",
+      "cosine": 0.9207
+    },
+    {
+      "node_id": "E_0173",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family hx asthma (sister)",
+      "text_canonical": "family hx asthma (cousin)",
+      "cosine": 0.8701
+    },
+    {
+      "node_id": "E_0181",
+      "type": "SYMPTOM",
+      "text_original": "post-nasal drip",
+      "text_canonical": "post nasal drip",
+      "cosine": 0.9731
+    },
+    {
+      "node_id": "E_0212",
+      "type": "TREATMENT",
+      "text_original": "moisturizing cream",
+      "text_canonical": "moisturizing creams",
+      "cosine": 0.9565
+    },
+    {
+      "node_id": "E_0213",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "cat allergy",
+      "text_canonical": "possible cat allergy",
+      "cosine": 0.8783
+    },
+    {
+      "node_id": "E_0227",
+      "type": "TREATMENT",
+      "text_original": "multivitamins",
+      "text_canonical": "multivitamin",
+      "cosine": 0.9668
+    },
+    {
+      "node_id": "E_0256",
+      "type": "SYMPTOM",
+      "text_original": "skin soreness",
+      "text_canonical": "soreness",
+      "cosine": 0.8777
+    }
+  ],
+  "rejected_by_negation": [
+    {
+      "node_id": "E_0038",
+      "type": "SYMPTOM",
+      "text_original": "absent runny nose",
+      "text_proposed": "runny nose",
+      "cosine": 0.8559,
+      "student_is_negative": true,
+      "label_is_negative": false
+    }
+  ]
+}

@@ -1,0 +1,337 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "headache",
+      "turn_id": "P-1",
+      "evidence": "headache and cough four days ago"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-1",
+      "evidence": "headache and cough four days ago"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "nausea",
+      "turn_id": "P-1",
+      "evidence": "started getting some nausea"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "vomiting",
+      "turn_id": "P-1",
+      "evidence": "started getting some... vomiting"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "diarrhea",
+      "turn_id": "P-1",
+      "evidence": "and diarrhea"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-19",
+      "evidence": "just a little bit tired"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "loss of smell",
+      "turn_id": "P-24",
+      "evidence": "kind of losing my smell"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent shortness of breath",
+      "turn_id": "P-14",
+      "evidence": "no, not really"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent wheezing",
+      "turn_id": "P-15",
+      "evidence": "no, no wheezing"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-16",
+      "evidence": "No"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-18",
+      "evidence": "No"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "absent chills",
+      "turn_id": "P-18",
+      "evidence": "No"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "absent joint pain",
+      "turn_id": "P-27",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "absent muscle ache",
+      "turn_id": "P-27",
+      "evidence": "Uh no"
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "absent blood in stool",
+      "turn_id": "P-29",
+      "evidence": "I haven't seen any blood"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "absent dehydration",
+      "turn_id": "P-30",
+      "evidence": "No, I've been trying to keep hydrated"
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "absent nasal congestion",
+      "turn_id": "P-23",
+      "evidence": "No, nothing like that"
+    },
+    {
+      "id": "N_018",
+      "type": "SYMPTOM",
+      "text": "absent runny nose",
+      "turn_id": "P-23",
+      "evidence": "No, nothing like that"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-42",
+      "evidence": "No"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "up to date with immunizations",
+      "turn_id": "P-39",
+      "evidence": "Yep"
+    },
+    {
+      "id": "N_021",
+      "type": "MEDICAL_HISTORY",
+      "text": "car dealership",
+      "turn_id": "P-48",
+      "evidence": "I work at a car dealership"
+    },
+    {
+      "id": "N_022",
+      "type": "MEDICAL_HISTORY",
+      "text": "no known allergies",
+      "turn_id": "P-40",
+      "evidence": "No, not that I know"
+    },
+    {
+      "id": "N_023",
+      "type": "MEDICAL_HISTORY",
+      "text": "marijuana use",
+      "turn_id": "P-43",
+      "evidence": "I’ve tried a couple times"
+    },
+    {
+      "id": "N_024",
+      "type": "TREATMENT",
+      "text": "Tylenol",
+      "turn_id": "P-3",
+      "evidence": "when I take some Tylenol"
+    },
+    {
+      "id": "N_025",
+      "type": "TREATMENT",
+      "text": "Tylenol",
+      "turn_id": "D-52",
+      "evidence": "taking antipyretics like Tylenol"
+    },
+    {
+      "id": "N_026",
+      "type": "TREATMENT",
+      "text": "NSAIDs",
+      "turn_id": "D-52",
+      "evidence": "take Tylenol or anseads for muscle ache"
+    },
+    {
+      "id": "N_027",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-52",
+      "evidence": "you should isolate for 14 days"
+    },
+    {
+      "id": "N_028",
+      "type": "TREATMENT",
+      "text": "hydration",
+      "turn_id": "D-52",
+      "evidence": "making sure you're well hydrated"
+    },
+    {
+      "id": "N_029",
+      "type": "DIAGNOSIS",
+      "text": "COVID-19",
+      "turn_id": "D-52",
+      "evidence": "rule out as covid"
+    },
+    {
+      "id": "N_030",
+      "type": "DIAGNOSIS",
+      "text": "viral illness",
+      "turn_id": "D-52",
+      "evidence": "another viral illness"
+    },
+    {
+      "id": "N_031",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-52",
+      "evidence": "we'll take a swab"
+    },
+    {
+      "id": "N_032",
+      "type": "LOCATION",
+      "text": "forehead",
+      "turn_id": "P-5",
+      "evidence": "forehead in the top of my head"
+    },
+    {
+      "id": "N_033",
+      "type": "LOCATION",
+      "text": "top of head",
+      "turn_id": "P-5",
+      "evidence": "forehead in the top of my head"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "feeling sick",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "SYMPTOM",
+      "text": "absent dizziness",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "A2_N_003",
+      "type": "SYMPTOM",
+      "text": "absent decreased appetite",
+      "turn_id": "P-31"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_029",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_030",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_030",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_029",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_030",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_030",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_032",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_033",
+      "type": "LOCATED_AT"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 33,
+    "agent2_added": 3
+  },
+  "_usage": {
+    "prompt_tokens": 21018,
+    "completion_tokens": 14584
+  }
+}

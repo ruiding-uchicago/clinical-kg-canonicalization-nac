@@ -1,0 +1,55 @@
+{
+  "patient_id": "RES0206",
+  "most_likely_diagnosis": "COPD Exacerbation",
+  "summary": "The patient's symptoms of cough, sputum production with blood, shortness of breath, and history of COPD suggest a COPD exacerbation. The presence of fever and runny nose initially raised concern for COVID-19, but it has been ruled out. The patient's medical history and smoking habits also support this diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "COPD Exacerbation",
+      "probability": 0.65,
+      "reasoning": "The patient's symptoms of cough, sputum production with blood, and shortness of breath are consistent with a COPD exacerbation. The history of COPD and smoking habits also support this diagnosis.",
+      "supporting_evidence": [
+        "cough \u2192 copd exacerbation",
+        "sputum \u2192 copd exacerbation",
+        "blood \u2192 copd exacerbation",
+        "shortness of breath \u2192 copd exacerbation"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "COVID-19",
+      "probability": 0.25,
+      "reasoning": "The patient's symptoms of fever and runny nose initially raised concern for COVID-19, but it has been ruled out.",
+      "supporting_evidence": [
+        "fever \u2192 covid-19",
+        "runny nose \u2192 covid-19"
+      ],
+      "against_evidence": [
+        "covid swab"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Infection",
+      "probability": 0.1,
+      "reasoning": "The patient's symptoms of fever and sputum production could be consistent with an infection, but the presence of COPD exacerbation symptoms makes this less likely.",
+      "supporting_evidence": [
+        "fever"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Repeat vital signs to monitor for improvement or deterioration",
+    "Continue treatment for COPD exacerbation and monitor for response",
+    "Consider further investigation with labs or imaging if symptoms persist"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "Based on the patient's symptoms and medical history, a diagnosis of COPD exacerbation is highly likely.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.7,
+    "kg_nodes_used": 24
+  }
+}

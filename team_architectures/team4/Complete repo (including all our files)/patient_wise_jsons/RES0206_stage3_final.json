@@ -1,0 +1,237 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "COPD",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-1",
+      "evidence": "I have COPD"
+    },
+    {
+      "id": "N_001",
+      "text": "COPD Exacerbation",
+      "type": "DIAGNOSIS",
+      "turn_id": "D-43",
+      "evidence": "likely COPD exacerbation"
+    },
+    {
+      "id": "N_002",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "coughing more often"
+    },
+    {
+      "id": "N_003",
+      "text": "dyspnea",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "harder to breathe"
+    },
+    {
+      "id": "N_004",
+      "text": "sinus pressure",
+      "type": "SYMPTOM",
+      "turn_id": "P-12",
+      "evidence": "like pressure in the sinus area"
+    },
+    {
+      "id": "N_005",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "feeling hot, possible fever"
+    },
+    {
+      "id": "N_006",
+      "text": "Hypertension",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-22",
+      "evidence": "high blood pressure"
+    },
+    {
+      "id": "N_007",
+      "text": "Inhaler",
+      "type": "TREATMENT",
+      "turn_id": "P-26",
+      "evidence": "puffers, albuterol"
+    },
+    {
+      "id": "N_008",
+      "text": "Smoking History",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-40",
+      "evidence": "smoked 1/2 pack a day for 20 years"
+    },
+    {
+      "id": "N_009",
+      "text": "hemoptysis",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "coughing up blood"
+    },
+    {
+      "id": "N_010",
+      "text": "sputum production",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "green yellowy sputum"
+    },
+    {
+      "id": "N_011",
+      "text": "Pneumonia",
+      "type": "DIAGNOSIS",
+      "turn_id": "D-43",
+      "evidence": "suspected pneumonia"
+    },
+    {
+      "id": "N_012",
+      "text": "COVID-19 Testing",
+      "type": "PROCEDURE",
+      "turn_id": "D-43",
+      "evidence": "COVID swab"
+    },
+    {
+      "id": "N_013",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "turn_id": "P-14",
+      "evidence": "a little bit, yeah"
+    },
+    {
+      "id": "N_014",
+      "text": "chest tightness",
+      "type": "SYMPTOM",
+      "turn_id": "P-4",
+      "evidence": "trickier to do that"
+    },
+    {
+      "id": "N_015",
+      "text": "No Allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-29",
+      "evidence": "no allergies"
+    },
+    {
+      "id": "N_016",
+      "text": "No Drug Allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-30",
+      "evidence": "no drug allergies"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_007",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "prescribed albuterol / COPD exacerbation"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_000",
+      "target_id": "N_001",
+      "type": "CAUSES",
+      "evidence": "COPD leads to exacerbation"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_008",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "smoking history / COPD development"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_007",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR",
+      "evidence": "inhaler for cough"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_007",
+      "target_id": "N_003",
+      "type": "TAKEN_FOR",
+      "evidence": "inhaler缓解dyspnea"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_007",
+      "target_id": "N_010",
+      "type": "TAKEN_FOR",
+      "evidence": "inhaler helps produce sputum"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_007",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "inhaler缓解chest tightness"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_002",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "cough indicates COPD exacerbation"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_003",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "dyspnea indicates COPD exacerbation"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_005",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "fever indicates COPD exacerbation"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_008",
+      "target_id": "N_000",
+      "type": "INDICATES",
+      "evidence": "smoking history indicates COPD"
+    },
+    {
+      "id": "E_011",
+      "source_id": "N_009",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "hemoptysis indicates COPD exacerbation"
+    },
+    {
+      "id": "E_012",
+      "source_id": "N_010",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "sputum production indicates COPD exacerbation"
+    },
+    {
+      "id": "E_013",
+      "source_id": "N_014",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "chest tightness indicates COPD exacerbation"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 9665,
+      "completion_tokens": 5689
+    },
+    "stage2": {
+      "prompt_tokens": 2913,
+      "completion_tokens": 3628
+    },
+    "stage3": {
+      "prompt_tokens": 2488,
+      "completion_tokens": 5025
+    }
+  }
+}

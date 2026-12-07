@@ -1,0 +1,61 @@
+{
+  "patient_id": "RES0199",
+  "most_likely_diagnosis": "Viral Illness",
+  "summary": "The patient presents with a constellation of symptoms suggestive of a viral illness, including fatigue, headache, cough, diarrhea, nausea, and vomiting. The loss of smell is also consistent with a viral etiology. However, the absence of fever and shortness of breath makes COVID-19 less likely.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Viral Illness",
+      "probability": 0.6,
+      "reasoning": "The patient's symptoms are typical for a viral illness, including gastrointestinal and respiratory manifestations. The absence of fever and shortness of breath makes COVID-19 less likely.",
+      "supporting_evidence": [
+        "fatigue",
+        "headache",
+        "cough",
+        "diarrhea",
+        "nausea"
+      ],
+      "against_evidence": [
+        "absence of fever"
+      ]
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Gastroenteritis",
+      "probability": 0.3,
+      "reasoning": "The patient's gastrointestinal symptoms, including diarrhea and nausea, are consistent with gastroenteritis. However, the presence of respiratory symptoms limits this diagnosis.",
+      "supporting_evidence": [
+        "diarrhea",
+        "nausea"
+      ],
+      "against_evidence": [
+        "presence of cough"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Influenza",
+      "probability": 0.1,
+      "reasoning": "The patient's symptoms, including fatigue and headache, are consistent with influenza. However, the absence of fever makes this diagnosis less likely.",
+      "supporting_evidence": [
+        "fatigue",
+        "headache"
+      ],
+      "against_evidence": [
+        "absence of fever"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a thorough physical examination to assess for other potential causes of symptoms",
+    "Consider ordering laboratory tests, such as stool studies or respiratory viral panel, to aid in diagnosis",
+    "Continue supportive care and hydration"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms and medical history. However, the absence of fever and shortness of breath makes COVID-19 less likely, and further testing may be necessary to confirm the diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.1,
+    "kg_nodes_used": 23
+  }
+}

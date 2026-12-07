@@ -1,0 +1,17 @@
+\begin{table}[h]
+\centering\small
+\begin{tabular}{lll}
+\toprule
+Condition / metric & Catches & Notes \\
+\midrule
+NAC@0.85 polarity check, 7 KGs & 6 / 7 KGs & per-KG: team1:\,1, team2:\,2, team3:\,1, team6:\,1, medspaCy:\,1 \\
+NAC@0.70 polarity check, 5 KGs & 34 / 5 KGs & per-KG: team1:\,5, team2:\,15, team3:\,5, team4:\,7, team5:\,2 \\
+\midrule
+medspaCy ConText baseline & 0 / 6 & \textit{absent} / \textit{denied} / \textit{denies} / \textit{without} / \textit{never} / \textit{non-} not in trigger list \\
+\midrule
+Empirical FP rate (8 KGs) & 1 / 289 (0.3\%) & 289 lexical-trigger hits: 277 TN, 11 conversational-filler (extractor-side), 1 \textit{non-} \\
+\bottomrule
+\end{tabular}
+\caption{Polarity-check empirical performance. At standard $\tau=0.85$, the 33-trigger lexical check blocks 6 medically-incorrect rewrites across 7 KGs (all \texttt{absent X $\to$ X} anti-pattern). At aggressive $\tau=0.70$, the check fires 34 times across 5 cross-team KGs; all inspected catches are correct rejections. Off-the-shelf medspaCy ConText \texttt{NEGATED\_EXISTENCE} catches 0/6 of the $\tau=0.85$ flips because its trigger list omits the span-internal negation lexicon used here. Empirical FP rate is 0.3\% (1/289 hits across 8 KGs).}
+\label{tab:polarity}
+\end{table}

@@ -1,0 +1,52 @@
+{
+  "patient_id": "RES0211",
+  "most_likely_diagnosis": "Common Cold",
+  "summary": "The patient presents with symptoms consistent with a common cold, including dry cough, scratchy throat, head pounding, headache, and feeling hot. These symptoms are typical of a viral upper respiratory tract infection. The absence of other systemic symptoms such as nausea or joint ache also supports this diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Common Cold",
+      "probability": 0.65,
+      "reasoning": "The patient's symptoms are classic for a common cold, with multiple upper respiratory tract symptoms present. The absence of other systemic symptoms and the presence of typical viral illness symptoms support this diagnosis.",
+      "supporting_evidence": [
+        "dry cough",
+        "scratchy throat",
+        "head pounding"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Viral Illness",
+      "probability": 0.25,
+      "reasoning": "The patient's symptoms could also be consistent with a broader viral illness, given the presence of fever and malaise. However, the specific upper respiratory tract symptoms are more typical of a common cold.",
+      "supporting_evidence": [
+        "feeling hot",
+        "malaise"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Allergic Rhinitis",
+      "probability": 0.1,
+      "reasoning": "The patient's history of allergies and eczema, combined with the presence of post-nasal drip, could suggest allergic rhinitis. However, this diagnosis is less likely given the absence of other typical symptoms such as nasal congestion or eye symptoms.",
+      "supporting_evidence": [
+        "post-nasal drip"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Obtain a throat swab to rule out streptococcal pharyngitis",
+    "Consider obtaining a rapid influenza test if the patient's symptoms persist or worsen",
+    "Prescribe symptomatic treatment such as acetaminophen or ibuprofen for fever and pain"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "The differential diagnosis is based on the patient's specific symptoms and medical history, with a high degree of confidence in the most likely diagnosis.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.8,
+    "kg_nodes_used": 23
+  }
+}

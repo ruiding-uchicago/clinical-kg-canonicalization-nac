@@ -1,0 +1,323 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "cough lasting two weeks",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] I've had this cough for the past two weeks",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_002",
+      "text": "whitish clear mucus",
+      "type": "SYMPTOM",
+      "evidence": "[P-6] there was this like whitish clear kind of mucus",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_003",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-5] Is this a dry cough that you're experiencing",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_004",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] I did initially um for the first two or three days",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_005",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] I have like had all those flu symptoms for the first couple of days",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_006",
+      "text": "chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] Did you have any chest pain at any point",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_007",
+      "text": "chest soreness",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] my chest hurts a little bit",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_008",
+      "text": "absent fevers",
+      "type": "SYMPTOM",
+      "evidence": "[P-12] Have you noticed any fevers",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_009",
+      "text": "absent difficulty breathing",
+      "type": "SYMPTOM",
+      "evidence": "[P-11] Are you experiencing any difficulty breathing",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_010",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] Have you had any nausea or vomiting",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_011",
+      "text": "absent belly pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-20] any belly pain",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_012",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "[P-35] I have had the covid test and I don't have it",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_013",
+      "text": "physical exam",
+      "type": "PROCEDURE",
+      "evidence": "[D-37] I'll do a quick physical exam",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_014",
+      "text": "annual cold",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-3] I usually get a cold once a year",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_015",
+      "text": "acid reflux",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-22] I've got acid reflux",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_016",
+      "text": "anxiety",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-22] I also have anxiety",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_017",
+      "text": "hay fever",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-27] Just hay fever",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_018",
+      "text": "avoid acidic foods",
+      "type": "TREATMENT",
+      "evidence": "[P-25] I'm just trying to avoid the foods that make things worse for me",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_019",
+      "text": "alcohol consumption",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-32] Um occasionally. On Christmas.",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_020",
+      "text": "hospital work",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-34] I’m a clerk at the hospital",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_021",
+      "text": "productive cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-6] there was this like whitish clear kind of mucus",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_022",
+      "text": "chronic cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] I've had this cough for the past two weeks and it just doesn't go",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_023",
+      "text": "past anxiety medication",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-24] I used to take something for anxiety two three years ago",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_024",
+      "text": "healthcare worker status",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-34] I’m a clerk at the hospital",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_025",
+      "text": "negative COVID test result",
+      "type": "LAB_RESULT",
+      "evidence": "[P-35] I have had the covid test and I don't have it",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_026",
+      "text": "heart auscultation",
+      "type": "PROCEDURE",
+      "evidence": "[D-37] I'll do a quick physical exam... listen to your heart",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_027",
+      "text": "lung auscultation",
+      "type": "PROCEDURE",
+      "evidence": "[D-37] I'll do a quick physical exam... listen to your lungs",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_028",
+      "text": "chest physical exam",
+      "type": "PROCEDURE",
+      "evidence": "[D-37] I'll do a quick physical exam",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_029",
+      "text": "chest pain triggered by coughing",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] sometimes when I'm coughing too much my chest hurts a little bit",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_030",
+      "text": "avoidance of chocolate",
+      "type": "TREATMENT",
+      "evidence": "[P-25] I quite like acidic foods and chocolates and things like that",
+      "turn_id": "P-25"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_022",
+      "type": "CAUSES",
+      "evidence": "[P-2] I've had this cough for the past two weeks and it just doesn't go.",
+      "turn_id": "P-2"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "[P-3] I usually get a cold once a year or so. [P-14] I have like had all those flu symptoms... runny nose",
+      "turn_id": "P-14"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_016",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-24] I used to take something for anxiety two three years ago.",
+      "turn_id": "P-24"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-25] I just avoid the foods that make things worse for me",
+      "turn_id": "P-25"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_015",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-25] I quite like acidic foods and chocolates",
+      "turn_id": "P-25"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_012",
+      "type": "RULES_OUT",
+      "evidence": "[P-35] I have had the covid test and I don't have it",
+      "turn_id": "P-35"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_012",
+      "type": "RULES_OUT",
+      "evidence": "[P-12] Uhm, no.",
+      "turn_id": "P-12"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_029",
+      "type": "CAUSES",
+      "evidence": "[P-15] No, but I guess like sometimes when I'm coughing too much my chest hurts a little bit.",
+      "turn_id": "P-15"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_003",
+      "type": "CAUSES",
+      "evidence": "[P-6] maybe for the first four or five days there was this like whitish clear kind of mucus that was coming up and then after that was a a dry cough.",
+      "turn_id": "P-6"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_024",
+      "type": "INDICATES",
+      "evidence": "[P-34] I’m a clerk at the hospital.",
+      "turn_id": "P-34"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-37] I'll do a quick listen to your heart",
+      "turn_id": "D-37"
+    },
+    {
+      "source_id": "N_027",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-37] listen to your heart and lungs",
+      "turn_id": "D-37"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_013",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-37] I'll do a quick physical exam",
+      "turn_id": "D-37"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_007",
+      "type": "INDICATES",
+      "evidence": "[P-15] No, but I guess like sometimes when I'm coughing too much my chest hurts a little bit. [P-16] Yeah.",
+      "turn_id": "P-16"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 22280,
+    "completion_tokens": 66146
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

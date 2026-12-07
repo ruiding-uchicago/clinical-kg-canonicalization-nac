@@ -1,0 +1,154 @@
+{
+  "method": "v9_node_three_agent",
+  "agent1": "z-ai/glm-4.7-flash",
+  "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+  "agent3": "qwen/qwen3-14b",
+  "total_tokens": {
+    "prompt": 411909,
+    "completion": 266796
+  },
+  "success": 20,
+  "failed": 0,
+  "details": [
+    {
+      "res_id": "RES0198",
+      "nodes": 26,
+      "edges": 10,
+      "prompt_tokens": 19040,
+      "completion_tokens": 9710
+    },
+    {
+      "res_id": "RES0199",
+      "nodes": 36,
+      "edges": 14,
+      "prompt_tokens": 21018,
+      "completion_tokens": 14584
+    },
+    {
+      "res_id": "RES0200",
+      "nodes": 55,
+      "edges": 13,
+      "prompt_tokens": 22373,
+      "completion_tokens": 10824
+    },
+    {
+      "res_id": "RES0201",
+      "nodes": 28,
+      "edges": 17,
+      "prompt_tokens": 19954,
+      "completion_tokens": 10224
+    },
+    {
+      "res_id": "RES0202",
+      "nodes": 32,
+      "edges": 17,
+      "prompt_tokens": 21823,
+      "completion_tokens": 8216
+    },
+    {
+      "res_id": "RES0203",
+      "nodes": 19,
+      "edges": 5,
+      "prompt_tokens": 18970,
+      "completion_tokens": 12172
+    },
+    {
+      "res_id": "RES0204",
+      "nodes": 34,
+      "edges": 2,
+      "prompt_tokens": 19782,
+      "completion_tokens": 13524
+    },
+    {
+      "res_id": "RES0205",
+      "nodes": 31,
+      "edges": 12,
+      "prompt_tokens": 19643,
+      "completion_tokens": 10811
+    },
+    {
+      "res_id": "RES0206",
+      "nodes": 43,
+      "edges": 19,
+      "prompt_tokens": 21459,
+      "completion_tokens": 14651
+    },
+    {
+      "res_id": "RES0207",
+      "nodes": 21,
+      "edges": 5,
+      "prompt_tokens": 18561,
+      "completion_tokens": 13803
+    },
+    {
+      "res_id": "RES0208",
+      "nodes": 43,
+      "edges": 20,
+      "prompt_tokens": 21053,
+      "completion_tokens": 17700
+    },
+    {
+      "res_id": "RES0209",
+      "nodes": 21,
+      "edges": 9,
+      "prompt_tokens": 19862,
+      "completion_tokens": 14377
+    },
+    {
+      "res_id": "RES0210",
+      "nodes": 23,
+      "edges": 3,
+      "prompt_tokens": 19901,
+      "completion_tokens": 10495
+    },
+    {
+      "res_id": "RES0211",
+      "nodes": 30,
+      "edges": 5,
+      "prompt_tokens": 21788,
+      "completion_tokens": 14715
+    },
+    {
+      "res_id": "RES0212",
+      "nodes": 43,
+      "edges": 3,
+      "prompt_tokens": 21415,
+      "completion_tokens": 17167
+    },
+    {
+      "res_id": "RES0213",
+      "nodes": 22,
+      "edges": 6,
+      "prompt_tokens": 20649,
+      "completion_tokens": 14800
+    },
+    {
+      "res_id": "RES0214",
+      "nodes": 29,
+      "edges": 16,
+      "prompt_tokens": 20817,
+      "completion_tokens": 16549
+    },
+    {
+      "res_id": "RES0215",
+      "nodes": 34,
+      "edges": 16,
+      "prompt_tokens": 21975,
+      "completion_tokens": 15557
+    },
+    {
+      "res_id": "RES0216",
+      "nodes": 33,
+      "edges": 13,
+      "prompt_tokens": 21689,
+      "completion_tokens": 13214
+    },
+    {
+      "res_id": "RES0217",
+      "nodes": 23,
+      "edges": 7,
+      "prompt_tokens": 20137,
+      "completion_tokens": 13703
+    }
+  ]
+}

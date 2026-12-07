@@ -1,0 +1,224 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "nasal congestion",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "runny nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "absent cough",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "absent sore throat",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "absent shortness of breath",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "absent chills",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent loss of taste/smell",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent palpitations",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "type 1 diabetes",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "past viral infections",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "daycare exposure",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "cannabis use",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "no alcohol use",
+      "turn_id": "P-36"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-37"
+    },
+    {
+      "id": "N_018",
+      "type": "TREATMENT",
+      "text": "decongestants",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_019",
+      "type": "TREATMENT",
+      "text": "insulin",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_020",
+      "type": "TREATMENT",
+      "text": "Tylenol cold",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_021",
+      "type": "TREATMENT",
+      "text": "hydration",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_022",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_023",
+      "type": "DIAGNOSIS",
+      "text": "COVID-19",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_024",
+      "type": "DIAGNOSIS",
+      "text": "viral infection / common cold",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_025",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_026",
+      "type": "LOCATION",
+      "text": "nose",
+      "turn_id": "P-6"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_024",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_024",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_026",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_026",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_024",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_012",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_024",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_024",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_023",
+      "type": "TAKEN_FOR"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 26,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 19040,
+    "completion_tokens": 9710
+  }
+}

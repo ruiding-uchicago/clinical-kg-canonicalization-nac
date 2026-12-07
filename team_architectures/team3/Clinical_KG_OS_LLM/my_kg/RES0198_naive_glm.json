@@ -1,0 +1,206 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "Type one diabetes",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I have type one diabetes",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_002",
+      "text": "Stuffy nose",
+      "type": "SYMPTOM",
+      "evidence": "stuffiness",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "Runny nose",
+      "type": "SYMPTOM",
+      "evidence": "runny nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "Fatigue",
+      "type": "SYMPTOM",
+      "evidence": "A little bit",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_005",
+      "text": "Nose",
+      "type": "LOCATION",
+      "evidence": "nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_006",
+      "text": "Viral infection",
+      "type": "DIAGNOSIS",
+      "evidence": "most likely a viral infection",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_007",
+      "text": "Common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "viral infection like the common cold",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_008",
+      "text": "Covid",
+      "type": "DIAGNOSIS",
+      "evidence": "symptoms can also be seen in covid patients",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_009",
+      "text": "Swab",
+      "type": "PROCEDURE",
+      "evidence": "get a swab done for you today",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_010",
+      "text": "Supportive care",
+      "type": "TREATMENT",
+      "evidence": "there's not much that we can do besides supportive care",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_011",
+      "text": "Stay hydrated",
+      "type": "TREATMENT",
+      "evidence": "stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_012",
+      "text": "Tylenol cold",
+      "type": "TREATMENT",
+      "evidence": "use over the counter medications uh like Tylenol cold",
+      "turn_id": "D-39"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_002",
+      "target_id": "N_005",
+      "type": "LOCATED_AT",
+      "evidence": "It felt pretty stuffy at first, but now it's mostly running. It's just mostly for my nose.",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_005",
+      "type": "LOCATED_AT",
+      "evidence": "It felt pretty stuffy at first, but now it's mostly running. It's just mostly for my nose.",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "just a stuffy nose in the runny nose it seems like it's most likely a viral infection",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "just a stuffy nose in the runny nose it seems like it's most likely a viral infection",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "viral infection",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "symptoms can also be seen in covid patients",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "symptoms can also be seen in covid patients",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_006",
+      "type": "TAKEN_FOR",
+      "evidence": "there's not much that we can do besides supportive care",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_007",
+      "type": "TAKEN_FOR",
+      "evidence": "common cold... there's not much that we can do besides supportive care",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR",
+      "evidence": "supportive care",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_006",
+      "type": "TAKEN_FOR",
+      "evidence": "stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_007",
+      "type": "TAKEN_FOR",
+      "evidence": "stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR",
+      "evidence": "stay well hydrated",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_006",
+      "type": "TAKEN_FOR",
+      "evidence": "Tylenol cold... to relieve some of your symptoms",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_007",
+      "type": "TAKEN_FOR",
+      "evidence": "Tylenol cold... to relieve some of your symptoms",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR",
+      "evidence": "Tylenol cold... to relieve some of your symptoms",
+      "turn_id": "D-39"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 1953,
+    "completion_tokens": 5001
+  }
+}

@@ -1,0 +1,132 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "evidence": "I've had a runny nose",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "nasal congestion",
+      "type": "SYMPTOM",
+      "evidence": "a stuffy nose for about two days",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "evidence": "I also feel a little tired",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "nose",
+      "type": "LOCATION",
+      "evidence": "Mostly in my nose",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_005",
+      "text": "sick contact - daughter",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "My daughter had a cold last week",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_006",
+      "text": "viral upper respiratory infection",
+      "type": "DIAGNOSIS",
+      "evidence": "most consistent with a mild viral upper respiratory infection",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_007",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "symptoms can overlap with COVID",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_008",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "order a COVID swab",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_009",
+      "text": "fluids and rest",
+      "type": "TREATMENT",
+      "evidence": "fluids, rest",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_010",
+      "text": "saline spray",
+      "type": "TREATMENT",
+      "evidence": "saline spray can help",
+      "turn_id": "D-15"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "This sounds most consistent with a mild viral upper respiratory infection",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_006",
+      "type": "INDICATES",
+      "evidence": "This sounds most consistent with a mild viral upper respiratory infection",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_004",
+      "type": "LOCATED_AT",
+      "evidence": "Mostly in my nose",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_004",
+      "type": "LOCATED_AT",
+      "evidence": "Mostly in my nose",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_006",
+      "type": "CAUSES",
+      "evidence": "I figured I probably caught it from her",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_007",
+      "type": "RULES_OUT",
+      "evidence": "I would still like to order a COVID swab",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_006",
+      "type": "TAKEN_FOR",
+      "evidence": "fluids, rest",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR",
+      "evidence": "saline spray can help with the nasal congestion",
+      "turn_id": "D-15"
+    }
+  ]
+}

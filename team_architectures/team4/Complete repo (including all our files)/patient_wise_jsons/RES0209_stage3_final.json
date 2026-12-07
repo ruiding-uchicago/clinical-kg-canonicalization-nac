@@ -1,0 +1,265 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "Cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "I have been coughing a lot over the past week"
+    },
+    {
+      "id": "N_001",
+      "text": "Dyspnea",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "feeling very short of breath"
+    },
+    {
+      "id": "N_002",
+      "text": "Wheezing",
+      "type": "SYMPTOM",
+      "turn_id": "P-15",
+      "evidence": "I've been wheezing a lot"
+    },
+    {
+      "id": "N_003",
+      "text": "Chest Tightness",
+      "type": "SYMPTOM",
+      "turn_id": "P-20",
+      "evidence": "Do you get it tight in your chest?"
+    },
+    {
+      "id": "N_004",
+      "text": "Asthma",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-2",
+      "evidence": "I was diagnosed when I was eight"
+    },
+    {
+      "id": "N_005",
+      "text": "Bronchodilator",
+      "type": "TREATMENT",
+      "turn_id": "P-4",
+      "evidence": "you use your bronchodilator more"
+    },
+    {
+      "id": "N_006",
+      "text": "COVID-19 Antigen Test",
+      "type": "PROCEDURE",
+      "turn_id": "D-37",
+      "evidence": "we probably will do a covid swab"
+    },
+    {
+      "id": "N_007",
+      "text": "Family History of Asthma",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-32",
+      "evidence": "my sister has asthma too"
+    },
+    {
+      "id": "N_008",
+      "text": "Suspected Allergies",
+      "type": "DIAGNOSIS",
+      "turn_id": "P-12",
+      "evidence": "I think I might have allergies"
+    },
+    {
+      "id": "N_009",
+      "text": "Cold Air Sensitivity",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "cold air makes it worse"
+    },
+    {
+      "id": "N_010",
+      "text": "Exercise-Induced Symptoms",
+      "type": "SYMPTOM",
+      "turn_id": "P-9",
+      "evidence": "use it more after gym during recess"
+    },
+    {
+      "id": "N_011",
+      "text": "Seasonal Allergy Symptoms",
+      "type": "SYMPTOM",
+      "turn_id": "P-11",
+      "evidence": "spring with like pollen and stuff"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_005",
+      "target_id": "N_000",
+      "type": "TAKEN_FOR",
+      "evidence": "bronchodilator use for cough"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_005",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "bronchodilator use for dyspnea"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_005",
+      "target_id": "N_002",
+      "type": "TAKEN_FOR",
+      "evidence": "bronchodilator use for wheezing"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_005",
+      "target_id": "N_003",
+      "type": "TAKEN_FOR",
+      "evidence": "bronchodilator use for chest tightness"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_005",
+      "target_id": "N_004",
+      "type": "TAKEN_FOR",
+      "evidence": "bronchodilator for asthma management"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_006",
+      "target_id": "N_007",
+      "type": "RULES_OUT",
+      "evidence": "covid test rules out allergies"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_006",
+      "target_id": "N_004",
+      "type": "RULES_OUT",
+      "evidence": "covid test rules out asthma"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_004",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "asthma causes cough"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_004",
+      "target_id": "N_001",
+      "type": "CAUSES",
+      "evidence": "asthma causes dyspnea"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_004",
+      "target_id": "N_002",
+      "type": "CAUSES",
+      "evidence": "asthma causes wheezing"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_004",
+      "target_id": "N_003",
+      "type": "CAUSES",
+      "evidence": "asthma causes chest tightness"
+    },
+    {
+      "id": "E_011",
+      "source_id": "N_004",
+      "target_id": "N_008",
+      "type": "CAUSES",
+      "evidence": "asthma causes cold sensitivity"
+    },
+    {
+      "id": "E_012",
+      "source_id": "N_004",
+      "target_id": "N_010",
+      "type": "CAUSES",
+      "evidence": "asthma causes exercise-induced symptoms"
+    },
+    {
+      "id": "E_013",
+      "source_id": "N_007",
+      "target_id": "N_010",
+      "type": "CAUSES",
+      "evidence": "allergies cause seasonal symptoms"
+    },
+    {
+      "id": "E_014",
+      "source_id": "N_000",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "cough suggests asthma"
+    },
+    {
+      "id": "E_015",
+      "source_id": "N_001",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "dyspnea suggests asthma"
+    },
+    {
+      "id": "E_016",
+      "source_id": "N_002",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "wheezing suggests asthma"
+    },
+    {
+      "id": "E_017",
+      "source_id": "N_003",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "chest tightness suggests asthma"
+    },
+    {
+      "id": "E_018",
+      "source_id": "N_004",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "asthma points to allergies"
+    },
+    {
+      "id": "E_019",
+      "source_id": "N_007",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "family history of asthma points to asthma"
+    },
+    {
+      "id": "E_020",
+      "source_id": "N_009",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "cold air sensitivity suggests asthma"
+    },
+    {
+      "id": "E_021",
+      "source_id": "N_010",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "exercise-induced symptoms suggest asthma"
+    },
+    {
+      "id": "E_022",
+      "source_id": "N_011",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "seasonal allergy symptoms suggest asthma"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 8443,
+      "completion_tokens": 3661
+    },
+    "stage2": {
+      "prompt_tokens": 2407,
+      "completion_tokens": 2370
+    },
+    "stage3": {
+      "prompt_tokens": 2642,
+      "completion_tokens": 2567
+    }
+  }
+}

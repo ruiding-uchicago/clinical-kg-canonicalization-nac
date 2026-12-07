@@ -1,0 +1,251 @@
+{
+  "experiment": "C_4llm_secondary_check",
+  "models": [
+    "gpt-5.2",
+    "claude-sonnet-4-5-20250929",
+    "gemini-3-flash-preview",
+    "grok-4-1-fast-reasoning"
+  ],
+  "n_cases": 151,
+  "n_gold_wrong": 38,
+  "n_gold_correct": 113,
+  "per_model": {
+    "gpt": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.5588,
+      "f1": 0.717,
+      "specificity_pass_correct": 0.7345,
+      "false_block_rate": 0.2655,
+      "tp": 38,
+      "fp": 30,
+      "fn": 0,
+      "tn": 83
+    },
+    "claude": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.6032,
+      "f1": 0.7525,
+      "specificity_pass_correct": 0.7788,
+      "false_block_rate": 0.2212,
+      "tp": 38,
+      "fp": 25,
+      "fn": 0,
+      "tn": 88
+    },
+    "gemini": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.5846,
+      "f1": 0.7379,
+      "specificity_pass_correct": 0.7611,
+      "false_block_rate": 0.2389,
+      "tp": 38,
+      "fp": 27,
+      "fn": 0,
+      "tn": 86
+    },
+    "grok": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.6333,
+      "f1": 0.7755,
+      "specificity_pass_correct": 0.8053,
+      "false_block_rate": 0.1947,
+      "tp": 38,
+      "fp": 22,
+      "fn": 0,
+      "tn": 91
+    }
+  },
+  "ensemble": {
+    "any": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.5135,
+      "f1": 0.6786,
+      "specificity_pass_correct": 0.6814,
+      "false_block_rate": 0.3186,
+      "tp": 38,
+      "fp": 36,
+      "fn": 0,
+      "tn": 77
+    },
+    "majority": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.6333,
+      "f1": 0.7755,
+      "specificity_pass_correct": 0.8053,
+      "false_block_rate": 0.1947,
+      "tp": 38,
+      "fp": 22,
+      "fn": 0,
+      "tn": 91
+    },
+    "unanimous": {
+      "catch_recall_on_wrong": 1.0,
+      "precision": 0.6909,
+      "f1": 0.8172,
+      "specificity_pass_correct": 0.8496,
+      "false_block_rate": 0.1504,
+      "tp": 38,
+      "fp": 17,
+      "fn": 0,
+      "tn": 96
+    }
+  },
+  "fleiss_kappa_4llm": 0.8554,
+  "n_complete_4vote": 151,
+  "catch_rate_on_wrong_by_subcategory_majority": {
+    "W": {
+      "n": 19,
+      "caught_by_majority": 19
+    },
+    "P": {
+      "n": 5,
+      "caught_by_majority": 5
+    },
+    "D": {
+      "n": 3,
+      "caught_by_majority": 3
+    },
+    "A": {
+      "n": 6,
+      "caught_by_majority": 6
+    },
+    "B": {
+      "n": 5,
+      "caught_by_majority": 5
+    }
+  },
+  "n_api_errors": 0,
+  "unique_pattern_analysis": {
+    "n_unique_pairs": 103,
+    "n_unique_wrong": 19,
+    "note": "151 cases collapse to 103 unique (orig,canon) pairs; 38 wrong collapse to 19. Duplicate-weighted numbers overstate evidence.",
+    "unique": {
+      "gpt": {
+        "recall": 1.0,
+        "precision": 0.4524,
+        "fbr": 0.2738,
+        "tp": 19,
+        "fp": 23,
+        "fn": 0,
+        "tn": 61
+      },
+      "claude": {
+        "recall": 1.0,
+        "precision": 0.5135,
+        "fbr": 0.2143,
+        "tp": 19,
+        "fp": 18,
+        "fn": 0,
+        "tn": 66
+      },
+      "gemini": {
+        "recall": 1.0,
+        "precision": 0.4872,
+        "fbr": 0.2381,
+        "tp": 19,
+        "fp": 20,
+        "fn": 0,
+        "tn": 64
+      },
+      "grok": {
+        "recall": 1.0,
+        "precision": 0.5278,
+        "fbr": 0.2024,
+        "tp": 19,
+        "fp": 17,
+        "fn": 0,
+        "tn": 67
+      },
+      "ens_majority": {
+        "recall": 1.0,
+        "precision": 0.5278,
+        "fbr": 0.2024,
+        "tp": 19,
+        "fp": 17,
+        "fn": 0,
+        "tn": 67
+      },
+      "ens_unanimous": {
+        "recall": 1.0,
+        "precision": 0.5938,
+        "fbr": 0.1548,
+        "tp": 19,
+        "fp": 13,
+        "fn": 0,
+        "tn": 71
+      }
+    },
+    "fleiss_kappa_unique": 0.841,
+    "recall_wilson95_unique": [
+      0.832,
+      1.0
+    ]
+  },
+  "gold_independence_analysis": {
+    "issue": "31/151 cases (11/38 wrong) take gold from the ACI 3-LLM panel sharing 3 of this experiment's 4 judges",
+    "hackathon_only_unique_human_gold": {
+      "gpt": {
+        "recall": 1.0,
+        "precision": 0.4167,
+        "fbr": 0.28,
+        "tp": 15,
+        "fp": 21,
+        "fn": 0,
+        "tn": 54
+      },
+      "claude": {
+        "recall": 1.0,
+        "precision": 0.4688,
+        "fbr": 0.2267,
+        "tp": 15,
+        "fp": 17,
+        "fn": 0,
+        "tn": 58
+      },
+      "gemini": {
+        "recall": 1.0,
+        "precision": 0.4545,
+        "fbr": 0.24,
+        "tp": 15,
+        "fp": 18,
+        "fn": 0,
+        "tn": 57
+      },
+      "grok": {
+        "recall": 1.0,
+        "precision": 0.4839,
+        "fbr": 0.2133,
+        "tp": 15,
+        "fp": 16,
+        "fn": 0,
+        "tn": 59
+      },
+      "ens_majority": {
+        "recall": 1.0,
+        "precision": 0.4839,
+        "fbr": 0.2133,
+        "tp": 15,
+        "fp": 16,
+        "fn": 0,
+        "tn": 59
+      },
+      "ens_unanimous": {
+        "recall": 1.0,
+        "precision": 0.5556,
+        "fbr": 0.16,
+        "tp": 15,
+        "fp": 12,
+        "fn": 0,
+        "tn": 63
+      }
+    },
+    "n": 90,
+    "n_wrong": 15,
+    "fleiss_kappa": 0.8325,
+    "recall_wilson95": [
+      0.796,
+      1.0
+    ],
+    "conclusion": "recall remains 1.000 on the clean human-gold cut; precision falls to 0.484 (majority)"
+  }
+}

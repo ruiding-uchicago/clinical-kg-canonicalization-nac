@@ -1,0 +1,191 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "DIAGNOSIS",
+      "text": "tick bite",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "skin soreness",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "type": "LOCATION",
+      "text": "leg",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "type": "LOCATION",
+      "text": "behind left knee",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_005",
+      "type": "LOCATION",
+      "text": "knee",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_006",
+      "type": "MEDICAL_HISTORY",
+      "text": "gardening exposure",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_007",
+      "type": "MEDICAL_HISTORY",
+      "text": "hiking exposure",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_008",
+      "type": "DIAGNOSIS",
+      "text": "Lyme disease",
+      "turn_id": "D-5"
+    },
+    {
+      "id": "N_009",
+      "type": "TREATMENT",
+      "text": "antibiotics",
+      "turn_id": "D-6"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent joint pain",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "cholesterol",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_013",
+      "type": "TREATMENT",
+      "text": "statin",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "allergies (absent)",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "drug allergies (absent)",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_016",
+      "type": "TREATMENT",
+      "text": "insecticide",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_017",
+      "type": "PROCEDURE",
+      "text": "tick species identification",
+      "turn_id": "D-6"
+    },
+    {
+      "id": "N_018",
+      "type": "PROCEDURE",
+      "text": "physical exam",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_019",
+      "type": "PROCEDURE",
+      "text": "laboratory tests",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_020",
+      "type": "LOCATION",
+      "text": "Strathroy",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "erythema",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "SYMPTOM",
+      "text": "tenderness",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "A2_N_003",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-14"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_004",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_008",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_001",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_001",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_004",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "A2_N_002",
+      "target_id": "N_004",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_008",
+      "type": "TAKEN_FOR"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 20,
+    "agent2_added": 3
+  },
+  "_usage": {
+    "prompt_tokens": 20137,
+    "completion_tokens": 13703
+  }
+}

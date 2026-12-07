@@ -1,0 +1,371 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "lost my sense of smell yesterday",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "congestion",
+      "type": "SYMPTOM",
+      "evidence": "Mild congestion started two days ago",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_003",
+      "text": "loss of taste",
+      "type": "SYMPTOM",
+      "evidence": "Food tastes dull",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_004",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "Mild dry cough once in a while",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "text": "scratchy throat",
+      "type": "SYMPTOM",
+      "evidence": "Slight scratchy throat",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_006",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "Absent fever. I've checked twice.",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_007",
+      "text": "absent shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "No shortness of breath and no chest pain",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_008",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "No shortness of breath and no chest pain",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_009",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "no vomiting or diarrhea",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_010",
+      "text": "absent diarrhea",
+      "type": "SYMPTOM",
+      "evidence": "no vomiting or diarrhea",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_011",
+      "text": "absent muscle ache",
+      "type": "SYMPTOM",
+      "evidence": "No real body aches",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_012",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No, I'm generally healthy",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_013",
+      "text": "no drug allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No known drug allergies",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_014",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "Loss of smell after a COVID exposure makes COVID-19 possible",
+      "turn_id": "D-14"
+    },
+    {
+      "id": "N_015",
+      "text": "viral upper respiratory infection",
+      "type": "DIAGNOSIS",
+      "evidence": "A viral upper respiratory infection can cause congestion and smell changes too",
+      "turn_id": "D-15"
+    },
+    {
+      "id": "N_016",
+      "text": "covid test",
+      "type": "PROCEDURE",
+      "evidence": "I recommend a COVID test",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_017",
+      "text": "self-isolation",
+      "type": "TREATMENT",
+      "evidence": "I recommend a COVID test and self-isolation",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_018",
+      "text": "mask",
+      "type": "TREATMENT",
+      "evidence": "Wear a mask around your partner",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_019",
+      "text": "avoid work",
+      "type": "TREATMENT",
+      "evidence": "avoid work until we know more",
+      "turn_id": "D-16"
+    },
+    {
+      "id": "N_020",
+      "text": "fluids",
+      "type": "TREATMENT",
+      "evidence": "For now, fluids, rest, and over-the-counter symptom relief",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_021",
+      "text": "rest",
+      "type": "TREATMENT",
+      "evidence": "For now, fluids, rest, and over-the-counter symptom relief",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_022",
+      "text": "over-the-counter symptom relief",
+      "type": "TREATMENT",
+      "evidence": "For now, fluids, rest, and over-the-counter symptom relief",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_023",
+      "text": "antiviral treatment",
+      "type": "TREATMENT",
+      "evidence": "If the test is positive, we can review whether any antiviral treatment is appropriate",
+      "turn_id": "D-17"
+    },
+    {
+      "id": "N_024",
+      "text": "dehydration",
+      "type": "SYMPTOM",
+      "evidence": "If you develop shortness of breath, chest pain, confusion, dehydration, or a persistent high fever",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_025",
+      "text": "confusion",
+      "type": "SYMPTOM",
+      "evidence": "If you develop shortness of breath, chest pain, confusion, dehydration, or a persistent high fever",
+      "turn_id": "D-18"
+    },
+    {
+      "id": "N_026",
+      "text": "nose",
+      "type": "LOCATION",
+      "evidence": "coffee smelled like nothing",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_027",
+      "text": "mild congestion",
+      "type": "SYMPTOM",
+      "evidence": "Mild congestion started two days ago",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_028",
+      "text": "mild dry cough",
+      "type": "SYMPTOM",
+      "evidence": "A mild dry cough once in a while",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_029",
+      "text": "slight scratchy throat",
+      "type": "SYMPTOM",
+      "evidence": "Slight scratchy throat, no vomiting or diarrhea",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_030",
+      "text": "dull taste",
+      "type": "SYMPTOM",
+      "evidence": "Food tastes dull, but smell is the bigger issue",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_031",
+      "text": "conference room",
+      "type": "LOCATION",
+      "evidence": "same small conference room",
+      "turn_id": "D-2"
+    },
+    {
+      "id": "N_032",
+      "text": "mouth",
+      "type": "LOCATION",
+      "evidence": "Food tastes dull",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_033",
+      "text": "small conference room",
+      "type": "LOCATION",
+      "evidence": "small conference room",
+      "turn_id": "D-2"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "lost sense of smell",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "loss of smell",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "mild congestion",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "mild congestion",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "mild dry cough",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "scratchy throat",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_015",
+      "type": "INDICATES",
+      "evidence": "scratchy throat",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_026",
+      "type": "LOCATED_AT",
+      "evidence": "congestion at nose",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_026",
+      "type": "LOCATED_AT",
+      "evidence": "loss of smell at nose",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "self-isolation",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "mask",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "avoid work",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "fluids",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "rest",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "over-the-counter symptom relief",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "antiviral treatment",
+      "turn_id": "D-17"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 26,
+    "pass2_nodes": 7,
+    "edges_raw": 16,
+    "final_nodes": 33,
+    "final_edges": 16
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 2348,
+      "completion_tokens": 8305
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 1700,
+      "completion_tokens": 11139
+    },
+    "pass3_relations": {
+      "prompt_tokens": 1536,
+      "completion_tokens": 3644
+    }
+  }
+}

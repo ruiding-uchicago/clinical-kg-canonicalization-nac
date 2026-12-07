@@ -1,0 +1,54 @@
+{
+  "patient_id": "RES0217",
+  "most_likely_diagnosis": "Lyme disease",
+  "summary": "The patient presents with a tick bite, bullseye rash, redness, and tenderness. These symptoms are highly suggestive of Lyme disease, especially given the patient's history of tick exposure.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Lyme disease",
+      "probability": 0.7,
+      "reasoning": "The presence of a bullseye rash and redness are classic symptoms of Lyme disease, and the patient's history of tick exposure increases the likelihood.",
+      "supporting_evidence": [
+        "bullseye rash",
+        "tick exposure"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Erythema migrans",
+      "probability": 0.25,
+      "reasoning": "Erythema migrans is a skin condition that can present with redness and a bullseye rash, but it is less likely than Lyme disease given the patient's history of tick exposure.",
+      "supporting_evidence": [
+        "bullseye rash",
+        "redness"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Cellulitis",
+      "probability": 0.05,
+      "reasoning": "Cellulitis is a skin infection that can present with redness and tenderness, but it is less likely than Lyme disease or erythema migrans given the patient's lack of fever and headache.",
+      "supporting_evidence": [
+        "redness",
+        "tenderness"
+      ],
+      "against_evidence": [
+        "absence of fever"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a physical exam to confirm the presence of a bullseye rash",
+    "Order blood work, including Lyme serology, to confirm the diagnosis",
+    "Consider ordering a tick identification test to confirm the type of tick"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "The patient's symptoms and history are highly suggestive of Lyme disease, but further testing is needed for confirmation.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.2,
+    "kg_nodes_used": 13
+  }
+}

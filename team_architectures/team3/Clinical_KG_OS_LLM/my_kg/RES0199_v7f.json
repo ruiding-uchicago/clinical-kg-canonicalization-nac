@@ -1,0 +1,315 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "evidence": "started with a headache and cough",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "evidence": "started with just like a headache and cough",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "nausea",
+      "type": "SYMPTOM",
+      "evidence": "started getting some nausea and vomiting",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "vomiting",
+      "type": "SYMPTOM",
+      "evidence": "started getting some nausea and vomiting",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_005",
+      "text": "diarrhea",
+      "type": "SYMPTOM",
+      "evidence": "diarrhea few days back",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_006",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "losing my smell over the last I would say one day",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_007",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "evidence": "just a little bit tired over the last few days",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_008",
+      "text": "forehead",
+      "type": "LOCATION",
+      "evidence": "my forehead in the top of my head on both sides",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_009",
+      "text": "top of head",
+      "type": "LOCATION",
+      "evidence": "my forehead in the top of my head on both sides",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_010",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "Any chest pain? No",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_011",
+      "text": "absent shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "short of breath at all? No, not really",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_012",
+      "text": "absent wheezing",
+      "type": "SYMPTOM",
+      "evidence": "wheezing? No",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_013",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "Any fevers or chills? No",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_014",
+      "text": "absent weight loss",
+      "type": "SYMPTOM",
+      "evidence": "weight loss over the past few months? No",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_015",
+      "text": "absent neck stiffness",
+      "type": "SYMPTOM",
+      "evidence": "neck stiffness or neck pain? No, not really",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_016",
+      "text": "absent blood in stool",
+      "type": "SYMPTOM",
+      "evidence": "blood in there? No",
+      "turn_id": "P-29"
+    },
+    {
+      "id": "N_017",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "any longstanding medical conditions? No, I'm pretty healthy",
+      "turn_id": "P-38"
+    },
+    {
+      "id": "N_018",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "do you smoke? No",
+      "turn_id": "P-42"
+    },
+    {
+      "id": "N_019",
+      "text": "no allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "any allergies? No, not that I know",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_020",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "rule out as covid",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_021",
+      "text": "Tylenol",
+      "type": "TREATMENT",
+      "evidence": "take some Tylenol",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_022",
+      "text": "hydration",
+      "type": "TREATMENT",
+      "evidence": "trying to keep hydrated",
+      "turn_id": "P-30"
+    },
+    {
+      "id": "N_023",
+      "text": "NSAIDs",
+      "type": "TREATMENT",
+      "evidence": "take Tylenol or anseads",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_024",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "take a swab",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_025",
+      "text": "viral illness",
+      "type": "DIAGNOSIS",
+      "evidence": "could be another viral illness",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_026",
+      "text": "history of marijuana use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "tried a couple times",
+      "turn_id": "P-43"
+    },
+    {
+      "id": "N_027",
+      "text": "immunization status current",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "up to date with her immunizations",
+      "turn_id": "P-39"
+    },
+    {
+      "id": "N_028",
+      "text": "isolation for 14 days",
+      "type": "TREATMENT",
+      "evidence": "you should isolate for 14 days",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_029",
+      "text": "supportive care",
+      "type": "TREATMENT",
+      "evidence": "management kind of is supportive",
+      "turn_id": "D-52"
+    },
+    {
+      "id": "N_030",
+      "text": "antipyretics",
+      "type": "TREATMENT",
+      "evidence": "taking antipyretics like Tylenol",
+      "turn_id": "D-52"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "started with a headache",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "started with a cough",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "having some nausea",
+      "turn_id": "P-32"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "I vomited two times",
+      "turn_id": "P-32"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "diarrhea two days ago",
+      "turn_id": "P-28"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "losing my smell one day",
+      "turn_id": "P-24"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_020",
+      "type": "INDICATES",
+      "evidence": "feeling tired last few days",
+      "turn_id": "P-19"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_008",
+      "type": "LOCATED_AT",
+      "evidence": "my forehead",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_009",
+      "type": "LOCATED_AT",
+      "evidence": "top of my head",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_020",
+      "type": "RULES_OUT",
+      "evidence": "take a swab",
+      "turn_id": "D-52"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "when I take some Tylenol",
+      "turn_id": "P-3"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 24,
+    "pass2_nodes": 6,
+    "edges_raw": 11,
+    "final_nodes": 30,
+    "final_edges": 11
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 3801,
+      "completion_tokens": 12365
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 3118,
+      "completion_tokens": 13159
+    },
+    "pass3_relations": {
+      "prompt_tokens": 2930,
+      "completion_tokens": 9960
+    }
+  }
+}

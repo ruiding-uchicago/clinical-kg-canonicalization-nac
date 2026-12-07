@@ -1,0 +1,190 @@
+{
+  "unified_in": "/home/ruiding/Hackathon2026/participant_submissions/team4_extracted/LLM_team4/Complete repo (including all our files)/unified_graph.json",
+  "kb": "/home/ruiding/Hackathon2026/nac_paper/code/curator_kb.json",
+  "threshold": 0.85,
+  "negation_check": true,
+  "n_nodes_scanned": 237,
+  "n_no_curator_for_type": 0,
+  "n_below_threshold": 128,
+  "n_already_canonical": 84,
+  "n_rejected_negation": 0,
+  "n_rewritten": 25,
+  "rewrites": [
+    {
+      "node_id": "E_0004",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "type one diabetes",
+      "text_canonical": "type 1 diabetes",
+      "cosine": 0.9486
+    },
+    {
+      "node_id": "E_0007",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "no smoking",
+      "text_canonical": "non-smoker",
+      "cosine": 0.8544
+    },
+    {
+      "node_id": "E_0010",
+      "type": "DIAGNOSIS",
+      "text_original": "viral infection",
+      "text_canonical": "viral illness",
+      "cosine": 0.8526
+    },
+    {
+      "node_id": "E_0021",
+      "type": "SYMPTOM",
+      "text_original": "no shortness of breath",
+      "text_canonical": "absent shortness of breath",
+      "cosine": 0.8664
+    },
+    {
+      "node_id": "E_0022",
+      "type": "SYMPTOM",
+      "text_original": "no wheezing",
+      "text_canonical": "absent wheezing",
+      "cosine": 0.863
+    },
+    {
+      "node_id": "E_0045",
+      "type": "SYMPTOM",
+      "text_original": "low appetite",
+      "text_canonical": "decreased appetite",
+      "cosine": 0.9139
+    },
+    {
+      "node_id": "E_0053",
+      "type": "TREATMENT",
+      "text_original": "torvastatin",
+      "text_canonical": "atorvastatin",
+      "cosine": 0.901
+    },
+    {
+      "node_id": "E_0063",
+      "type": "SYMPTOM",
+      "text_original": "absence of headache",
+      "text_canonical": "absent headache",
+      "cosine": 0.9251
+    },
+    {
+      "node_id": "E_0064",
+      "type": "SYMPTOM",
+      "text_original": "absence of belly pain",
+      "text_canonical": "absent abdominal pain",
+      "cosine": 0.875
+    },
+    {
+      "node_id": "E_0066",
+      "type": "SYMPTOM",
+      "text_original": "muscle aches",
+      "text_canonical": "muscle ache",
+      "cosine": 0.9464
+    },
+    {
+      "node_id": "E_0069",
+      "type": "TREATMENT",
+      "text_original": "long-acting beta agonist",
+      "text_canonical": "long acting beta agonist",
+      "cosine": 0.9343
+    },
+    {
+      "node_id": "E_0070",
+      "type": "PROCEDURE",
+      "text_original": "covid-19 test",
+      "text_canonical": "covid test",
+      "cosine": 0.9155
+    },
+    {
+      "node_id": "E_0102",
+      "type": "SYMPTOM",
+      "text_original": "absence of sore throat",
+      "text_canonical": "absent sore throat",
+      "cosine": 0.9363
+    },
+    {
+      "node_id": "E_0103",
+      "type": "SYMPTOM",
+      "text_original": "absence of night sweats",
+      "text_canonical": "absent chills/night sweats",
+      "cosine": 0.8724
+    },
+    {
+      "node_id": "E_0104",
+      "type": "SYMPTOM",
+      "text_original": "absence of muscle ache",
+      "text_canonical": "absent muscle ache",
+      "cosine": 0.9485
+    },
+    {
+      "node_id": "E_0119",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "acid reflux",
+      "text_canonical": "reflux",
+      "cosine": 0.8906
+    },
+    {
+      "node_id": "E_0128",
+      "type": "TREATMENT",
+      "text_original": "inhaler",
+      "text_canonical": "inhalers",
+      "cosine": 0.9427
+    },
+    {
+      "node_id": "E_0136",
+      "type": "SYMPTOM",
+      "text_original": "absence of nausea",
+      "text_canonical": "absent nausea",
+      "cosine": 0.9378
+    },
+    {
+      "node_id": "E_0152",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family history of lung cancer",
+      "text_canonical": "family history lung cancer",
+      "cosine": 0.9782
+    },
+    {
+      "node_id": "E_0155",
+      "type": "DIAGNOSIS",
+      "text_original": "suspected pneumonia",
+      "text_canonical": "suspected infection",
+      "cosine": 0.8576
+    },
+    {
+      "node_id": "E_0170",
+      "type": "SYMPTOM",
+      "text_original": "greenish sputum",
+      "text_canonical": "green sputum",
+      "cosine": 0.9302
+    },
+    {
+      "node_id": "E_0193",
+      "type": "TREATMENT",
+      "text_original": "multi-vitamin",
+      "text_canonical": "multivitamin",
+      "cosine": 0.9626
+    },
+    {
+      "node_id": "E_0224",
+      "type": "LOCATION",
+      "text_original": "left knee",
+      "text_canonical": "behind left knee",
+      "cosine": 0.8795
+    },
+    {
+      "node_id": "E_0226",
+      "type": "LOCATION",
+      "text_original": "back of the knee",
+      "text_canonical": "behind left knee",
+      "cosine": 0.8593
+    },
+    {
+      "node_id": "E_0229",
+      "type": "SYMPTOM",
+      "text_original": "absent headaches",
+      "text_canonical": "absent headache",
+      "cosine": 0.9683
+    }
+  ],
+  "rejected_by_negation": []
+}

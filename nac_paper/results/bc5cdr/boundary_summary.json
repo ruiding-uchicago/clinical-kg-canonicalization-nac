@@ -1,0 +1,512 @@
+{
+  "kb_size": 1316,
+  "kb_by_type": {
+    "Chemical": 663,
+    "Disease": 653
+  },
+  "n_test_mentions": 2318,
+  "thresholds": [
+    {
+      "threshold": 0.7,
+      "n_total_mentions": 2318,
+      "n_rewrites": 1013,
+      "n_already_canonical_at_thr": 528,
+      "n_rewrites_with_correct_mesh": 363,
+      "rewrite_rate": 0.437,
+      "rewrite_accuracy": 0.3583,
+      "effective_correctness": 0.1566
+    },
+    {
+      "threshold": 0.8,
+      "n_total_mentions": 2318,
+      "n_rewrites": 446,
+      "n_already_canonical_at_thr": 511,
+      "n_rewrites_with_correct_mesh": 265,
+      "rewrite_rate": 0.1924,
+      "rewrite_accuracy": 0.5942,
+      "effective_correctness": 0.1143
+    },
+    {
+      "threshold": 0.85,
+      "n_total_mentions": 2318,
+      "n_rewrites": 261,
+      "n_already_canonical_at_thr": 505,
+      "n_rewrites_with_correct_mesh": 194,
+      "rewrite_rate": 0.1126,
+      "rewrite_accuracy": 0.7433,
+      "effective_correctness": 0.0837
+    },
+    {
+      "threshold": 0.9,
+      "n_total_mentions": 2318,
+      "n_rewrites": 119,
+      "n_already_canonical_at_thr": 484,
+      "n_rewrites_with_correct_mesh": 104,
+      "rewrite_rate": 0.0513,
+      "rewrite_accuracy": 0.8739,
+      "effective_correctness": 0.0449
+    },
+    {
+      "threshold": 0.95,
+      "n_total_mentions": 2318,
+      "n_rewrites": 33,
+      "n_already_canonical_at_thr": 453,
+      "n_rewrites_with_correct_mesh": 30,
+      "rewrite_rate": 0.0142,
+      "rewrite_accuracy": 0.9091,
+      "effective_correctness": 0.0129
+    }
+  ],
+  "rows_sample": [
+    {
+      "mention": "Famotidine",
+      "type": "Chemical",
+      "mesh_id": "D015738",
+      "best_score": 0.6046,
+      "best_kb_mesh": "D007069",
+      "best_kb_label": "ifosfamide",
+      "is_correct": false
+    },
+    {
+      "mention": "delirium",
+      "type": "Disease",
+      "mesh_id": "D003693",
+      "best_score": 1.0,
+      "best_kb_mesh": "D003693",
+      "best_kb_label": "delirium",
+      "is_correct": true
+    },
+    {
+      "mention": "ulcers",
+      "type": "Disease",
+      "mesh_id": "D014456",
+      "best_score": 0.9494,
+      "best_kb_mesh": "D014456",
+      "best_kb_label": "ulcer",
+      "is_correct": true
+    },
+    {
+      "mention": "Indomethacin",
+      "type": "Chemical",
+      "mesh_id": "D007213",
+      "best_score": 0.8976,
+      "best_kb_mesh": "D007213",
+      "best_kb_label": "indomethacin",
+      "is_correct": true
+    },
+    {
+      "mention": "hypotension",
+      "type": "Disease",
+      "mesh_id": "D007022",
+      "best_score": 1.0,
+      "best_kb_mesh": "D007022",
+      "best_kb_label": "hypotension",
+      "is_correct": true
+    },
+    {
+      "mention": "sodium",
+      "type": "Chemical",
+      "mesh_id": "D012964",
+      "best_score": 0.8013,
+      "best_kb_mesh": "D017693",
+      "best_kb_label": "sodium bicarbonate",
+      "is_correct": false
+    },
+    {
+      "mention": "IDM",
+      "type": "Chemical",
+      "mesh_id": "D007213",
+      "best_score": 0.592,
+      "best_kb_mesh": "C034818",
+      "best_kb_label": "dmcm",
+      "is_correct": false
+    },
+    {
+      "mention": "prostaglandin",
+      "type": "Chemical",
+      "mesh_id": "D011453",
+      "best_score": 0.9625,
+      "best_kb_mesh": "D011453",
+      "best_kb_label": "prostaglandins",
+      "is_correct": true
+    },
+    {
+      "mention": "angiotensin",
+      "type": "Chemical",
+      "mesh_id": "D000809",
+      "best_score": 1.0,
+      "best_kb_mesh": "D000809",
+      "best_kb_label": "angiotensin",
+      "is_correct": true
+    },
+    {
+      "mention": "scleroderma renal crisis",
+      "type": "Disease",
+      "mesh_id": "D007674",
+      "best_score": 0.6493,
+      "best_kb_mesh": "D051437",
+      "best_kb_label": "renal failure",
+      "is_correct": false
+    },
+    {
+      "mention": "tacrolimus",
+      "type": "Chemical",
+      "mesh_id": "D016559",
+      "best_score": 1.0,
+      "best_kb_mesh": "D016559",
+      "best_kb_label": "tacrolimus",
+      "is_correct": true
+    },
+    {
+      "mention": "prednisolone",
+      "type": "Chemical",
+      "mesh_id": "D011239",
+      "best_score": 1.0,
+      "best_kb_mesh": "D011239",
+      "best_kb_label": "prednisolone",
+      "is_correct": true
+    },
+    {
+      "mention": "SRC",
+      "type": "Disease",
+      "mesh_id": "D007674",
+      "best_score": 0.5808,
+      "best_kb_mesh": "D002289",
+      "best_kb_label": "nsclc",
+      "is_correct": false
+    },
+    {
+      "mention": "systemic sclerosis",
+      "type": "Disease",
+      "mesh_id": "D012595",
+      "best_score": 0.7485,
+      "best_kb_mesh": "D008180",
+      "best_kb_label": "systemic lupus erythematosus",
+      "is_correct": false
+    },
+    {
+      "mention": "SSc",
+      "type": "Disease",
+      "mesh_id": "D012595",
+      "best_score": 0.5924,
+      "best_kb_mesh": "D002289",
+      "best_kb_label": "nsclc",
+      "is_correct": false
+    },
+    {
+      "mention": "corticosteroid",
+      "type": "Chemical",
+      "mesh_id": "D000305",
+      "best_score": 0.9302,
+      "best_kb_mesh": "D000305",
+      "best_kb_label": "corticosteroids",
+      "is_correct": true
+    },
+    {
+      "mention": "thrombotic microangiopathy",
+      "type": "Disease",
+      "mesh_id": "D057049",
+      "best_score": 1.0,
+      "best_kb_mesh": "D057049",
+      "best_kb_label": "thrombotic microangiopathy",
+      "is_correct": true
+    },
+    {
+      "mention": "cyclosporine",
+      "type": "Chemical",
+      "mesh_id": "D016572",
+      "best_score": 1.0,
+      "best_kb_mesh": "D016572",
+      "best_kb_label": "cyclosporine",
+      "is_correct": true
+    },
+    {
+      "mention": "corticosteroids",
+      "type": "Chemical",
+      "mesh_id": "D000305",
+      "best_score": 1.0,
+      "best_kb_mesh": "D000305",
+      "best_kb_label": "corticosteroids",
+      "is_correct": true
+    },
+    {
+      "mention": "methamphetamine",
+      "type": "Chemical",
+      "mesh_id": "D008694",
+      "best_score": 1.0,
+      "best_kb_mesh": "D008694",
+      "best_kb_label": "methamphetamine",
+      "is_correct": true
+    },
+    {
+      "mention": "psychosis",
+      "type": "Disease",
+      "mesh_id": "D011605",
+      "best_score": 1.0,
+      "best_kb_mesh": "D011605",
+      "best_kb_label": "psychosis",
+      "is_correct": true
+    },
+    {
+      "mention": "psychiatric disorders",
+      "type": "Disease",
+      "mesh_id": "D001523",
+      "best_score": 0.8822,
+      "best_kb_mesh": "D001523",
+      "best_kb_label": "psychiatric",
+      "is_correct": true
+    },
+    {
+      "mention": "psychotic symptoms",
+      "type": "Disease",
+      "mesh_id": "D011605",
+      "best_score": 0.7571,
+      "best_kb_mesh": "D011618",
+      "best_kb_label": "psychosis",
+      "is_correct": false
+    },
+    {
+      "mention": "depressive disorder",
+      "type": "Disease",
+      "mesh_id": "D003866",
+      "best_score": 0.8555,
+      "best_kb_mesh": "D003866",
+      "best_kb_label": "depression",
+      "is_correct": true
+    },
+    {
+      "mention": "bipolar disorder",
+      "type": "Disease",
+      "mesh_id": "D001714",
+      "best_score": 0.7143,
+      "best_kb_mesh": "D019964",
+      "best_kb_label": "mood disorder",
+      "is_correct": false
+    },
+    {
+      "mention": "antisocial personality disorder",
+      "type": "Disease",
+      "mesh_id": "D000987",
+      "best_score": 0.669,
+      "best_kb_mesh": "D019964",
+      "best_kb_label": "mood disorder",
+      "is_correct": false
+    },
+    {
+      "mention": "Major depressive disorder",
+      "type": "Disease",
+      "mesh_id": "D003865",
+      "best_score": 0.8257,
+      "best_kb_mesh": "D003865",
+      "best_kb_label": "major depression",
+      "is_correct": true
+    },
+    {
+      "mention": "affective disorder",
+      "type": "Disease",
+      "mesh_id": "D019964",
+      "best_score": 0.7825,
+      "best_kb_mesh": "D019964",
+      "best_kb_label": "mood disorder",
+      "is_correct": true
+    },
+    {
+      "mention": "antisocial personality",
+      "type": "Disease",
+      "mesh_id": "D000987",
+      "best_score": 0.6135,
+      "best_kb_mesh": "D010554",
+      "best_kb_label": "aggressive behavior",
+      "is_correct": false
+    },
+    {
+      "mention": "Parkinson's disease",
+      "type": "Disease",
+      "mesh_id": "D010300",
+      "best_score": 0.7949,
+      "best_kb_mesh": "D010300",
+      "best_kb_label": "parkinson's disease",
+      "is_correct": true
+    },
+    {
+      "mention": "dyskinetic",
+      "type": "Disease",
+      "mesh_id": "D004409",
+      "best_score": 0.7627,
+      "best_kb_mesh": "D004409",
+      "best_kb_label": "dyskinesia",
+      "is_correct": true
+    },
+    {
+      "mention": "PD",
+      "type": "Disease",
+      "mesh_id": "D010300",
+      "best_score": 0.6119,
+      "best_kb_mesh": "D016171",
+      "best_kb_label": "tdp",
+      "is_correct": false
+    },
+    {
+      "mention": "levodopa",
+      "type": "Chemical",
+      "mesh_id": "D007980",
+      "best_score": 1.0,
+      "best_kb_mesh": "D007980",
+      "best_kb_label": "levodopa",
+      "is_correct": true
+    },
+    {
+      "mention": "dyskinesias",
+      "type": "Disease",
+      "mesh_id": "D004409",
+      "best_score": 0.9596,
+      "best_kb_mesh": "D004409",
+      "best_kb_label": "dyskinesia",
+      "is_correct": true
+    },
+    {
+      "mention": "LIDs",
+      "type": "Disease",
+      "mesh_id": "D004409",
+      "best_score": 0.6187,
+      "best_kb_mesh": "D000163",
+      "best_kb_label": "aids",
+      "is_correct": false
+    },
+    {
+      "mention": "abnormal involuntary movements",
+      "type": "Disease",
+      "mesh_id": "D004409",
+      "best_score": 0.7135,
+      "best_kb_mesh": "D003244",
+      "best_kb_label": "impaired consciousness",
+      "is_correct": false
+    },
+    {
+      "mention": "cyclophosphamide",
+      "type": "Chemical",
+      "mesh_id": "D003520",
+      "best_score": 1.0,
+      "best_kb_mesh": "D003520",
+      "best_kb_label": "cyclophosphamide",
+      "is_correct": true
+    },
+    {
+      "mention": "cystitis",
+      "type": "Disease",
+      "mesh_id": "D003556",
+      "best_score": 1.0,
+      "best_kb_mesh": "D003556",
+      "best_kb_label": "cystitis",
+      "is_correct": true
+    },
+    {
+      "mention": "CYP",
+      "type": "Chemical",
+      "mesh_id": "D003520",
+      "best_score": 0.5829,
+      "best_kb_mesh": "D015740",
+      "best_kb_label": "cgrp",
+      "is_correct": false
+    },
+    {
+      "mention": "Suramin",
+      "type": "Chemical",
+      "mesh_id": "D013498",
+      "best_score": 0.6413,
+      "best_kb_mesh": "D012504",
+      "best_kb_label": "saralasin",
+      "is_correct": false
+    },
+    {
+      "mention": "GR 82334",
+      "type": "Chemical",
+      "mesh_id": "C079014",
+      "best_score": 0.6107,
+      "best_kb_mesh": "C103477",
+      "best_kb_label": "gr 55562",
+      "is_correct": false
+    },
+    {
+      "mention": "pain",
+      "type": "Disease",
+      "mesh_id": "D010146",
+      "best_score": 1.0,
+      "best_kb_mesh": "D010146",
+      "best_kb_label": "pain",
+      "is_correct": true
+    },
+    {
+      "mention": "edema",
+      "type": "Disease",
+      "mesh_id": "D004487",
+      "best_score": 0.7936,
+      "best_kb_mesh": "D011654",
+      "best_kb_label": "pulmonary edema",
+      "is_correct": false
+    },
+    {
+      "mention": "hepatitis",
+      "type": "Disease",
+      "mesh_id": "D056486",
+      "best_score": 1.0,
+      "best_kb_mesh": "D056486",
+      "best_kb_label": "hepatitis",
+      "is_correct": true
+    },
+    {
+      "mention": "clopidogrel",
+      "type": "Chemical",
+      "mesh_id": "C055162",
+      "best_score": 1.0,
+      "best_kb_mesh": "C055162",
+      "best_kb_label": "clopidogrel",
+      "is_correct": true
+    },
+    {
+      "mention": "hepatotoxicity",
+      "type": "Disease",
+      "mesh_id": "D056486",
+      "best_score": 0.7821,
+      "best_kb_mesh": "D066126",
+      "best_kb_label": "cardiotoxicity",
+      "is_correct": false
+    },
+    {
+      "mention": "hepatic injury",
+      "type": "Disease",
+      "mesh_id": "D056486",
+      "best_score": 0.7638,
+      "best_kb_mesh": "D001930",
+      "best_kb_label": "hippocampal injury",
+      "is_correct": false
+    },
+    {
+      "mention": "Bortezomib",
+      "type": "Chemical",
+      "mesh_id": "C400082",
+      "best_score": 0.6346,
+      "best_kb_mesh": "D000086",
+      "best_kb_label": "acetazolamide",
+      "is_correct": false
+    },
+    {
+      "mention": "dexamethasone",
+      "type": "Chemical",
+      "mesh_id": "D003907",
+      "best_score": 1.0,
+      "best_kb_mesh": "D003907",
+      "best_kb_label": "dexamethasone",
+      "is_correct": true
+    },
+    {
+      "mention": "multiple myeloma",
+      "type": "Disease",
+      "mesh_id": "D009101",
+      "best_score": 1.0,
+      "best_kb_mesh": "D009101",
+      "best_kb_label": "multiple myeloma",
+      "is_correct": true
+    }
+  ]
+}

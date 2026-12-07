@@ -1,0 +1,53 @@
+{
+  "patient_id": "RES0202",
+  "most_likely_diagnosis": "Viral Illness",
+  "summary": "The patient's symptoms of runny nose, fatigue, cough, loss of smell, dry cough, and fever are consistent with a viral illness. The presence of a fever and cough also raises concern for COVID-19, but it has been ruled out based on previous testing.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Viral Illness",
+      "probability": 0.6,
+      "reasoning": "The patient's symptoms of runny nose and loss of appetite are typical for a viral illness, and the fever and cough also support this diagnosis.",
+      "supporting_evidence": [
+        "runny nose \u2192 viral illness",
+        "loss of appetite \u2192 viral illness"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "COVID-19",
+      "probability": 0.3,
+      "reasoning": "Although COVID-19 has been ruled out based on previous testing, the patient's symptoms of fever and cough could still be consistent with this diagnosis.",
+      "supporting_evidence": [
+        "fever \u2192 covid-19",
+        "cough \u2192 covid-19"
+      ],
+      "against_evidence": [
+        "ruled out: covid-19"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Common Cold",
+      "probability": 0.1,
+      "reasoning": "The patient's symptoms of runny nose and cough could also be consistent with a common cold, but the presence of fever and loss of smell makes this diagnosis less likely.",
+      "supporting_evidence": [
+        "runny nose \u2192 viral illness"
+      ],
+      "against_evidence": []
+    }
+  ],
+  "recommended_next_steps": [
+    "Repeat COVID-19 testing to confirm negative result",
+    "Monitor patient's symptoms for improvement or worsening",
+    "Consider prescribing antiviral medication if diagnosis is confirmed"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "Diagnostic certainty is moderate due to the presence of conflicting evidence and the need for further testing.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 7.7,
+    "kg_nodes_used": 20
+  }
+}

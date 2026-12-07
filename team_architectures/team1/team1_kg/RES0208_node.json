@@ -1,0 +1,376 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "decreased appetite",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "difficulty taking deep breaths",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "fever",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "loss of taste",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent loss of taste",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "loss of smell",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "dry cough",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "throat",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "absent runny nose",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "absent nasal congestion",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "headache",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "headache",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "absent vision changes",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_018",
+      "type": "SYMPTOM",
+      "text": "absent hearing changes",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_019",
+      "type": "SYMPTOM",
+      "text": "absent nausea",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_020",
+      "type": "SYMPTOM",
+      "text": "absent vomiting",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_021",
+      "type": "SYMPTOM",
+      "text": "absent chest pain",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_022",
+      "type": "SYMPTOM",
+      "text": "absent palpitations",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_023",
+      "type": "SYMPTOM",
+      "text": "absent abdominal pain",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_024",
+      "type": "SYMPTOM",
+      "text": "absent urinary symptoms",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_025",
+      "type": "SYMPTOM",
+      "text": "muscle ache",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_026",
+      "type": "SYMPTOM",
+      "text": "absent numbness",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_027",
+      "type": "SYMPTOM",
+      "text": "absent tingling",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_028",
+      "type": "MEDICAL_HISTORY",
+      "text": "reflux",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_029",
+      "type": "MEDICAL_HISTORY",
+      "text": "enlarged prostate",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_030",
+      "type": "TREATMENT",
+      "text": "avodart",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_031",
+      "type": "TREATMENT",
+      "text": "tums",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_032",
+      "type": "MEDICAL_HISTORY",
+      "text": "no known allergies",
+      "turn_id": "P-28"
+    },
+    {
+      "id": "N_033",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking history",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_034",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_035",
+      "type": "MEDICAL_HISTORY",
+      "text": "daycare exposure",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_036",
+      "type": "MEDICAL_HISTORY",
+      "text": "no family history of lung disease",
+      "turn_id": "P-29"
+    },
+    {
+      "id": "N_037",
+      "type": "DIAGNOSIS",
+      "text": "respiratory infection",
+      "turn_id": "D-36"
+    },
+    {
+      "id": "N_038",
+      "type": "DIAGNOSIS",
+      "text": "COVID-19",
+      "turn_id": "D-36"
+    },
+    {
+      "id": "N_039",
+      "type": "PROCEDURE",
+      "text": "physical exam",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_040",
+      "type": "PROCEDURE",
+      "text": "chest X-ray",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_041",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_042",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_043",
+      "type": "TREATMENT",
+      "text": "isolation",
+      "turn_id": "D-37"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_038",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_038",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_038",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_038",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_038",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_011",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_037",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_038",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_029",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_031",
+      "target_id": "N_028",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_035",
+      "target_id": "N_037",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_042",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_040",
+      "target_id": "N_042",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_043",
+      "target_id": "N_038",
+      "type": "TAKEN_FOR"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 43,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 21053,
+    "completion_tokens": 17700
+  }
+}

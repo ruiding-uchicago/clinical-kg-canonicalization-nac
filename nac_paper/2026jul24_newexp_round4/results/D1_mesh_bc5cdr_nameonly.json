@@ -1,0 +1,149 @@
+{
+  "experiment": "D1_mesh_2026_nameonly",
+  "kb_mode": "name_only",
+  "embedder": "BGE-M3 (sentence-transformers, == paper llama_index path)",
+  "n_test_mentions": 2318,
+  "n_closed_set": 2096,
+  "n_open_set": 222,
+  "kb": {
+    "n_descriptors_total": 31110,
+    "disease_surface_forms": 5194,
+    "chemical_surface_forms": 10688,
+    "disease_descriptors": 5194,
+    "chemical_descriptors": 10688,
+    "synonym_expanded": true
+  },
+  "sweep_raw_all_mentions": [
+    {
+      "threshold": 0.5,
+      "n_rewrites": 1600,
+      "rewrite_rate": 0.6903,
+      "rewrite_accuracy": 0.3181,
+      "wrong_rate": 0.6819,
+      "effective_correctness": 0.2196
+    },
+    {
+      "threshold": 0.6,
+      "n_rewrites": 1369,
+      "rewrite_rate": 0.5906,
+      "rewrite_accuracy": 0.3667,
+      "wrong_rate": 0.6333,
+      "effective_correctness": 0.2166
+    },
+    {
+      "threshold": 0.7,
+      "n_rewrites": 824,
+      "rewrite_rate": 0.3555,
+      "rewrite_accuracy": 0.5024,
+      "wrong_rate": 0.4976,
+      "effective_correctness": 0.1786
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 511,
+      "rewrite_rate": 0.2204,
+      "rewrite_accuracy": 0.6262,
+      "wrong_rate": 0.3738,
+      "effective_correctness": 0.1381
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 288,
+      "rewrite_rate": 0.1242,
+      "rewrite_accuracy": 0.7326,
+      "wrong_rate": 0.2674,
+      "effective_correctness": 0.091
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 118,
+      "rewrite_rate": 0.0509,
+      "rewrite_accuracy": 0.839,
+      "wrong_rate": 0.161,
+      "effective_correctness": 0.0427
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 26,
+      "rewrite_rate": 0.0112,
+      "rewrite_accuracy": 0.7692,
+      "wrong_rate": 0.2308,
+      "effective_correctness": 0.0086
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 2,
+      "rewrite_rate": 0.0009,
+      "rewrite_accuracy": 0.5,
+      "wrong_rate": 0.5,
+      "effective_correctness": 0.0004
+    }
+  ],
+  "sweep_closed_set_only": [
+    {
+      "threshold": 0.5,
+      "n_rewrites": 1418,
+      "rewrite_rate": 0.6765,
+      "rewrite_accuracy": 0.359,
+      "wrong_rate": 0.641,
+      "effective_correctness": 0.2428
+    },
+    {
+      "threshold": 0.6,
+      "n_rewrites": 1239,
+      "rewrite_rate": 0.5911,
+      "rewrite_accuracy": 0.4052,
+      "wrong_rate": 0.5948,
+      "effective_correctness": 0.2395
+    },
+    {
+      "threshold": 0.7,
+      "n_rewrites": 761,
+      "rewrite_rate": 0.3631,
+      "rewrite_accuracy": 0.544,
+      "wrong_rate": 0.456,
+      "effective_correctness": 0.1975
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 473,
+      "rewrite_rate": 0.2257,
+      "rewrite_accuracy": 0.6765,
+      "wrong_rate": 0.3235,
+      "effective_correctness": 0.1527
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 268,
+      "rewrite_rate": 0.1279,
+      "rewrite_accuracy": 0.7873,
+      "wrong_rate": 0.2127,
+      "effective_correctness": 0.1007
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 111,
+      "rewrite_rate": 0.053,
+      "rewrite_accuracy": 0.8919,
+      "wrong_rate": 0.1081,
+      "effective_correctness": 0.0472
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 26,
+      "rewrite_rate": 0.0124,
+      "rewrite_accuracy": 0.7692,
+      "wrong_rate": 0.2308,
+      "effective_correctness": 0.0095
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 2,
+      "rewrite_rate": 0.001,
+      "rewrite_accuracy": 0.5,
+      "wrong_rate": 0.5,
+      "effective_correctness": 0.0005
+    }
+  ],
+  "runtime_sec": 39.5
+}

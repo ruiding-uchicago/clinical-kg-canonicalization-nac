@@ -1,0 +1,31 @@
+{
+  "n_tasks_planned": 1572,
+  "summary": {
+    "ok": 1572,
+    "cached": 0,
+    "fail": 0,
+    "by_judge": {
+      "gpt": {
+        "ok": 393,
+        "cached": 0,
+        "fail": 0
+      },
+      "claude": {
+        "ok": 393,
+        "cached": 0,
+        "fail": 0
+      },
+      "gemini": {
+        "ok": 393,
+        "cached": 0,
+        "fail": 0
+      },
+      "grok": {
+        "ok": 393,
+        "cached": 0,
+        "fail": 0
+      }
+    }
+  },
+  "elapsed_s": 1013.7
+}

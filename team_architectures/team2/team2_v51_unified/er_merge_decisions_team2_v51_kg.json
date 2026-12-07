@@ -1,0 +1,595 @@
+{
+  "method": "embedding_similarity",
+  "embedding_model": "BAAI/bge-m3",
+  "similarity_threshold": 0.85,
+  "total_raw_entities": 694,
+  "unique_before": 487,
+  "unique_after": 419,
+  "pass1_totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "pass2_totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "merge_decisions": [
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absence of belly pain",
+        "absence of chest pain"
+      ],
+      "canonical_name": "absence of belly pain",
+      "similarities": {
+        "absence of chest pain": 0.9112
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absence of diarrhea",
+        "absence of nausea"
+      ],
+      "canonical_name": "absence of nausea",
+      "similarities": {
+        "absence of nausea": 0.905
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absence of smell",
+        "absence of taste"
+      ],
+      "canonical_name": "absence of smell",
+      "similarities": {
+        "absence of taste": 0.8654
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent abdominal pain",
+        "absent back pain",
+        "absent belly pain",
+        "absent chest pain",
+        "absent joint pain",
+        "absent pain",
+        "no abdominal pain"
+      ],
+      "canonical_name": "absent pain",
+      "similarities": {
+        "absent back pain": 0.8883,
+        "absent belly pain": 0.9262,
+        "absent chest pain": 0.918,
+        "absent joint pain": 0.8604,
+        "absent pain": 0.9059,
+        "no abdominal pain": 0.8567
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent blood in sputum",
+        "absent blood in stool",
+        "absent sputum"
+      ],
+      "canonical_name": "absent sputum",
+      "similarities": {
+        "absent blood in stool": 0.8631,
+        "absent sputum": 0.8913
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent bowel changes",
+        "absent changes in appetite",
+        "absent changes in bowel movements",
+        "absent weight change"
+      ],
+      "canonical_name": "absent bowel changes",
+      "similarities": {
+        "absent changes in appetite": 0.8502,
+        "absent changes in bowel movements": 0.9208,
+        "absent weight change": 0.8548
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent changes in hearing",
+        "absent changes in vision"
+      ],
+      "canonical_name": "absent changes in vision",
+      "similarities": {
+        "absent changes in vision": 0.8798
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent constipation",
+        "absent diarrhea",
+        "absent nausea",
+        "absent vomiting"
+      ],
+      "canonical_name": "absent nausea",
+      "similarities": {
+        "absent diarrhea": 0.8661,
+        "absent nausea": 0.8594,
+        "absent vomiting": 0.8769
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent cough",
+        "absent productive cough"
+      ],
+      "canonical_name": "absent cough",
+      "similarities": {
+        "absent productive cough": 0.8625
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent fever",
+        "absent fevers"
+      ],
+      "canonical_name": "absent fever",
+      "similarities": {
+        "absent fevers": 0.9734
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent loss of smell",
+        "absent loss of taste"
+      ],
+      "canonical_name": "absent loss of smell",
+      "similarities": {
+        "absent loss of taste": 0.8999
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent muscle ache",
+        "absent muscle aches"
+      ],
+      "canonical_name": "absent muscle ache",
+      "similarities": {
+        "absent muscle aches": 0.9681
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent night sweats",
+        "absent sweating",
+        "no night sweats"
+      ],
+      "canonical_name": "absent sweating",
+      "similarities": {
+        "absent sweating": 0.9095,
+        "no night sweats": 0.8988
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent palpitations",
+        "no palpitations"
+      ],
+      "canonical_name": "no palpitations",
+      "similarities": {
+        "no palpitations": 0.9123
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent rash",
+        "absent rashes"
+      ],
+      "canonical_name": "absent rash",
+      "similarities": {
+        "absent rashes": 0.903
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent runny nose",
+        "absent runny nose or stuffy nose",
+        "absent stuffy or runny nose"
+      ],
+      "canonical_name": "absent runny nose",
+      "similarities": {
+        "absent runny nose or stuffy nose": 0.9112,
+        "absent stuffy or runny nose": 0.9126
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent unexplained weight loss",
+        "absent unintentional weight loss",
+        "absent weight loss"
+      ],
+      "canonical_name": "absent weight loss",
+      "similarities": {
+        "absent unintentional weight loss": 0.8742,
+        "absent weight loss": 0.8523
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "breathing difficulty",
+        "constant difficulty breathing",
+        "difficulty breathing"
+      ],
+      "canonical_name": "breathing difficulty",
+      "similarities": {
+        "constant difficulty breathing": 0.8845,
+        "difficulty breathing": 0.978
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "chest discomfort",
+        "chest pain"
+      ],
+      "canonical_name": "chest pain",
+      "similarities": {
+        "chest pain": 0.8663
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "chest tightness on inspiration",
+        "sharp chest pain on inspiration"
+      ],
+      "canonical_name": "chest tightness on inspiration",
+      "similarities": {
+        "sharp chest pain on inspiration": 0.8511
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "chills",
+        "sensation of chills"
+      ],
+      "canonical_name": "chills",
+      "similarities": {
+        "sensation of chills": 0.8661
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "clear nasal discharge",
+        "clear nasal drainage"
+      ],
+      "canonical_name": "clear nasal drainage",
+      "similarities": {
+        "clear nasal drainage": 0.8948
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "difficulty swallowing food",
+        "painful swallowing"
+      ],
+      "canonical_name": "painful swallowing",
+      "similarities": {
+        "painful swallowing": 0.8542
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "disturbed sleep",
+        "sleep disruption"
+      ],
+      "canonical_name": "disturbed sleep",
+      "similarities": {
+        "sleep disruption": 0.9208
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "greenish sputum",
+        "greenish-yellow sputum"
+      ],
+      "canonical_name": "greenish sputum",
+      "similarities": {
+        "greenish-yellow sputum": 0.8747
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "headache",
+        "stress headache"
+      ],
+      "canonical_name": "headache",
+      "similarities": {
+        "stress headache": 0.9013
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "loss of smell",
+        "loss of taste",
+        "transient smell loss"
+      ],
+      "canonical_name": "loss of smell",
+      "similarities": {
+        "loss of taste": 0.8722,
+        "transient smell loss": 0.8857
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "muscle ache",
+        "muscle aches"
+      ],
+      "canonical_name": "muscle ache",
+      "similarities": {
+        "muscle aches": 0.9464
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "no body pain",
+        "no chest pain"
+      ],
+      "canonical_name": "no body pain",
+      "similarities": {
+        "no chest pain": 0.8833
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "absent family history of lung disease",
+        "absent family history of respiratory problems",
+        "no family history of lung disease"
+      ],
+      "canonical_name": "no family history of lung disease",
+      "similarities": {
+        "absent family history of respiratory problems": 0.905,
+        "no family history of lung disease": 0.8992
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "alcohol consumption",
+        "alcohol use"
+      ],
+      "canonical_name": "alcohol use",
+      "similarities": {
+        "alcohol use": 0.9151
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "cannabis use",
+        "marijuana use"
+      ],
+      "canonical_name": "cannabis use",
+      "similarities": {
+        "marijuana use": 0.9117
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "edible marijuana",
+        "edible marijuana use",
+        "marijuana edibles use"
+      ],
+      "canonical_name": "edible marijuana",
+      "similarities": {
+        "edible marijuana use": 0.9054,
+        "marijuana edibles use": 0.8754
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "exposure to sick child",
+        "exposure to sick individual"
+      ],
+      "canonical_name": "exposure to sick child",
+      "similarities": {
+        "exposure to sick individual": 0.8691
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "history of smoking",
+        "smoking history"
+      ],
+      "canonical_name": "smoking history",
+      "similarities": {
+        "smoking history": 0.9192
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "immunizations up to date",
+        "up to date immunizations"
+      ],
+      "canonical_name": "immunizations up to date",
+      "similarities": {
+        "up to date immunizations": 0.9546
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no allergies",
+        "no drug allergies"
+      ],
+      "canonical_name": "no allergies",
+      "similarities": {
+        "no drug allergies": 0.8895
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no known sick contacts",
+        "no sick contact",
+        "no sick contact exposure"
+      ],
+      "canonical_name": "no sick contact",
+      "similarities": {
+        "no sick contact": 0.9129,
+        "no sick contact exposure": 0.8569
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no medications",
+        "no regular medications"
+      ],
+      "canonical_name": "no medications",
+      "similarities": {
+        "no regular medications": 0.8913
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no other drug use",
+        "no recreational drug use"
+      ],
+      "canonical_name": "no other drug use",
+      "similarities": {
+        "no recreational drug use": 0.8546
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no smoking",
+        "no smoking household"
+      ],
+      "canonical_name": "no smoking",
+      "similarities": {
+        "no smoking household": 0.8673
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "social alcohol use",
+        "social drinking"
+      ],
+      "canonical_name": "social drinking",
+      "similarities": {
+        "social drinking": 0.8899
+      }
+    },
+    {
+      "entity_type": "TREATMENT",
+      "cluster": [
+        "bronchodilator",
+        "bronchodilators"
+      ],
+      "canonical_name": "bronchodilator",
+      "similarities": {
+        "bronchodilators": 0.8998
+      }
+    },
+    {
+      "entity_type": "TREATMENT",
+      "cluster": [
+        "daily asthma inhaler",
+        "daily inhaler usage"
+      ],
+      "canonical_name": "daily inhaler usage",
+      "similarities": {
+        "daily inhaler usage": 0.8575
+      }
+    },
+    {
+      "entity_type": "TREATMENT",
+      "cluster": [
+        "isolation",
+        "self isolation",
+        "self-isolation"
+      ],
+      "canonical_name": "isolation",
+      "similarities": {
+        "self isolation": 0.9493,
+        "self-isolation": 0.937
+      }
+    },
+    {
+      "entity_type": "PROCEDURE",
+      "cluster": [
+        "basic blood work",
+        "blood work"
+      ],
+      "canonical_name": "blood work",
+      "similarities": {
+        "blood work": 0.8532
+      }
+    },
+    {
+      "entity_type": "PROCEDURE",
+      "cluster": [
+        "chest x ray",
+        "chest xray"
+      ],
+      "canonical_name": "chest xray",
+      "similarities": {
+        "chest xray": 0.9446
+      }
+    },
+    {
+      "entity_type": "PROCEDURE",
+      "cluster": [
+        "heart auscultation",
+        "lung auscultation"
+      ],
+      "canonical_name": "lung auscultation",
+      "similarities": {
+        "lung auscultation": 0.8536
+      }
+    },
+    {
+      "entity_type": "PROCEDURE",
+      "cluster": [
+        "physical exam",
+        "physical examination"
+      ],
+      "canonical_name": "physical exam",
+      "similarities": {
+        "physical examination": 0.9556
+      }
+    }
+  ]
+}

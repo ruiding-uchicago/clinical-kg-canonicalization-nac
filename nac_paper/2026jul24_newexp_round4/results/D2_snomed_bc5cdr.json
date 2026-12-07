@@ -1,0 +1,131 @@
+{
+  "experiment": "D2_snomedct_us_bridge",
+  "embedder": "BGE-M3 (== paper path)",
+  "n_test_mentions": 2318,
+  "n_closed_set_gold_reachable_in_snomed": 2047,
+  "n_open_set": 271,
+  "kb": {
+    "disease_surface_forms": 223603,
+    "chemical_surface_forms": 103088,
+    "disease_concepts": 127373,
+    "chemical_concepts": 48734,
+    "bridge_cuis_with_mesh": 462990
+  },
+  "sweep_raw_all_mentions": [
+    {
+      "threshold": 0.5,
+      "n_rewrites": 1281,
+      "rewrite_rate": 0.5526,
+      "wrong_rate": 0.6932,
+      "effective_correctness": 0.1695
+    },
+    {
+      "threshold": 0.6,
+      "n_rewrites": 1248,
+      "rewrite_rate": 0.5384,
+      "wrong_rate": 0.6859,
+      "effective_correctness": 0.1691
+    },
+    {
+      "threshold": 0.7,
+      "n_rewrites": 1044,
+      "rewrite_rate": 0.4504,
+      "wrong_rate": 0.6379,
+      "effective_correctness": 0.1631
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 893,
+      "rewrite_rate": 0.3852,
+      "wrong_rate": 0.6125,
+      "effective_correctness": 0.1493
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 680,
+      "rewrite_rate": 0.2934,
+      "wrong_rate": 0.5676,
+      "effective_correctness": 0.1268
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 381,
+      "rewrite_rate": 0.1644,
+      "wrong_rate": 0.4698,
+      "effective_correctness": 0.0871
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 167,
+      "rewrite_rate": 0.072,
+      "wrong_rate": 0.3174,
+      "effective_correctness": 0.0492
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 36,
+      "rewrite_rate": 0.0155,
+      "wrong_rate": 0.3056,
+      "effective_correctness": 0.0108
+    }
+  ],
+  "sweep_closed_set_only": [
+    {
+      "threshold": 0.5,
+      "n_rewrites": 1062,
+      "rewrite_rate": 0.5188,
+      "wrong_rate": 0.6299,
+      "effective_correctness": 0.192
+    },
+    {
+      "threshold": 0.6,
+      "n_rewrites": 1043,
+      "rewrite_rate": 0.5095,
+      "wrong_rate": 0.6242,
+      "effective_correctness": 0.1915
+    },
+    {
+      "threshold": 0.7,
+      "n_rewrites": 915,
+      "rewrite_rate": 0.447,
+      "wrong_rate": 0.5869,
+      "effective_correctness": 0.1847
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 795,
+      "rewrite_rate": 0.3884,
+      "wrong_rate": 0.5648,
+      "effective_correctness": 0.169
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 623,
+      "rewrite_rate": 0.3043,
+      "wrong_rate": 0.5281,
+      "effective_correctness": 0.1436
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 359,
+      "rewrite_rate": 0.1754,
+      "wrong_rate": 0.4373,
+      "effective_correctness": 0.0987
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 163,
+      "rewrite_rate": 0.0796,
+      "wrong_rate": 0.3006,
+      "effective_correctness": 0.0557
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 35,
+      "rewrite_rate": 0.0171,
+      "wrong_rate": 0.2857,
+      "effective_correctness": 0.0122
+    }
+  ],
+  "runtime_sec": 388.0
+}

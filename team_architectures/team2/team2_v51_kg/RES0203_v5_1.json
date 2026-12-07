@@ -1,0 +1,435 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] I have this dry cough",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] can't smell things as well",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "loss of taste",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] seem to have lost my sense of taste",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "[P-10] no fevers",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_005",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "[P-11] No",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_006",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "[P-12] no, no headaches",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_007",
+      "text": "absent sore throat",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] No",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_008",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] No",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_009",
+      "text": "absent muscle ache",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] Uh no",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_010",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-22] No no chest pain",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_011",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "[D-39] symptoms are consistent with some common covid symptoms",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_012",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "[D-39] we would do a swab",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_013",
+      "text": "self isolation",
+      "type": "TREATMENT",
+      "evidence": "[D-39] You definitely have to self isolate",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_014",
+      "text": "absent previous similar episodes",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-3] No, no, nothing like this",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_015",
+      "text": "no known sick contacts",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-17] Um no not that I can remember",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_016",
+      "text": "exposure hiking with partner",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-18] I went hiking with my partner",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_017",
+      "text": "up to date immunizations",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-20] Yes",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_018",
+      "text": "no cough triggers",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-21] No",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_019",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-23] Um no no",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_020",
+      "text": "no medications",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-24] No",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_021",
+      "text": "no surgery or hospitalization",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-25] Um no",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_022",
+      "text": "no allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-26] No allergies",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_023",
+      "text": "no family history of respiratory problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-27] No, nothing like that",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_024",
+      "text": "lives with parents",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-29] I live with my parents and my younger sibling",
+      "turn_id": "P-29"
+    },
+    {
+      "id": "N_025",
+      "text": "diet",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-31] Yeah, I think so",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_026",
+      "text": "exercise",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-31] Yeah, I think so",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_027",
+      "text": "no smoking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-32] Uh no",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_028",
+      "text": "occasional alcohol use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-33] Uh I I have drank alcohol before but not not regularly",
+      "turn_id": "P-33"
+    },
+    {
+      "id": "N_029",
+      "text": "marijuana edibles use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-34] Um I have taken edibles before but also not very regularly",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_030",
+      "text": "no other drug use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-35] No",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_031",
+      "text": "reduced olfactory function",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] I I've I've noticed that I can't smell things as well, as I used to be able to smell them",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_032",
+      "text": "loss of gustatory function",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] I I've I've noticed that... I seem to have lost my sense of taste",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_033",
+      "text": "inability to taste banana",
+      "type": "SYMPTOM",
+      "evidence": "[P-4] but I can taste normal things like I can't taste of banana",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_034",
+      "text": "retained taste for salt",
+      "type": "SYMPTOM",
+      "evidence": "[P-4] I can taste really, really salty foods",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_035",
+      "text": "residence in town",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-30] Yes, yeah",
+      "turn_id": "P-30"
+    },
+    {
+      "id": "N_036",
+      "text": "student status",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-36] currently in high school",
+      "turn_id": "P-36"
+    },
+    {
+      "id": "N_037",
+      "text": "high school senior",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-36] last year of high school",
+      "turn_id": "P-36"
+    },
+    {
+      "id": "N_038",
+      "text": "online schooling",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-37] we're doing things online now",
+      "turn_id": "P-37"
+    },
+    {
+      "id": "N_039",
+      "text": "absent productive sputum",
+      "type": "SYMPTOM",
+      "evidence": "[P-7] It's dry... not bringing up anything",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_040",
+      "text": "travel history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-18] I went hiking",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_041",
+      "text": "instruction to self-isolate",
+      "type": "TREATMENT",
+      "evidence": "[D-39] You definitely have to self isolate",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_042",
+      "text": "follow-up appointment",
+      "type": "TREATMENT",
+      "evidence": "[D-40] we'll go over this... when we come back",
+      "turn_id": "D-40"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: I definitely like to get you a covid test just because your symptoms are consistent with some common covid symptoms.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: I definitely like to get you a covid test just because your symptoms are consistent with some common covid symptoms.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: I definitely like to get you a covid test just because your symptoms are consistent with some common covid symptoms.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_011",
+      "type": "RULES_OUT",
+      "evidence": "[P-10] P: Fevers, no fevers.",
+      "turn_id": "P-10"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_011",
+      "type": "RULES_OUT",
+      "evidence": "[P-11] P: No.",
+      "turn_id": "P-11"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[D-39] D: ...basically that means that we would do a swab.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-39] D: You definitely have to self isolate between now and when you get the results back, potentially even if it's negative, longer, if you're still having symptoms.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_016",
+      "target_id": "N_011",
+      "type": "CAUSES",
+      "evidence": "[P-18] P: Um I went hiking with my partner two weeks ago. I guess there were some people who kind of brushed by us, but other than that I don't see where else I could have gotten this from.",
+      "turn_id": "P-18"
+    },
+    {
+      "source_id": "N_031",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[P-1] P: Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them...",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_032",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[P-1] P: Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them and I seem to have lost my sense of taste as well.",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_033",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[P-4] P: I can taste normal things like I can't taste of banana.",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_034",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "[P-4] P: ...and then and then I can taste really, really salty foods, but I can taste normal things like I can't taste of banana.",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_033",
+      "target_id": "N_032",
+      "type": "INDICATES",
+      "evidence": "[P-1] P: ...seem to have lost my sense of taste as well.",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_034",
+      "target_id": "N_032",
+      "type": "INDICATES",
+      "evidence": "[P-4] P: ...and then and then I can taste really, really salty foods...",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "[P-7] P: It's dry. ... [P-7] P: It's dry.",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_041",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-39] D: You definitely have to self isolate between now and when you get the results back, potentially even if it's negative, longer, if you're still having symptoms.",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_042",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-40] D: There might be a couple other tests we want to do. We might have more questions when we come back, we'll go over this with the doctor that I'm working with today, but just wanted to give you a heads up of what to expect next.",
+      "turn_id": "D-40"
+    },
+    {
+      "source_id": "N_031",
+      "target_id": "N_032",
+      "type": "INDICATES",
+      "evidence": "[P-1] P: Yeah, so for the past two days I I've I've noticed that I can't smell things as well, as I used to be able to smell them and I seem to have lost my sense of taste as well.",
+      "turn_id": "P-1"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 28157,
+    "completion_tokens": 62370
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

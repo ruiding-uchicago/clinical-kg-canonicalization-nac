@@ -1,0 +1,57 @@
+{
+  "patient_id": "RES0214",
+  "most_likely_diagnosis": "Influenza",
+  "summary": "The patient's symptoms of stuffy nose, sore throat, muscle ache, and fever are consistent with influenza. The patient has a history of receiving the flu shot, which may have some protective effect but does not guarantee immunity. Further testing is needed to confirm the diagnosis.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Influenza",
+      "probability": 0.55,
+      "reasoning": "The patient's symptoms of fever, sore throat, and muscle ache are common in influenza. The patient has a history of receiving the flu shot, which may have some protective effect but does not guarantee immunity.",
+      "supporting_evidence": [
+        "stuffy nose",
+        "sore throat",
+        "fever"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Common Cold",
+      "probability": 0.3,
+      "reasoning": "The patient's symptoms of stuffy nose and sore throat are also consistent with a common cold. However, the presence of fever and muscle ache makes influenza more likely.",
+      "supporting_evidence": [
+        "stuffy nose",
+        "sore throat"
+      ],
+      "against_evidence": [
+        "fever"
+      ]
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Viral Pharyngitis",
+      "probability": 0.15,
+      "reasoning": "The patient's sore throat could be due to viral pharyngitis, but the presence of fever and muscle ache makes influenza more likely.",
+      "supporting_evidence": [
+        "sore throat"
+      ],
+      "against_evidence": [
+        "fever",
+        "muscle ache"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform a COVID-19 swab to rule out COVID-19",
+    "Consider obtaining a rapid influenza diagnostic test (RIDT) or PCR to confirm the diagnosis of influenza",
+    "Monitor the patient's symptoms and vital signs for any changes"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms, medical history, and treatments. However, further testing is needed to confirm the diagnosis due to the presence of overlapping symptoms between influenza and common cold.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.7,
+    "kg_nodes_used": 20
+  }
+}

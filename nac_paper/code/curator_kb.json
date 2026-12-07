@@ -1,0 +1,1112 @@
+[
+  {
+    "entity_id": "curated:E_0001",
+    "label": "nasal congestion",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0002",
+    "label": "runny nose",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0003",
+    "label": "fatigue",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0004",
+    "label": "nose",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0005",
+    "label": "viral infection / common cold",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0006",
+    "label": "covid-19",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0007",
+    "label": "type 1 diabetes",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0008",
+    "label": "insulin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0009",
+    "label": "decongestants",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0010",
+    "label": "tylenol cold",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0011",
+    "label": "covid swab",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0012",
+    "label": "daycare exposure",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0013",
+    "label": "headache",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0014",
+    "label": "dry cough",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0015",
+    "label": "nausea",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0016",
+    "label": "vomiting",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0017",
+    "label": "diarrhea",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0018",
+    "label": "loss of smell",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0019",
+    "label": "forehead",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0020",
+    "label": "top of head",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0021",
+    "label": "tylenol",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0022",
+    "label": "viral illness",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0023",
+    "label": "hydration",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0024",
+    "label": "isolation",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0025",
+    "label": "nsaids",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0026",
+    "label": "no chronic conditions",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0027",
+    "label": "non-smoker",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0028",
+    "label": "shortness of breath",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0029",
+    "label": "cough",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0030",
+    "label": "yellow sputum",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0031",
+    "label": "chest pain",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0032",
+    "label": "chills",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0033",
+    "label": "copd",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0034",
+    "label": "copd exacerbation",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0035",
+    "label": "high cholesterol",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0036",
+    "label": "smoking",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0037",
+    "label": "family history lung cancer",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0038",
+    "label": "hypertension history",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0039",
+    "label": "ventolin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0040",
+    "label": "spiriva",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0041",
+    "label": "atorvastatin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0042",
+    "label": "diuretic",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0043",
+    "label": "supplemental oxygen",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0044",
+    "label": "steroids",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0045",
+    "label": "antibiotics",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0046",
+    "label": "cbc",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0047",
+    "label": "electrolytes",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0048",
+    "label": "kidney function test",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0049",
+    "label": "abg",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0050",
+    "label": "chest x-ray",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0051",
+    "label": "pulse oximetry",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0052",
+    "label": "chest",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0053",
+    "label": "sore throat",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0054",
+    "label": "difficulty swallowing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0055",
+    "label": "difficulty breathing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0056",
+    "label": "loss of taste",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0057",
+    "label": "muscle ache",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0058",
+    "label": "mononucleosis",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0059",
+    "label": "smoking history",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0060",
+    "label": "long acting beta agonist",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0061",
+    "label": "vitamins",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0062",
+    "label": "salt water gargle",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0063",
+    "label": "painkillers",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0064",
+    "label": "throat",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0065",
+    "label": "fever",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0066",
+    "label": "temperature ~101 f",
+    "entity_type": "LAB_RESULT"
+  },
+  {
+    "entity_id": "curated:E_0067",
+    "label": "decreased appetite",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0068",
+    "label": "infection",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0069",
+    "label": "asthma",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0070",
+    "label": "14-day isolation",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0071",
+    "label": "school exposure",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0072",
+    "label": "immunizations up to date",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0073",
+    "label": "broken arm",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0074",
+    "label": "no allergies",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0075",
+    "label": "covid test",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0076",
+    "label": "absent fever",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0077",
+    "label": "absent shortness of breath",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0078",
+    "label": "absent headache",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0079",
+    "label": "absent sore throat",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0080",
+    "label": "absent chest pain",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0081",
+    "label": "absent muscle ache",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0082",
+    "label": "absent chills/night sweats",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0083",
+    "label": "hiking exposure",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0084",
+    "label": "alcohol use",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0085",
+    "label": "cannabis use",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0086",
+    "label": "absent chills",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0087",
+    "label": "absent nausea",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0088",
+    "label": "absent vomiting",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0089",
+    "label": "absent abdominal pain",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0090",
+    "label": "absent back or muscle pain",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0091",
+    "label": "absent wheezing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0092",
+    "label": "family history of asthma",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0093",
+    "label": "asthma ruled out",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0094",
+    "label": "absent loss of taste/smell",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0095",
+    "label": "mucus production",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0096",
+    "label": "flu-like symptoms",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0097",
+    "label": "chest soreness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0098",
+    "label": "no fever",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0099",
+    "label": "no difficulty breathing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0100",
+    "label": "reflux",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0101",
+    "label": "anxiety",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0102",
+    "label": "hay fever",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0103",
+    "label": "dietary modification",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0104",
+    "label": "physical exam",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0105",
+    "label": "hospital worker",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0106",
+    "label": "worsening cough",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0107",
+    "label": "green sputum",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0108",
+    "label": "hemoptysis",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0109",
+    "label": "sinus pressure",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0110",
+    "label": "hypertension",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0111",
+    "label": "sick contact exposure",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0112",
+    "label": "prior er visits",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0113",
+    "label": "respiratory infection",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0114",
+    "label": "chest auscultation",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0115",
+    "label": "laboratory tests",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0116",
+    "label": "vital signs",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0117",
+    "label": "inhalers",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0118",
+    "label": "maintenance inhaler",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0119",
+    "label": "rescue inhaler",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0120",
+    "label": "lifestyle modifications",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0121",
+    "label": "lungs",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0122",
+    "label": "sinuses",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0123",
+    "label": "temperature 37.4 c",
+    "entity_type": "LAB_RESULT"
+  },
+  {
+    "entity_id": "curated:E_0124",
+    "label": "seizure",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0125",
+    "label": "epilepsy",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0126",
+    "label": "keppra",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0127",
+    "label": "missed medication dose",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0128",
+    "label": "family history of epilepsy",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0129",
+    "label": "weakness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0130",
+    "label": "enlarged prostate",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0131",
+    "label": "avodart",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0132",
+    "label": "tums",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0133",
+    "label": "past smoking",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0134",
+    "label": "suspected infection",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0135",
+    "label": "wheezing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0136",
+    "label": "chest tightness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0137",
+    "label": "nighttime symptoms",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0138",
+    "label": "asthma",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0139",
+    "label": "suspected allergies",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0140",
+    "label": "bronchodilator puffer",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0141",
+    "label": "exercise trigger",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0142",
+    "label": "cold air trigger",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0143",
+    "label": "pollen trigger",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0144",
+    "label": "dyspnea on exertion",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0145",
+    "label": "pleuritic chest pain",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0146",
+    "label": "right chest",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0147",
+    "label": "hypercholesterolemia",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0148",
+    "label": "lipitor",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0149",
+    "label": "wisdom teeth removal",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0150",
+    "label": "family hx lung cancer",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0151",
+    "label": "travel to sarnia",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0152",
+    "label": "chemical plant work",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0153",
+    "label": "scratchy throat",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0154",
+    "label": "malaise",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0155",
+    "label": "post nasal drip",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0156",
+    "label": "head",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0157",
+    "label": "seasonal allergies",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0158",
+    "label": "claritin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0159",
+    "label": "allergy shots",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0160",
+    "label": "oral contraceptive (deyo)",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0161",
+    "label": "family hx allergies (father)",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0162",
+    "label": "family hx asthma (cousin)",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0163",
+    "label": "brother had cold",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0164",
+    "label": "upper respiratory infection",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0165",
+    "label": "tried marijuana once",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0166",
+    "label": "productive cough",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0167",
+    "label": "chest pain with coughing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0168",
+    "label": "subjective fever",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0169",
+    "label": "sleep disturbance",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0170",
+    "label": "eczema",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0171",
+    "label": "moisturizing creams",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0172",
+    "label": "possible cat allergy",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0173",
+    "label": "marijuana vaping",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0174",
+    "label": "sharp pain with deep breath",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0175",
+    "label": "stress",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0176",
+    "label": "family history heart attack",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0177",
+    "label": "advil",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0178",
+    "label": "alka-seltzer",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0179",
+    "label": "multivitamin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0180",
+    "label": "anxiety attacks",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0181",
+    "label": "breathing faster",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0182",
+    "label": "difficulty deep breathing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0183",
+    "label": "absent palpitations",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0184",
+    "label": "heart disease concern",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0185",
+    "label": "absent asthma",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0186",
+    "label": "absent arrhythmia",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0187",
+    "label": "stuffy nose",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0188",
+    "label": "influenza",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0189",
+    "label": "cholecystectomy",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0190",
+    "label": "prediabetes",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0191",
+    "label": "penicillin allergy",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0192",
+    "label": "penicillin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0193",
+    "label": "rash",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0194",
+    "label": "sick contact - husband",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0195",
+    "label": "reactine",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0196",
+    "label": "past viral infections",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0197",
+    "label": "nocturnal wheezing",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0198",
+    "label": "carpets in home",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0199",
+    "label": "chest pain (absent)",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0200",
+    "label": "hoarseness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0201",
+    "label": "phlegm",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0202",
+    "label": "salbutamol",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0203",
+    "label": "rescue puffer",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0204",
+    "label": "ramipril",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0205",
+    "label": "lung auscultation",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0206",
+    "label": "asthma exacerbation",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0207",
+    "label": "cardiac ischemia",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0208",
+    "label": "tick bite",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0209",
+    "label": "behind left knee",
+    "entity_type": "LOCATION"
+  },
+  {
+    "entity_id": "curated:E_0210",
+    "label": "redness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0211",
+    "label": "tenderness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0212",
+    "label": "soreness",
+    "entity_type": "SYMPTOM"
+  },
+  {
+    "entity_id": "curated:E_0213",
+    "label": "lyme disease",
+    "entity_type": "DIAGNOSIS"
+  },
+  {
+    "entity_id": "curated:E_0214",
+    "label": "prophylactic antibiotics",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0215",
+    "label": "tick species identification",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0216",
+    "label": "lyme serology",
+    "entity_type": "PROCEDURE"
+  },
+  {
+    "entity_id": "curated:E_0217",
+    "label": "prior tick bite",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0218",
+    "label": "prior bullseye rash",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0219",
+    "label": "gardening exposure",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0220",
+    "label": "statin",
+    "entity_type": "TREATMENT"
+  },
+  {
+    "entity_id": "curated:E_0221",
+    "label": "no drug allergies",
+    "entity_type": "MEDICAL_HISTORY"
+  },
+  {
+    "entity_id": "curated:E_0222",
+    "label": "absent joint pain",
+    "entity_type": "SYMPTOM"
+  }
+]

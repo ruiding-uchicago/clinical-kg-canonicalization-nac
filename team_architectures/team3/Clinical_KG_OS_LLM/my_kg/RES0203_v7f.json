@@ -1,0 +1,315 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "can't smell things as well",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "loss of taste",
+      "type": "SYMPTOM",
+      "evidence": "lost my sense of taste",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "mild dry cough",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "Fevers, no fevers",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_005",
+      "text": "absent difficulty breathing",
+      "type": "SYMPTOM",
+      "evidence": "No",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_006",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "no, no headaches",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_007",
+      "text": "absent sore throat",
+      "type": "SYMPTOM",
+      "evidence": "No",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_008",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "No",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_009",
+      "text": "absent muscle ache",
+      "type": "SYMPTOM",
+      "evidence": "Uh no",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_010",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "No no chest pain",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_011",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "worried it's covid",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_012",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "get you a covid test... swab",
+      "turn_id": "D-39"
+    },
+    {
+      "id": "N_013",
+      "text": "nose",
+      "type": "LOCATION",
+      "evidence": "loss of sense of smell and taste",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_014",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Um no no",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_015",
+      "text": "no allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No allergies",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_016",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Uh no",
+      "turn_id": "P-32"
+    },
+    {
+      "id": "N_017",
+      "text": "no prior similar symptoms",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No, no, nothing like this",
+      "turn_id": "P-3"
+    },
+    {
+      "id": "N_018",
+      "text": "absent asthma",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_019",
+      "text": "absent cancer",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_020",
+      "text": "absent heart problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_021",
+      "text": "no medications",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_022",
+      "text": "absent surgery",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Um no",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_023",
+      "text": "recent hiking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "hiking with my partner",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_024",
+      "text": "outdoor activity",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "out of the house",
+      "turn_id": "P-38"
+    },
+    {
+      "id": "N_025",
+      "text": "common cold",
+      "type": "DIAGNOSIS",
+      "evidence": "Can you think of anything that triggers it? It's called the cold",
+      "turn_id": "D-21"
+    },
+    {
+      "id": "N_026",
+      "text": "edible marijuana",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I have taken edibles before but also not very regularly",
+      "turn_id": "P-34"
+    },
+    {
+      "id": "N_027",
+      "text": "immunizations up to date",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Are your immunizations up to date? Yes.",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_028",
+      "text": "close contact",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "there were some people who kind of brushed by us",
+      "turn_id": "P-18"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "can't smell",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "lost taste",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "dry cough",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_011",
+      "type": "RULES_OUT",
+      "evidence": "swab",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_012",
+      "target_id": "N_011",
+      "type": "CONFIRMS",
+      "evidence": "swab",
+      "turn_id": "D-39"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_013",
+      "type": "LOCATED_AT",
+      "evidence": "smell",
+      "turn_id": "D-1"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no fevers",
+      "turn_id": "D-10"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no breathing",
+      "turn_id": "D-11"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no headache",
+      "turn_id": "D-12"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no sore throat",
+      "turn_id": "D-13"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no chills",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no muscle ache",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_010",
+      "target_id": "N_011",
+      "type": "INDICATES",
+      "evidence": "no chest pain",
+      "turn_id": "D-16"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 24,
+    "pass2_nodes": 4,
+    "edges_raw": 13,
+    "final_nodes": 28,
+    "final_edges": 13
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 3321,
+      "completion_tokens": 9209
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 2644,
+      "completion_tokens": 12277
+    },
+    "pass3_relations": {
+      "prompt_tokens": 2464,
+      "completion_tokens": 3898
+    }
+  }
+}

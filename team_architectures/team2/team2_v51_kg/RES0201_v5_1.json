@@ -1,0 +1,323 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] the sore throat it started about four days ago",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_002",
+      "text": "onset of sore throat four days",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] the sore throat it started about four days ago",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_003",
+      "text": "difficulty swallowing food",
+      "type": "SYMPTOM",
+      "evidence": "[P-2] ... I'm even having some issues swallowing food.",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_004",
+      "text": "difficulty breathing",
+      "type": "SYMPTOM",
+      "evidence": "[P-7] That's right",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_005",
+      "text": "constant difficulty breathing",
+      "type": "SYMPTOM",
+      "evidence": "[P-10] It's it's just there all the time",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "N_006",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] Maybe taste a little bit but not smell",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_007",
+      "text": "loss of taste",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] Maybe taste a little bit but not smell",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_008",
+      "text": "muscle aches",
+      "type": "SYMPTOM",
+      "evidence": "[P-25] I feel like my muscles all ache",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_009",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "evidence": "[P-25] I felt tired",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_010",
+      "text": "absent cough",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] No",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_011",
+      "text": "absent runny nose",
+      "type": "SYMPTOM",
+      "evidence": "[P-16] No runny nose",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_012",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "evidence": "[P-17] No",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_013",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-18] Ah nope, no chest pain",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_014",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "[P-23] I don't think so",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_015",
+      "text": "absent chills",
+      "type": "SYMPTOM",
+      "evidence": "[P-24] No",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_016",
+      "text": "absent night sweats",
+      "type": "SYMPTOM",
+      "evidence": "[P-24] No",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_017",
+      "text": "mononucleosis",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-5] I had mono",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_018",
+      "text": "COPD",
+      "type": "DIAGNOSIS",
+      "evidence": "[P-27] Um I have mild COPD",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_019",
+      "text": "smoking history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-35] I smoked for 40 years",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_020",
+      "text": "absent allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-31] Um no, no allergies",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_021",
+      "text": "absent family history of respiratory problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-41] No",
+      "turn_id": "P-41"
+    },
+    {
+      "id": "N_022",
+      "text": "salt water gargle",
+      "type": "TREATMENT",
+      "evidence": "[P-6] gargling with salt water",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_023",
+      "text": "painkillers",
+      "type": "TREATMENT",
+      "evidence": "[P-6] painkillers",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_024",
+      "text": "isolation",
+      "type": "TREATMENT",
+      "evidence": "[D-43] will have to isolate",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_025",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] that will probably do a covid swab",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_026",
+      "text": "chest xray",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] get you a chest xray",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_027",
+      "text": "Immunizations up to date",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-14] Ah yes, everything's up to date",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_028",
+      "text": "Difficulty breathing onset yesterday",
+      "type": "SYMPTOM",
+      "evidence": "[P-8] That actually started yesterday",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_029",
+      "text": "Muscle aches onset",
+      "type": "SYMPTOM",
+      "evidence": "[P-26] That started. Like immediately after my sore throat",
+      "turn_id": "P-26"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_019",
+      "target_id": "N_018",
+      "type": "CAUSES",
+      "evidence": "[P-35] P: I did, I smoked for 40 years.",
+      "turn_id": "D-35"
+    },
+    {
+      "source_id": "N_022",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-6] P: I've tried, you know, I've tried gargling with salt water.",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_001",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-6] P: I've tried some painkillers",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_018",
+      "type": "INDICATES",
+      "evidence": "[P-27] P: Um I have mild COPD.",
+      "turn_id": "D-27"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "[P-8] P: That actually started yesterday",
+      "turn_id": "D-8"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[D-43] D: ...symptoms are in line with common symptoms of covid 19, that will probably do a covid swab...",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[D-43] D: ...symptoms are in line with common symptoms of covid 19, that will probably do a covid swab...",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_025",
+      "type": "INDICATES",
+      "evidence": "[D-43] D: ...symptoms are in line with common symptoms of covid 19, that will probably do a covid swab...",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_018",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-43] D: ...we will probably get you a chest xray 'cause we want to get an idea of what's going on in there.",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_008",
+      "type": "CAUSES",
+      "evidence": "[P-26] P: That started. Like immediately after my sore throat.",
+      "turn_id": "D-26"
+    },
+    {
+      "source_id": "N_026",
+      "target_id": "N_018",
+      "type": "CONFIRMS",
+      "evidence": "[D-43] D: ...we will probably get you a chest xray 'cause we want to get an idea of what's going on in there.",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_018",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "[P-8] P: That actually started yesterday",
+      "turn_id": "D-8"
+    },
+    {
+      "source_id": "N_017",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "[P-5] P: I I, I guess when I was younger I had mono. And I had a sore throat when I had that, yeah.",
+      "turn_id": "D-5"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_003",
+      "type": "CAUSES",
+      "evidence": "[P-2] P: Sure, yeah the sore throat it started about four days ago. And it's really it's it's very sore. I can drink fluids OK but I'm even having some issues swallowing food.",
+      "turn_id": "D-2"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_029",
+      "type": "CAUSES",
+      "evidence": "[P-26] P: That started. Like immediately after my sore throat.",
+      "turn_id": "D-26"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 26625,
+    "completion_tokens": 58576
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

@@ -1,0 +1,366 @@
+{
+  "n_cases": 16,
+  "raters": [
+    "human",
+    "gpt5",
+    "claude",
+    "gemini"
+  ],
+  "label_domain": [
+    "A",
+    "B",
+    "C",
+    "D"
+  ],
+  "label_matrix": [
+    {
+      "case_id": "p001",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p002",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p003",
+      "human": "B",
+      "gpt5": "B",
+      "claude": "B",
+      "gemini": "B"
+    },
+    {
+      "case_id": "p004",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p005",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p006",
+      "human": "B",
+      "gpt5": "B",
+      "claude": "B",
+      "gemini": "B"
+    },
+    {
+      "case_id": "p007",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p008",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p009",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p010",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p011",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p012",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p013",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p014",
+      "human": "A",
+      "gpt5": "C",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p015",
+      "human": "A",
+      "gpt5": "A",
+      "claude": "A",
+      "gemini": "A"
+    },
+    {
+      "case_id": "p016",
+      "human": "B",
+      "gpt5": "B",
+      "claude": "B",
+      "gemini": "B"
+    }
+  ],
+  "rater_label_distribution": {
+    "human": {
+      "A": 13,
+      "B": 3
+    },
+    "gpt5": {
+      "A": 12,
+      "B": 3,
+      "C": 1
+    },
+    "claude": {
+      "A": 13,
+      "B": 3
+    },
+    "gemini": {
+      "A": 13,
+      "B": 3
+    }
+  },
+  "pairwise_cohen_kappa": {
+    "human__gpt5": 0.8242,
+    "human__claude": 1.0,
+    "human__gemini": 1.0,
+    "gpt5__claude": 0.8242,
+    "gpt5__gemini": 0.8242,
+    "claude__gemini": 1.0
+  },
+  "fleiss_kappa_4_raters": 0.9052,
+  "agreement_with_human": {
+    "gpt5": {
+      "n_agree": 15,
+      "n_total": 16,
+      "rate": 0.9375
+    },
+    "claude": {
+      "n_agree": 16,
+      "n_total": 16,
+      "rate": 1.0
+    },
+    "gemini": {
+      "n_agree": 16,
+      "n_total": 16,
+      "rate": 1.0
+    }
+  },
+  "per_case_disagreement": [
+    {
+      "case_id": "p001",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p002",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p003",
+      "labels": {
+        "human": "B",
+        "gpt5": "B",
+        "claude": "B",
+        "gemini": "B"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p004",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p005",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p006",
+      "labels": {
+        "human": "B",
+        "gpt5": "B",
+        "claude": "B",
+        "gemini": "B"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p007",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p008",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p009",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p010",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p011",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p012",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p013",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p014",
+      "labels": {
+        "human": "A",
+        "gpt5": "C",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "3-1"
+    },
+    {
+      "case_id": "p015",
+      "labels": {
+        "human": "A",
+        "gpt5": "A",
+        "claude": "A",
+        "gemini": "A"
+      },
+      "pattern": "unanimous"
+    },
+    {
+      "case_id": "p016",
+      "labels": {
+        "human": "B",
+        "gpt5": "B",
+        "claude": "B",
+        "gemini": "B"
+      },
+      "pattern": "unanimous"
+    }
+  ],
+  "pattern_counts": {
+    "unanimous": 15,
+    "3-1": 1
+  },
+  "stratified_by_group": {
+    "tau_0.85_full": {
+      "n": 6,
+      "pairwise_cohen_kappa": {
+        "human__gpt5": 1.0,
+        "human__claude": 1.0,
+        "human__gemini": 1.0,
+        "gpt5__claude": 1.0,
+        "gpt5__gemini": 1.0,
+        "claude__gemini": 1.0
+      },
+      "fleiss_kappa": 1.0
+    },
+    "tau_0.70_sample": {
+      "n": 10,
+      "pairwise_cohen_kappa": {
+        "human__gpt5": 0.6296,
+        "human__claude": 1.0,
+        "human__gemini": 1.0,
+        "gpt5__claude": 0.6296,
+        "gpt5__gemini": 0.6296,
+        "claude__gemini": 1.0
+      },
+      "fleiss_kappa": 0.7765
+    }
+  }
+}

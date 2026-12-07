@@ -1,0 +1,193 @@
+{
+  "unified_in": "/home/ruiding/Hackathon2026/participant_submissions/team3_extracted/LLM_team3/Data-Geeks-main/Clinical_KG_OS_LLM/data/submission/unified_graph_Data_Geeks.json",
+  "kb": "/home/ruiding/Hackathon2026/nac_paper/code/curator_kb.json",
+  "threshold": 0.85,
+  "negation_check": true,
+  "n_nodes_scanned": 316,
+  "n_no_curator_for_type": 0,
+  "n_below_threshold": 173,
+  "n_already_canonical": 118,
+  "n_rejected_negation": 1,
+  "n_rewritten": 24,
+  "rewrites": [
+    {
+      "node_id": "E_0003",
+      "type": "SYMPTOM",
+      "text_original": "absent cough",
+      "text_canonical": "absent nausea",
+      "cosine": 0.8611
+    },
+    {
+      "node_id": "E_0011",
+      "type": "SYMPTOM",
+      "text_original": "absent belly pain",
+      "text_canonical": "absent abdominal pain",
+      "cosine": 0.9262
+    },
+    {
+      "node_id": "E_0021",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "type one diabetes",
+      "text_canonical": "type 1 diabetes",
+      "cosine": 0.9486
+    },
+    {
+      "node_id": "E_0027",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "marijuana use",
+      "text_canonical": "cannabis use",
+      "cosine": 0.9117
+    },
+    {
+      "node_id": "E_0063",
+      "type": "PROCEDURE",
+      "text_original": "chest xray",
+      "text_canonical": "chest x-ray",
+      "cosine": 0.9673
+    },
+    {
+      "node_id": "E_0069",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "cholesterol",
+      "text_canonical": "high cholesterol",
+      "cosine": 0.8845
+    },
+    {
+      "node_id": "E_0080",
+      "type": "SYMPTOM",
+      "text_original": "difficulty swallowing food",
+      "text_canonical": "difficulty swallowing",
+      "cosine": 0.9563
+    },
+    {
+      "node_id": "E_0087",
+      "type": "SYMPTOM",
+      "text_original": "absent night sweats",
+      "text_canonical": "absent chills/night sweats",
+      "cosine": 0.8756
+    },
+    {
+      "node_id": "E_0097",
+      "type": "SYMPTOM",
+      "text_original": "loss of appetite",
+      "text_canonical": "decreased appetite",
+      "cosine": 0.9044
+    },
+    {
+      "node_id": "E_0102",
+      "type": "TREATMENT",
+      "text_original": "14 days isolation",
+      "text_canonical": "14-day isolation",
+      "cosine": 0.9762
+    },
+    {
+      "node_id": "E_0107",
+      "type": "SYMPTOM",
+      "text_original": "absent joint ache",
+      "text_canonical": "absent joint pain",
+      "cosine": 0.9106
+    },
+    {
+      "node_id": "E_0118",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family history asthma",
+      "text_canonical": "family history of asthma",
+      "cosine": 0.9822
+    },
+    {
+      "node_id": "E_0139",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "hospital work",
+      "text_canonical": "hospital worker",
+      "cosine": 0.8967
+    },
+    {
+      "node_id": "E_0163",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "family history epilepsy",
+      "text_canonical": "family history of epilepsy",
+      "cosine": 0.9709
+    },
+    {
+      "node_id": "E_0178",
+      "type": "SYMPTOM",
+      "text_original": "wheezy",
+      "text_canonical": "wheezing",
+      "cosine": 0.8727
+    },
+    {
+      "node_id": "E_0218",
+      "type": "SYMPTOM",
+      "text_original": "post-nasal drip",
+      "text_canonical": "post nasal drip",
+      "cosine": 0.9731
+    },
+    {
+      "node_id": "E_0223",
+      "type": "SYMPTOM",
+      "text_original": "absent other pain",
+      "text_canonical": "absent joint pain",
+      "cosine": 0.8552
+    },
+    {
+      "node_id": "E_0228",
+      "type": "MEDICAL_HISTORY",
+      "text_original": "cat allergy",
+      "text_canonical": "possible cat allergy",
+      "cosine": 0.8783
+    },
+    {
+      "node_id": "E_0240",
+      "type": "TREATMENT",
+      "text_original": "multi vitamin",
+      "text_canonical": "multivitamin",
+      "cosine": 0.9324
+    },
+    {
+      "node_id": "E_0285",
+      "type": "SYMPTOM",
+      "text_original": "night wheezing",
+      "text_canonical": "nocturnal wheezing",
+      "cosine": 0.9402
+    },
+    {
+      "node_id": "E_0291",
+      "type": "TREATMENT",
+      "text_original": "rescue puffers",
+      "text_canonical": "rescue puffer",
+      "cosine": 0.9612
+    },
+    {
+      "node_id": "E_0300",
+      "type": "LOCATION",
+      "text_original": "left knee",
+      "text_canonical": "behind left knee",
+      "cosine": 0.8795
+    },
+    {
+      "node_id": "E_0302",
+      "type": "LOCATION",
+      "text_original": "back of knee",
+      "text_canonical": "behind left knee",
+      "cosine": 0.8517
+    },
+    {
+      "node_id": "E_0307",
+      "type": "PROCEDURE",
+      "text_original": "tick identification",
+      "text_canonical": "tick species identification",
+      "cosine": 0.9222
+    }
+  ],
+  "rejected_by_negation": [
+    {
+      "node_id": "E_0086",
+      "type": "SYMPTOM",
+      "text_original": "absent runny nose",
+      "text_proposed": "runny nose",
+      "cosine": 0.8559,
+      "student_is_negative": true,
+      "label_is_negative": false
+    }
+  ]
+}

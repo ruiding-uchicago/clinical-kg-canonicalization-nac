@@ -1,0 +1,56 @@
+{
+  "patient_id": "RES0210",
+  "most_likely_diagnosis": "Community-Acquired Pneumonia (CAP)",
+  "summary": "The patient's symptoms of runny nose, cough, yellow sputum, fever, and chest pain, along with a history of smoking, suggest an infectious process. The presence of shortness of breath and raspy cough may indicate respiratory compromise.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "Community-Acquired Pneumonia (CAP)",
+      "probability": 0.611,
+      "reasoning": "The patient's symptoms, particularly the production of yellow sputum and fever, are consistent with CAP. The history of smoking increases the risk for respiratory infections.",
+      "supporting_evidence": [
+        "runny nose",
+        "cough",
+        "yellow sputum",
+        "fever"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "Acute Bronchitis",
+      "probability": 0.278,
+      "reasoning": "The patient's cough and production of yellow sputum could also be consistent with acute bronchitis, especially given the history of smoking.",
+      "supporting_evidence": [
+        "cough",
+        "yellow sputum"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "Pneumothorax",
+      "probability": 0.111,
+      "reasoning": "The patient's chest pain and shortness of breath could be indicative of a pneumothorax, but this is less likely given the absence of other typical symptoms.",
+      "supporting_evidence": [
+        "chest pain",
+        "shortness of breath"
+      ],
+      "against_evidence": [
+        "absence of other typical symptoms"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Perform COVID-19 swab as ordered",
+    "Consider chest X-ray to evaluate for pneumonia or pneumothorax",
+    "Review smoking cessation strategies with the patient"
+  ],
+  "confidence_level": "high",
+  "confidence_note": "The combination of respiratory symptoms and history of smoking supports a high level of diagnostic certainty.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 8.1,
+    "kg_nodes_used": 24
+  }
+}

@@ -1,0 +1,167 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "turn_id": "P-2",
+      "evidence": "I've had this cough for the past two weeks and it just doesn't go."
+    },
+    {
+      "id": "N_001",
+      "text": "mucus production",
+      "type": "SYMPTOM",
+      "turn_id": "P-5",
+      "evidence": "There was some mucus um earlier on, but now it's it's all, it's a dry cough."
+    },
+    {
+      "id": "N_002",
+      "text": "cough (dry)",
+      "type": "SYMPTOM",
+      "turn_id": "P-5",
+      "evidence": "now it's a dry cough."
+    },
+    {
+      "id": "N_003",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "turn_id": "P-13",
+      "evidence": "I did initially um for the first two or three days and then that got better."
+    },
+    {
+      "id": "N_004",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "turn_id": "P-14",
+      "evidence": "I did initially yeah, I have like had all those flu symptoms for the first couple of days, but the cough just kinda stayed."
+    },
+    {
+      "id": "N_005",
+      "text": "chest soreness",
+      "type": "SYMPTOM",
+      "turn_id": "P-16",
+      "evidence": "Yeah. It's kinda sore after all that."
+    },
+    {
+      "id": "N_006",
+      "text": "Acid reflux",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-22",
+      "evidence": "I’ve got acid reflux and uh, I also have anxiety."
+    },
+    {
+      "id": "N_007",
+      "text": "Anxiety",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-22",
+      "evidence": "I’ve got acid reflux and uh, I also have anxiety."
+    },
+    {
+      "id": "N_008",
+      "text": "No known allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-27",
+      "evidence": "I have hay fever."
+    },
+    {
+      "id": "N_009",
+      "text": "No family history of respiratory or heart problems",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-28",
+      "evidence": "No."
+    },
+    {
+      "id": "N_010",
+      "text": "No smoking history",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-31",
+      "evidence": "Uh I don’t, no."
+    },
+    {
+      "id": "N_011",
+      "text": "Hospital exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-17",
+      "evidence": "I work at the hospital, but. Um I'm wearing PPE all the time, and I'm very careful so."
+    },
+    {
+      "id": "N_012",
+      "text": "COVID-19 ruled out",
+      "type": "DIAGNOSIS",
+      "turn_id": "P-35",
+      "evidence": "I don't have it."
+    },
+    {
+      "id": "N_013",
+      "text": "Occupational exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-34",
+      "evidence": "I'm a clerk at the hospital."
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_000",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Cough suggests possible COVID."
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_001",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Mucus production points to respiratory issues."
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_002",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Dry cough is a symptom of COVID."
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_003",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Sore throat suggests infection."
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_004",
+      "target_id": "N_012",
+      "type": "INDICATES",
+      "evidence": "Runny nose points to respiratory problem."
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_005",
+      "target_id": "N_008",
+      "type": "INDICATES",
+      "evidence": "Chest soreness after coughing."
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_000",
+      "target_id": "N_013",
+      "type": "INDICATES",
+      "evidence": "Cough in a hospital worker."
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 7717,
+      "completion_tokens": 2626
+    },
+    "stage2": {
+      "prompt_tokens": 2805,
+      "completion_tokens": 1694
+    },
+    "stage3": {
+      "prompt_tokens": 2042,
+      "completion_tokens": 7626
+    }
+  }
+}

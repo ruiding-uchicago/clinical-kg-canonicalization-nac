@@ -1,0 +1,83 @@
+{
+  "kb_source": "scispacy UMLS subset (Disease + Chemical, MeSH-aliased)",
+  "kb_size": 0,
+  "kb_breakdown": {
+    "Disease": 0,
+    "Chemical": 0
+  },
+  "n_test_mentions": 2318,
+  "thresholds": [
+    {
+      "threshold": 0.5,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.6,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.7,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.75,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.8,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.85,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.9,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    },
+    {
+      "threshold": 0.95,
+      "rewrite_rate": 0.0,
+      "accuracy": 0.0,
+      "wrong_rate": 0,
+      "effective": 0.0,
+      "n_rewrites": 0,
+      "n_correct": 0
+    }
+  ]
+}

@@ -1,0 +1,54 @@
+{
+  "patient_id": "RES0198",
+  "most_likely_diagnosis": "viral illness",
+  "summary": "The patient's symptoms of stuffy nose and runny nose, along with recent daycare exposure, suggest a viral upper respiratory tract infection. The absence of systemic symptoms such as fever or cough makes COVID-19 less likely.",
+  "differential": [
+    {
+      "rank": 1,
+      "diagnosis": "viral illness",
+      "probability": 0.65,
+      "reasoning": "The patient's upper respiratory tract symptoms, recent daycare exposure, and lack of systemic symptoms are consistent with a viral illness.",
+      "supporting_evidence": [
+        "stuffy nose",
+        "runny nose"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 2,
+      "diagnosis": "common cold",
+      "probability": 0.25,
+      "reasoning": "The patient's symptoms of stuffy nose and runny nose are common in the common cold, although the exact cause is unclear.",
+      "supporting_evidence": [
+        "stuffy nose",
+        "runny nose"
+      ],
+      "against_evidence": []
+    },
+    {
+      "rank": 3,
+      "diagnosis": "COVID-19",
+      "probability": 0.1,
+      "reasoning": "Although the patient has some symptoms consistent with COVID-19, such as stuffy nose and runny nose, the lack of systemic symptoms and recent negative test make it less likely.",
+      "supporting_evidence": [
+        "stuffy nose",
+        "runny nose"
+      ],
+      "against_evidence": [
+        "negative COVID-19 test"
+      ]
+    }
+  ],
+  "recommended_next_steps": [
+    "Repeat COVID-19 testing in 24-48 hours",
+    "Monitor for development of systemic symptoms or worsening respiratory status",
+    "Continue supportive care and hydration"
+  ],
+  "confidence_level": "medium",
+  "confidence_note": "The differential diagnosis is based on the patient's symptoms and recent exposure, but the exact cause remains uncertain due to the lack of definitive diagnostic tests.",
+  "_meta": {
+    "model": "llama3.1:8b",
+    "elapsed_seconds": 11.1,
+    "kg_nodes_used": 19
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "greenish-yellow sputum",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] Kind of like a green yellowy sputum",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_002",
+      "text": "hemoptysis",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] I even notice that there is like a little bit of blood",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_003",
+      "text": "increased coughing",
+      "type": "SYMPTOM",
+      "evidence": "[P-1] I feel like I'm coughing more often",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_004",
+      "text": "COPD",
+      "type": "DIAGNOSIS",
+      "evidence": "[P-1] I have COPD",
+      "turn_id": "P-1"
+    },
+    {
+      "id": "N_005",
+      "text": "COPD exacerbation",
+      "type": "DIAGNOSIS",
+      "evidence": "[P-6] twice maybe over the last like three years",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_006",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "evidence": "[P-4] ...really hard to breathe",
+      "turn_id": "P-4"
+    },
+    {
+      "id": "N_007",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "evidence": "[P-9] I may have had a fever",
+      "turn_id": "P-9"
+    },
+    {
+      "id": "N_008",
+      "text": "temperature check",
+      "type": "PROCEDURE",
+      "evidence": "[D-10] We can now check your temperature",
+      "turn_id": "D-10"
+    },
+    {
+      "id": "N_009",
+      "text": "sinus pressure",
+      "type": "SYMPTOM",
+      "evidence": "[P-12] pressure in the sinus area",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_010",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "[P-13] sore throat",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_011",
+      "text": "headache",
+      "type": "SYMPTOM",
+      "evidence": "[P-14] Maybe a little bit, yeah",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_012",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] No",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_013",
+      "text": "absent vomiting",
+      "type": "SYMPTOM",
+      "evidence": "[P-15] No",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_014",
+      "text": "absent diarrhea",
+      "type": "SYMPTOM",
+      "evidence": "[P-16] No",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_015",
+      "text": "absent constipation",
+      "type": "SYMPTOM",
+      "evidence": "[P-16] No",
+      "turn_id": "P-16"
+    },
+    {
+      "id": "N_016",
+      "text": "absent abdominal pain",
+      "type": "SYMPTOM",
+      "evidence": "[P-17] No",
+      "turn_id": "P-17"
+    },
+    {
+      "id": "N_017",
+      "text": "absent unintentional weight loss",
+      "type": "SYMPTOM",
+      "evidence": "[P-18] No, I wish but no",
+      "turn_id": "P-18"
+    },
+    {
+      "id": "N_018",
+      "text": "absent night sweats",
+      "type": "SYMPTOM",
+      "evidence": "[P-19] No, nothing like that",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_019",
+      "text": "Emergency department visits",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-5] come to emerge a couple times",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_020",
+      "text": "history of COPD",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-7] diagnosed with COPD four or five years ago",
+      "turn_id": "P-7"
+    },
+    {
+      "id": "N_021",
+      "text": "hypertension",
+      "type": "DIAGNOSIS",
+      "evidence": "[P-22] high blood pressure",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_022",
+      "text": "inhalers",
+      "type": "TREATMENT",
+      "evidence": "[P-26] use those puffers",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_023",
+      "text": "no medication allergies",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-30] no allergies to medications",
+      "turn_id": "P-30"
+    },
+    {
+      "id": "N_024",
+      "text": "no travel history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-31] No travel anywhere outside the province",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_025",
+      "text": "exposure to sick individual",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-20] one of them was a bit sick",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_026",
+      "text": "absent muscle aches",
+      "type": "SYMPTOM",
+      "evidence": "[P-35] no",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_027",
+      "text": "physical examination",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] do it physical exam",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_028",
+      "text": "chest auscultation",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] listen to your chest",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_029",
+      "text": "COVID swab",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] we'll be doing a covid swab",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_030",
+      "text": "laboratory tests",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] based on your labs",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_031",
+      "text": "pulmonologist",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-8] referred me to a lung, a lung doctor",
+      "turn_id": "P-8"
+    },
+    {
+      "id": "N_032",
+      "text": "sinus",
+      "type": "LOCATION",
+      "evidence": "[P-12] pressure in the sinus area",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_033",
+      "text": "smoking history",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-40] smoked half pack a day for 20 years",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_034",
+      "text": "quit smoking",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-40] I quit",
+      "turn_id": "P-40"
+    },
+    {
+      "id": "N_035",
+      "text": "no recreational drug use",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-41] No",
+      "turn_id": "P-41"
+    },
+    {
+      "id": "N_036",
+      "text": "absent family history of lung disease",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[D-42] ...any lung diseases ... that run in the family? ... P: No, nothing that I can think of.",
+      "turn_id": "D-42"
+    },
+    {
+      "id": "N_037",
+      "text": "working from home",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-37] ...I've been working from home.",
+      "turn_id": "P-37"
+    },
+    {
+      "id": "N_038",
+      "text": "low alcohol consumption",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-39] Oh, very rarely.",
+      "turn_id": "P-39"
+    },
+    {
+      "id": "N_039",
+      "text": "dog owner",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-36] You mentioned that you have a dog?",
+      "turn_id": "P-36"
+    },
+    {
+      "id": "N_040",
+      "text": "lifestyle changes",
+      "type": "TREATMENT",
+      "evidence": "[P-23] I decided to try to change my lifestyle as much as I could first",
+      "turn_id": "P-23"
+    },
+    {
+      "id": "N_041",
+      "text": "daily inhaler usage",
+      "type": "TREATMENT",
+      "evidence": "[P-26] one that I use every day.",
+      "turn_id": "P-26"
+    },
+    {
+      "id": "N_042",
+      "text": "municipal employee",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-37] I worked for the municipality.",
+      "turn_id": "P-37"
+    },
+    {
+      "id": "N_043",
+      "text": "vitals",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] I will now do it physical exam and look at your vitals",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_044",
+      "text": "pulmonary exam",
+      "type": "PROCEDURE",
+      "evidence": "[D-43] ...and listen to your chest",
+      "turn_id": "D-43"
+    },
+    {
+      "id": "N_045",
+      "text": "illness as exacerbation trigger",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "[P-3] my COPD been made worse by being sick",
+      "turn_id": "P-3"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_033",
+      "target_id": "N_004",
+      "type": "CAUSES",
+      "evidence": "[P-40] I smoked 1/2 pack a day for probably 20 years.",
+      "turn_id": "P-40"
+    },
+    {
+      "source_id": "N_034",
+      "target_id": "N_004",
+      "type": "CAUSES",
+      "evidence": "[P-40] I used to. I quit once they said I have COPD.",
+      "turn_id": "P-40"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_004",
+      "type": "CONFIRMS",
+      "evidence": "[P-7] Uhm 4, 5 years ago?",
+      "turn_id": "P-7"
+    },
+    {
+      "source_id": "N_020",
+      "target_id": "N_019",
+      "type": "CONFIRMS",
+      "evidence": "[P-5] like come to emerge a couple times.",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_040",
+      "target_id": "N_004",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-23] I decided to try to change my lifestyle as much as I could 1st and I've also done that for the COPD.",
+      "turn_id": "P-23"
+    },
+    {
+      "source_id": "N_041",
+      "target_id": "N_004",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-26] Oh like I have the one that I use every day. That I'm supposed to just use no matter what",
+      "turn_id": "P-26"
+    },
+    {
+      "source_id": "N_045",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "[P-3] I have had in my COPD been made worse by being sick.",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "[P-1] ...kind of like a green yellowy sputum...",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "[P-1] ...I feel like I'm coughing more often...",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "[P-1] ...there is like a little bit of blood...",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_006",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "[P-1] It's been really hard to breathe.",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_032",
+      "type": "LOCATED_AT",
+      "evidence": "[P-12] ...pressure in the sinus area...",
+      "turn_id": "P-12"
+    },
+    {
+      "source_id": "N_007",
+      "target_id": "N_005",
+      "type": "INDICATES",
+      "evidence": "[P-9] I felt really hot.",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "N_019",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[P-5] like come to emerge a couple times.",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "[P-20] ...one of them was a bit sick for a bit. We try not to get too close, but maybe I don't know. Maybe sometimes we walk a little too close. We feel too safe 'cause we're like outside.",
+      "turn_id": "P-20"
+    },
+    {
+      "source_id": "N_028",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-43] listen to your chest",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_043",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-43] do it physical exam and look at your vitals",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-11] We can now check your temperature.",
+      "turn_id": "D-11"
+    },
+    {
+      "source_id": "N_029",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-43] We would also have to rule out covid, so we'll be doing a covid swab...",
+      "turn_id": "D-43"
+    },
+    {
+      "source_id": "N_030",
+      "target_id": "N_005",
+      "type": "TAKEN_FOR",
+      "evidence": "[D-43] We would also have to rule out covid, so we'll be doing a covid swab and will decide based on your labs in your vital signs.",
+      "turn_id": "D-43"
+    }
+  ],
+  "_usage": {
+    "prompt_tokens": 29394,
+    "completion_tokens": 46482
+  },
+  "_meta": {
+    "method": "v5_1_transcript_only_recall_cleanup",
+    "model": "z-ai/glm-4.7-flash",
+    "answer_artifacts_used": false
+  }
+}

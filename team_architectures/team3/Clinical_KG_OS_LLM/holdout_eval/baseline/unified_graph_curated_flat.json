@@ -1,0 +1,2385 @@
+{
+  "nodes": [
+    {
+      "id": "E_0001",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0002",
+      "text": "nasal congestion",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "P-1"
+        },
+        {
+          "res_id": "RES0228",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0003",
+      "text": "fatigue",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "P-1"
+        },
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-9"
+        }
+      ]
+    },
+    {
+      "id": "E_0004",
+      "text": "nose",
+      "type": "LOCATION",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0005",
+      "text": "sick contact - daughter",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0006",
+      "text": "viral upper respiratory infection",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "D-14"
+        },
+        {
+          "res_id": "RES0228",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0007",
+      "text": "covid-19",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "D-14"
+        },
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-14"
+        },
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0008",
+      "text": "covid swab",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "D-14"
+        },
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-18"
+        },
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0009",
+      "text": "fluids and rest",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "D-15"
+        },
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-16"
+        },
+        {
+          "res_id": "RES0228",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0010",
+      "text": "saline spray",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0218",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0011",
+      "text": "wheezing",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0012",
+      "text": "nighttime cough",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0013",
+      "text": "shortness of breath",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-4"
+        },
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-1"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-4"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-6"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0014",
+      "text": "chest tightness",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-5"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-1"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-4"
+        }
+      ]
+    },
+    {
+      "id": "E_0015",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-6"
+        },
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-8"
+        },
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-7"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-10"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-8"
+        },
+        {
+          "res_id": "RES0228",
+          "turn_id": "P-6"
+        }
+      ]
+    },
+    {
+      "id": "E_0016",
+      "text": "asthma",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-7"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-6"
+        }
+      ]
+    },
+    {
+      "id": "E_0017",
+      "text": "seasonal allergies",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-7"
+        }
+      ]
+    },
+    {
+      "id": "E_0018",
+      "text": "cat exposure",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0019",
+      "text": "albuterol",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "P-9"
+        },
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-8"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-6"
+        }
+      ]
+    },
+    {
+      "id": "E_0020",
+      "text": "lung auscultation",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "D-16"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-16"
+        }
+      ]
+    },
+    {
+      "id": "E_0021",
+      "text": "normal oxygen level",
+      "type": "LAB_RESULT",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "D-17"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0022",
+      "text": "mild expiratory wheeze",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0023",
+      "text": "asthma flare",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "D-18"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0024",
+      "text": "inhaled steroid",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0025",
+      "text": "allergy medicine",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0219",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0026",
+      "text": "sharp chest pain",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0027",
+      "text": "chest",
+      "type": "LOCATION",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "P-2"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-8"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-2"
+        }
+      ]
+    },
+    {
+      "id": "E_0028",
+      "text": "work stress",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "P-4"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-4"
+        }
+      ]
+    },
+    {
+      "id": "E_0029",
+      "text": "anxiety episodes",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0030",
+      "text": "no shortness of breath",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "P-6"
+        },
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-5"
+        },
+        {
+          "res_id": "RES0228",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0031",
+      "text": "absent palpitations",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "P-7"
+        }
+      ]
+    },
+    {
+      "id": "E_0032",
+      "text": "anxiety-related chest pain",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "D-13"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0033",
+      "text": "cardiac ischemia",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "D-14"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0034",
+      "text": "ecg",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "D-13"
+        },
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-17"
+        },
+        {
+          "res_id": "RES0226",
+          "turn_id": "D-17"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0035",
+      "text": "stress management",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0036",
+      "text": "breathing exercises",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0220",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0037",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0038",
+      "text": "fever",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-2"
+        }
+      ]
+    },
+    {
+      "id": "E_0039",
+      "text": "muscle aches",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0040",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-4"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-4"
+        },
+        {
+          "res_id": "RES0228",
+          "turn_id": "P-7"
+        }
+      ]
+    },
+    {
+      "id": "E_0041",
+      "text": "throat",
+      "type": "LOCATION",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0042",
+      "text": "absent rash",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-6"
+        }
+      ]
+    },
+    {
+      "id": "E_0043",
+      "text": "sick coworkers",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0044",
+      "text": "acetaminophen",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "P-11"
+        }
+      ]
+    },
+    {
+      "id": "E_0045",
+      "text": "viral syndrome",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-14"
+        }
+      ]
+    },
+    {
+      "id": "E_0046",
+      "text": "influenza-like illness",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-14"
+        }
+      ]
+    },
+    {
+      "id": "E_0047",
+      "text": "influenza",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-14"
+        }
+      ]
+    },
+    {
+      "id": "E_0048",
+      "text": "flu swab",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0221",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0049",
+      "text": "productive cough",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-1"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0050",
+      "text": "green sputum",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0051",
+      "text": "no fever",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-4"
+        }
+      ]
+    },
+    {
+      "id": "E_0052",
+      "text": "absent chest pain",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-5"
+        },
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0053",
+      "text": "no hemoptysis",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-5"
+        }
+      ]
+    },
+    {
+      "id": "E_0054",
+      "text": "copd",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-7"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-5"
+        }
+      ]
+    },
+    {
+      "id": "E_0055",
+      "text": "former tobacco use",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-7"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-14"
+        }
+      ]
+    },
+    {
+      "id": "E_0056",
+      "text": "daily inhaler",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0057",
+      "text": "oxygen saturation 91%",
+      "type": "LAB_RESULT",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0058",
+      "text": "coarse breath sounds",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0059",
+      "text": "lungs",
+      "type": "LOCATION",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-15"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0060",
+      "text": "copd exacerbation",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-17"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0061",
+      "text": "respiratory infection",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0062",
+      "text": "pneumonia",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-18"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-20"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-21"
+        }
+      ]
+    },
+    {
+      "id": "E_0063",
+      "text": "chest x-ray",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-18"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-21"
+        },
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-21"
+        }
+      ]
+    },
+    {
+      "id": "E_0064",
+      "text": "antibiotics",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-21"
+        },
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-23"
+        }
+      ]
+    },
+    {
+      "id": "E_0065",
+      "text": "prednisone",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0222",
+          "turn_id": "D-21"
+        }
+      ]
+    },
+    {
+      "id": "E_0066",
+      "text": "witnessed shaking",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0067",
+      "text": "post-event confusion",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0068",
+      "text": "tongue soreness",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-5"
+        }
+      ]
+    },
+    {
+      "id": "E_0069",
+      "text": "mild headache",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-7"
+        }
+      ]
+    },
+    {
+      "id": "E_0070",
+      "text": "no prior seizure",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-9"
+        }
+      ]
+    },
+    {
+      "id": "E_0071",
+      "text": "missed meal",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "P-15"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-2"
+        }
+      ]
+    },
+    {
+      "id": "E_0072",
+      "text": "seizure",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-18"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-16"
+        }
+      ]
+    },
+    {
+      "id": "E_0073",
+      "text": "hypoglycemia",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0074",
+      "text": "electrolyte abnormality",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0075",
+      "text": "arrhythmia",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-18"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0076",
+      "text": "blood sugar",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-17"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0077",
+      "text": "electrolytes",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-17"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0078",
+      "text": "brain imaging",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0079",
+      "text": "seizure-safety counseling",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0223",
+          "turn_id": "D-20"
+        }
+      ]
+    },
+    {
+      "id": "E_0080",
+      "text": "expanding rash",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0081",
+      "text": "left calf",
+      "type": "LOCATION",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0082",
+      "text": "tick bite",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0083",
+      "text": "hiking in wooded area",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0084",
+      "text": "absent headache",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0085",
+      "text": "hydrocortisone cream",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "P-12"
+        }
+      ]
+    },
+    {
+      "id": "E_0086",
+      "text": "physical exam",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0087",
+      "text": "possible early lyme disease",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0088",
+      "text": "lyme serology",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "D-17"
+        }
+      ]
+    },
+    {
+      "id": "E_0089",
+      "text": "doxycycline",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0090",
+      "text": "rash monitoring",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0224",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0091",
+      "text": "hemoptysis",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0092",
+      "text": "yellow-green sputum",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0093",
+      "text": "pleuritic chest pain",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0094",
+      "text": "absent leg swelling",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-11"
+        }
+      ]
+    },
+    {
+      "id": "E_0095",
+      "text": "maintenance inhaler",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-6"
+        }
+      ]
+    },
+    {
+      "id": "E_0096",
+      "text": "sulfa antibiotics",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0097",
+      "text": "hives",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "P-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0098",
+      "text": "bronchitis",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0099",
+      "text": "pulmonary embolism",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-21"
+        }
+      ]
+    },
+    {
+      "id": "E_0100",
+      "text": "d-dimer",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-21"
+        }
+      ]
+    },
+    {
+      "id": "E_0101",
+      "text": "steroids",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0225",
+          "turn_id": "D-23"
+        }
+      ]
+    },
+    {
+      "id": "E_0102",
+      "text": "chest pressure",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-2"
+        }
+      ]
+    },
+    {
+      "id": "E_0103",
+      "text": "panic attacks",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-9"
+        }
+      ]
+    },
+    {
+      "id": "E_0104",
+      "text": "high cholesterol",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-11"
+        }
+      ]
+    },
+    {
+      "id": "E_0105",
+      "text": "family history of heart disease",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0226",
+          "turn_id": "P-11"
+        }
+      ]
+    },
+    {
+      "id": "E_0106",
+      "text": "slow breathing",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0226",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0107",
+      "text": "cholesterol follow-up",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0226",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0108",
+      "text": "dust exposure",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0109",
+      "text": "absent wheezing",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-5"
+        }
+      ]
+    },
+    {
+      "id": "E_0110",
+      "text": "albuterol inhaler",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-7"
+        }
+      ]
+    },
+    {
+      "id": "E_0111",
+      "text": "chest pain (absent)",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-9"
+        },
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-8"
+        }
+      ]
+    },
+    {
+      "id": "E_0112",
+      "text": "penicillin",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-13"
+        }
+      ]
+    },
+    {
+      "id": "E_0113",
+      "text": "rash",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "P-13"
+        }
+      ]
+    },
+    {
+      "id": "E_0114",
+      "text": "pulse oximetry",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-16"
+        }
+      ]
+    },
+    {
+      "id": "E_0115",
+      "text": "airway irritation",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-18"
+        }
+      ]
+    },
+    {
+      "id": "E_0116",
+      "text": "avoid dust exposure",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0227",
+          "turn_id": "D-19"
+        }
+      ]
+    },
+    {
+      "id": "E_0117",
+      "text": "loss of smell",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0228",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0118",
+      "text": "covid exposure",
+      "type": "MEDICAL_HISTORY",
+      "occurrences": [
+        {
+          "res_id": "RES0228",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0119",
+      "text": "possible covid-19",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0228",
+          "turn_id": "D-14"
+        }
+      ]
+    },
+    {
+      "id": "E_0120",
+      "text": "covid test",
+      "type": "PROCEDURE",
+      "occurrences": [
+        {
+          "res_id": "RES0228",
+          "turn_id": "D-16"
+        }
+      ]
+    },
+    {
+      "id": "E_0121",
+      "text": "self-isolation",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0228",
+          "turn_id": "D-16"
+        }
+      ]
+    },
+    {
+      "id": "E_0122",
+      "text": "brief collapse",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0123",
+      "text": "brief shaking",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-1"
+        }
+      ]
+    },
+    {
+      "id": "E_0124",
+      "text": "lightheadedness",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0125",
+      "text": "sweating",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-3"
+        }
+      ]
+    },
+    {
+      "id": "E_0126",
+      "text": "absent post-event confusion",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-6"
+        }
+      ]
+    },
+    {
+      "id": "E_0127",
+      "text": "absent tongue bite",
+      "type": "SYMPTOM",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "P-7"
+        }
+      ]
+    },
+    {
+      "id": "E_0128",
+      "text": "near-syncope",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0129",
+      "text": "possible hypoglycemia",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0130",
+      "text": "dehydration",
+      "type": "DIAGNOSIS",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-15"
+        }
+      ]
+    },
+    {
+      "id": "E_0131",
+      "text": "eat regular meals",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-20"
+        }
+      ]
+    },
+    {
+      "id": "E_0132",
+      "text": "hydration",
+      "type": "TREATMENT",
+      "occurrences": [
+        {
+          "res_id": "RES0229",
+          "turn_id": "D-20"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "E_0001",
+      "target_id": "E_0006",
+      "type": "INDICATES",
+      "res_id": "RES0218",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0002",
+      "target_id": "E_0006",
+      "type": "INDICATES",
+      "res_id": "RES0218",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0001",
+      "target_id": "E_0004",
+      "type": "LOCATED_AT",
+      "res_id": "RES0218",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "E_0002",
+      "target_id": "E_0004",
+      "type": "LOCATED_AT",
+      "res_id": "RES0218",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "E_0005",
+      "target_id": "E_0006",
+      "type": "CAUSES",
+      "res_id": "RES0218",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "E_0008",
+      "target_id": "E_0007",
+      "type": "RULES_OUT",
+      "res_id": "RES0218",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0009",
+      "target_id": "E_0006",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0218",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0010",
+      "target_id": "E_0002",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0218",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0011",
+      "target_id": "E_0023",
+      "type": "INDICATES",
+      "res_id": "RES0219",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0012",
+      "target_id": "E_0023",
+      "type": "INDICATES",
+      "res_id": "RES0219",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0016",
+      "target_id": "E_0023",
+      "type": "INDICATES",
+      "res_id": "RES0219",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0017",
+      "target_id": "E_0023",
+      "type": "CAUSES",
+      "res_id": "RES0219",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0019",
+      "target_id": "E_0011",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0219",
+      "turn_id": "P-9"
+    },
+    {
+      "source_id": "E_0024",
+      "target_id": "E_0023",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0219",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0025",
+      "target_id": "E_0017",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0219",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0026",
+      "target_id": "E_0027",
+      "type": "LOCATED_AT",
+      "res_id": "RES0220",
+      "turn_id": "P-2"
+    },
+    {
+      "source_id": "E_0026",
+      "target_id": "E_0032",
+      "type": "INDICATES",
+      "res_id": "RES0220",
+      "turn_id": "D-13"
+    },
+    {
+      "source_id": "E_0028",
+      "target_id": "E_0032",
+      "type": "CAUSES",
+      "res_id": "RES0220",
+      "turn_id": "P-4"
+    },
+    {
+      "source_id": "E_0034",
+      "target_id": "E_0033",
+      "type": "RULES_OUT",
+      "res_id": "RES0220",
+      "turn_id": "D-13"
+    },
+    {
+      "source_id": "E_0035",
+      "target_id": "E_0032",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0220",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0036",
+      "target_id": "E_0032",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0220",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0037",
+      "target_id": "E_0041",
+      "type": "LOCATED_AT",
+      "res_id": "RES0221",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "E_0037",
+      "target_id": "E_0045",
+      "type": "INDICATES",
+      "res_id": "RES0221",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0038",
+      "target_id": "E_0046",
+      "type": "INDICATES",
+      "res_id": "RES0221",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0039",
+      "target_id": "E_0046",
+      "type": "INDICATES",
+      "res_id": "RES0221",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0043",
+      "target_id": "E_0045",
+      "type": "CAUSES",
+      "res_id": "RES0221",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "E_0044",
+      "target_id": "E_0038",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0221",
+      "turn_id": "P-11"
+    },
+    {
+      "source_id": "E_0008",
+      "target_id": "E_0007",
+      "type": "RULES_OUT",
+      "res_id": "RES0221",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0048",
+      "target_id": "E_0047",
+      "type": "RULES_OUT",
+      "res_id": "RES0221",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0009",
+      "target_id": "E_0045",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0221",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0049",
+      "target_id": "E_0060",
+      "type": "INDICATES",
+      "res_id": "RES0222",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0050",
+      "target_id": "E_0061",
+      "type": "INDICATES",
+      "res_id": "RES0222",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0013",
+      "target_id": "E_0060",
+      "type": "INDICATES",
+      "res_id": "RES0222",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0054",
+      "target_id": "E_0060",
+      "type": "INDICATES",
+      "res_id": "RES0222",
+      "turn_id": "P-16"
+    },
+    {
+      "source_id": "E_0056",
+      "target_id": "E_0054",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0222",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "E_0019",
+      "target_id": "E_0013",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0222",
+      "turn_id": "D-22"
+    },
+    {
+      "source_id": "E_0057",
+      "target_id": "E_0013",
+      "type": "CONFIRMS",
+      "res_id": "RES0222",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0058",
+      "target_id": "E_0059",
+      "type": "LOCATED_AT",
+      "res_id": "RES0222",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0063",
+      "target_id": "E_0062",
+      "type": "RULES_OUT",
+      "res_id": "RES0222",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0008",
+      "target_id": "E_0007",
+      "type": "RULES_OUT",
+      "res_id": "RES0222",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0064",
+      "target_id": "E_0061",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0222",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "E_0065",
+      "target_id": "E_0060",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0222",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "E_0066",
+      "target_id": "E_0072",
+      "type": "INDICATES",
+      "res_id": "RES0223",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0067",
+      "target_id": "E_0072",
+      "type": "INDICATES",
+      "res_id": "RES0223",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0068",
+      "target_id": "E_0072",
+      "type": "INDICATES",
+      "res_id": "RES0223",
+      "turn_id": "P-5"
+    },
+    {
+      "source_id": "E_0071",
+      "target_id": "E_0073",
+      "type": "INDICATES",
+      "res_id": "RES0223",
+      "turn_id": "P-15"
+    },
+    {
+      "source_id": "E_0076",
+      "target_id": "E_0073",
+      "type": "RULES_OUT",
+      "res_id": "RES0223",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0077",
+      "target_id": "E_0074",
+      "type": "RULES_OUT",
+      "res_id": "RES0223",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0034",
+      "target_id": "E_0075",
+      "type": "RULES_OUT",
+      "res_id": "RES0223",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0079",
+      "target_id": "E_0072",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0223",
+      "turn_id": "D-20"
+    },
+    {
+      "source_id": "E_0080",
+      "target_id": "E_0081",
+      "type": "LOCATED_AT",
+      "res_id": "RES0224",
+      "turn_id": "P-1"
+    },
+    {
+      "source_id": "E_0082",
+      "target_id": "E_0087",
+      "type": "CAUSES",
+      "res_id": "RES0224",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0083",
+      "target_id": "E_0087",
+      "type": "CAUSES",
+      "res_id": "RES0224",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0080",
+      "target_id": "E_0087",
+      "type": "INDICATES",
+      "res_id": "RES0224",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0089",
+      "target_id": "E_0087",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0224",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0090",
+      "target_id": "E_0080",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0224",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0085",
+      "target_id": "E_0080",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0224",
+      "turn_id": "P-12"
+    },
+    {
+      "source_id": "E_0093",
+      "target_id": "E_0027",
+      "type": "LOCATED_AT",
+      "res_id": "RES0225",
+      "turn_id": "P-8"
+    },
+    {
+      "source_id": "E_0049",
+      "target_id": "E_0098",
+      "type": "INDICATES",
+      "res_id": "RES0225",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0092",
+      "target_id": "E_0098",
+      "type": "INDICATES",
+      "res_id": "RES0225",
+      "turn_id": "P-3"
+    },
+    {
+      "source_id": "E_0054",
+      "target_id": "E_0060",
+      "type": "INDICATES",
+      "res_id": "RES0225",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0091",
+      "target_id": "E_0099",
+      "type": "INDICATES",
+      "res_id": "RES0225",
+      "turn_id": "D-20"
+    },
+    {
+      "source_id": "E_0093",
+      "target_id": "E_0099",
+      "type": "INDICATES",
+      "res_id": "RES0225",
+      "turn_id": "D-20"
+    },
+    {
+      "source_id": "E_0019",
+      "target_id": "E_0013",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0225",
+      "turn_id": "D-23"
+    },
+    {
+      "source_id": "E_0095",
+      "target_id": "E_0054",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0225",
+      "turn_id": "P-6"
+    },
+    {
+      "source_id": "E_0096",
+      "target_id": "E_0097",
+      "type": "CAUSES",
+      "res_id": "RES0225",
+      "turn_id": "P-15"
+    },
+    {
+      "source_id": "E_0063",
+      "target_id": "E_0062",
+      "type": "RULES_OUT",
+      "res_id": "RES0225",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "E_0100",
+      "target_id": "E_0099",
+      "type": "RULES_OUT",
+      "res_id": "RES0225",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "E_0064",
+      "target_id": "E_0098",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0225",
+      "turn_id": "D-23"
+    },
+    {
+      "source_id": "E_0101",
+      "target_id": "E_0060",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0225",
+      "turn_id": "D-23"
+    },
+    {
+      "source_id": "E_0014",
+      "target_id": "E_0027",
+      "type": "LOCATED_AT",
+      "res_id": "RES0226",
+      "turn_id": "P-2"
+    },
+    {
+      "source_id": "E_0014",
+      "target_id": "E_0032",
+      "type": "INDICATES",
+      "res_id": "RES0226",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0028",
+      "target_id": "E_0032",
+      "type": "CAUSES",
+      "res_id": "RES0226",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0103",
+      "target_id": "E_0032",
+      "type": "INDICATES",
+      "res_id": "RES0226",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0034",
+      "target_id": "E_0033",
+      "type": "RULES_OUT",
+      "res_id": "RES0226",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0106",
+      "target_id": "E_0032",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0226",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0107",
+      "target_id": "E_0104",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0226",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0013",
+      "target_id": "E_0023",
+      "type": "INDICATES",
+      "res_id": "RES0227",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0108",
+      "target_id": "E_0115",
+      "type": "CAUSES",
+      "res_id": "RES0227",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0040",
+      "target_id": "E_0115",
+      "type": "INDICATES",
+      "res_id": "RES0227",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0014",
+      "target_id": "E_0115",
+      "type": "INDICATES",
+      "res_id": "RES0227",
+      "turn_id": "D-18"
+    },
+    {
+      "source_id": "E_0109",
+      "target_id": "E_0059",
+      "type": "LOCATED_AT",
+      "res_id": "RES0227",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0110",
+      "target_id": "E_0013",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0227",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0112",
+      "target_id": "E_0113",
+      "type": "CAUSES",
+      "res_id": "RES0227",
+      "turn_id": "P-13"
+    },
+    {
+      "source_id": "E_0116",
+      "target_id": "E_0115",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0227",
+      "turn_id": "D-19"
+    },
+    {
+      "source_id": "E_0063",
+      "target_id": "E_0062",
+      "type": "RULES_OUT",
+      "res_id": "RES0227",
+      "turn_id": "D-21"
+    },
+    {
+      "source_id": "E_0117",
+      "target_id": "E_0119",
+      "type": "INDICATES",
+      "res_id": "RES0228",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0118",
+      "target_id": "E_0119",
+      "type": "INDICATES",
+      "res_id": "RES0228",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "E_0002",
+      "target_id": "E_0006",
+      "type": "INDICATES",
+      "res_id": "RES0228",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0120",
+      "target_id": "E_0119",
+      "type": "RULES_OUT",
+      "res_id": "RES0228",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0121",
+      "target_id": "E_0119",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0228",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0009",
+      "target_id": "E_0006",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0228",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0122",
+      "target_id": "E_0128",
+      "type": "INDICATES",
+      "res_id": "RES0229",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0071",
+      "target_id": "E_0129",
+      "type": "INDICATES",
+      "res_id": "RES0229",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0124",
+      "target_id": "E_0128",
+      "type": "INDICATES",
+      "res_id": "RES0229",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0125",
+      "target_id": "E_0128",
+      "type": "INDICATES",
+      "res_id": "RES0229",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "E_0123",
+      "target_id": "E_0072",
+      "type": "INDICATES",
+      "res_id": "RES0229",
+      "turn_id": "D-16"
+    },
+    {
+      "source_id": "E_0076",
+      "target_id": "E_0129",
+      "type": "RULES_OUT",
+      "res_id": "RES0229",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0034",
+      "target_id": "E_0075",
+      "type": "RULES_OUT",
+      "res_id": "RES0229",
+      "turn_id": "D-17"
+    },
+    {
+      "source_id": "E_0131",
+      "target_id": "E_0129",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0229",
+      "turn_id": "D-20"
+    },
+    {
+      "source_id": "E_0132",
+      "target_id": "E_0130",
+      "type": "TAKEN_FOR",
+      "res_id": "RES0229",
+      "turn_id": "D-20"
+    }
+  ]
+}

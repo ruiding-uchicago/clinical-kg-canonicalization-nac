@@ -1,0 +1,315 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "text": "cough",
+      "type": "SYMPTOM",
+      "evidence": "I um I've had this cough",
+      "turn_id": "P-2"
+    },
+    {
+      "id": "N_002",
+      "text": "dry cough",
+      "type": "SYMPTOM",
+      "evidence": "now it's it's a dry cough",
+      "turn_id": "P-5"
+    },
+    {
+      "id": "N_003",
+      "text": "mucus",
+      "type": "SYMPTOM",
+      "evidence": "whitish clear kind of mucus",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "N_004",
+      "text": "chest pain",
+      "type": "SYMPTOM",
+      "evidence": "chest hurts a little bit",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_005",
+      "text": "chest soreness",
+      "type": "SYMPTOM",
+      "evidence": "chest hurts",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_006",
+      "text": "absent difficulty breathing",
+      "type": "SYMPTOM",
+      "evidence": "No",
+      "turn_id": "P-11"
+    },
+    {
+      "id": "N_007",
+      "text": "absent fever",
+      "type": "SYMPTOM",
+      "evidence": "No",
+      "turn_id": "P-12"
+    },
+    {
+      "id": "N_008",
+      "text": "sore throat",
+      "type": "SYMPTOM",
+      "evidence": "I did initially",
+      "turn_id": "P-13"
+    },
+    {
+      "id": "N_009",
+      "text": "runny nose",
+      "type": "SYMPTOM",
+      "evidence": "I did initially",
+      "turn_id": "P-14"
+    },
+    {
+      "id": "N_010",
+      "text": "absent nausea",
+      "type": "SYMPTOM",
+      "evidence": "No",
+      "turn_id": "P-19"
+    },
+    {
+      "id": "N_011",
+      "text": "absent abdominal pain",
+      "type": "SYMPTOM",
+      "evidence": "Uhm, no",
+      "turn_id": "P-20"
+    },
+    {
+      "id": "N_012",
+      "text": "acid reflux",
+      "type": "DIAGNOSIS",
+      "evidence": "I've got acid reflux",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_013",
+      "text": "anxiety",
+      "type": "DIAGNOSIS",
+      "evidence": "I also have anxiety",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_014",
+      "text": "viral infection",
+      "type": "DIAGNOSIS",
+      "evidence": "cold once a year... dry cough doesn't last",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_015",
+      "text": "COVID-19",
+      "type": "DIAGNOSIS",
+      "evidence": "I have had the covid test and I don't have it",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_016",
+      "text": "acid reflux",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I've got acid reflux",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_017",
+      "text": "anxiety",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I also have anxiety",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_018",
+      "text": "non-smoker",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Uh I don’t, no",
+      "turn_id": "P-31"
+    },
+    {
+      "id": "N_019",
+      "text": "hay fever",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "Just hay fever",
+      "turn_id": "P-27"
+    },
+    {
+      "id": "N_020",
+      "text": "physical exam",
+      "type": "PROCEDURE",
+      "evidence": "listen to heart and lungs... physical exam",
+      "turn_id": "D-37"
+    },
+    {
+      "id": "N_021",
+      "text": "covid test",
+      "type": "PROCEDURE",
+      "evidence": "I have had the covid test",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_022",
+      "text": "chest",
+      "type": "LOCATION",
+      "evidence": "chest hurts / listening to your heart and lungs",
+      "turn_id": "P-15"
+    },
+    {
+      "id": "N_023",
+      "text": "no respiratory problems in the past",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No.",
+      "turn_id": "P-21"
+    },
+    {
+      "id": "N_024",
+      "text": "anxiety medication",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "I used to take something for anxiety two three years ago.",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "N_025",
+      "text": "no chronic conditions",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No.",
+      "turn_id": "P-22"
+    },
+    {
+      "id": "N_026",
+      "text": "negative covid test",
+      "type": "LAB_RESULT",
+      "evidence": "I have had the covid test and I don't have it.",
+      "turn_id": "P-35"
+    },
+    {
+      "id": "N_027",
+      "text": "avoid acidic foods",
+      "type": "TREATMENT",
+      "evidence": "I just avoid right now, I'm just trying to avoid the foods that make things worse for me... acidic foods.",
+      "turn_id": "P-25"
+    },
+    {
+      "id": "N_028",
+      "text": "no family history of heart problems",
+      "type": "MEDICAL_HISTORY",
+      "evidence": "No.",
+      "turn_id": "P-28"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Cough resembles flu symptoms",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_008",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Sore throat present early days",
+      "turn_id": "D-13"
+    },
+    {
+      "source_id": "N_009",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Runny nose with flu symptoms",
+      "turn_id": "D-14"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_022",
+      "type": "LOCATED_AT",
+      "evidence": "Chest hurts when coughing",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_005",
+      "target_id": "N_022",
+      "type": "LOCATED_AT",
+      "evidence": "Chest soreness during cough",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_021",
+      "target_id": "N_015",
+      "type": "RULES_OUT",
+      "evidence": "Covid test negative result",
+      "turn_id": "D-35"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_004",
+      "type": "CAUSES",
+      "evidence": "Chest hurt from coughing",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "Chest soreness from coughing",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_004",
+      "type": "CAUSES",
+      "evidence": "Dry cough causes chest pain",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_005",
+      "type": "CAUSES",
+      "evidence": "Dry cough causes chest soreness",
+      "turn_id": "D-15"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Dry cough after mucus",
+      "turn_id": "D-5"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_014",
+      "type": "INDICATES",
+      "evidence": "Mucus during early flu",
+      "turn_id": "D-6"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_001",
+      "type": "INDICATES",
+      "evidence": "Mucus led to cough",
+      "turn_id": "D-5"
+    }
+  ],
+  "_meta": {
+    "method": "v7f",
+    "pass1_nodes": 22,
+    "pass2_nodes": 6,
+    "edges_raw": 13,
+    "final_nodes": 28,
+    "final_edges": 13
+  },
+  "_usage": {
+    "pass1_entities": {
+      "prompt_tokens": 3419,
+      "completion_tokens": 6756
+    },
+    "pass2_enrichment": {
+      "prompt_tokens": 2708,
+      "completion_tokens": 11822
+    },
+    "pass3_relations": {
+      "prompt_tokens": 2504,
+      "completion_tokens": 5491
+    }
+  }
+}

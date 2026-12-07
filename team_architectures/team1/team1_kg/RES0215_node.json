@@ -1,0 +1,329 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "wheezing",
+      "turn_id": "P-1",
+      "evidence": "she's been quite wheezy"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-1",
+      "evidence": "short of breath"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-1",
+      "evidence": "she has a slight cough"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "difficulty taking deep breaths",
+      "turn_id": "P-2",
+      "evidence": "difficulty taking in deep breaths"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-7",
+      "evidence": "No"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "absent runny nose",
+      "turn_id": "P-8",
+      "evidence": "No"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "absent rash",
+      "turn_id": "P-13",
+      "evidence": "Uh not that I've noticed, no"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent pain",
+      "turn_id": "P-14",
+      "evidence": "No"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent phlegm",
+      "turn_id": "P-31",
+      "evidence": "no, I haven't noticed any phlegm, no"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "difficulty sleeping",
+      "turn_id": "P-44",
+      "evidence": "trouble falling asleep"
+    },
+    {
+      "id": "N_011",
+      "type": "MEDICAL_HISTORY",
+      "text": "viral infection",
+      "turn_id": "P-15",
+      "evidence": "ended up being some sort of viral infection"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "hay fever",
+      "turn_id": "P-35",
+      "evidence": "she has some seasonal allergies"
+    },
+    {
+      "id": "N_013",
+      "type": "MEDICAL_HISTORY",
+      "text": "exercise trigger",
+      "turn_id": "P-3",
+      "evidence": "she was playing tag"
+    },
+    {
+      "id": "N_014",
+      "type": "MEDICAL_HISTORY",
+      "text": "cold weather trigger",
+      "turn_id": "P-38",
+      "evidence": "worse when um when when there's colder weather"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "asthma",
+      "turn_id": "P-1",
+      "evidence": "wheezy... short of breath"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "non-smoker",
+      "turn_id": "P-24",
+      "evidence": "No, OK. And you just had antenatal care... did you drink any alcohol, smoke at all when you were pregnant"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "carpets in home",
+      "turn_id": "P-54",
+      "evidence": "We have carpets, but they're new carpets"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "kindergarten teacher",
+      "turn_id": "P-51",
+      "evidence": "I am a uh kindergarten teacher"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "ultrasound technician",
+      "turn_id": "P-51",
+      "evidence": "my husband is an ultrasound technician"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "full term pregnancy",
+      "turn_id": "P-23",
+      "evidence": "she was a vaginal delivery, full term, no complications"
+    },
+    {
+      "id": "N_021",
+      "type": "DIAGNOSIS",
+      "text": "asthma",
+      "turn_id": "P-1",
+      "evidence": "wheezy... short of breath... cold weather trigger"
+    },
+    {
+      "id": "N_022",
+      "type": "DIAGNOSIS",
+      "text": "viral infection",
+      "turn_id": "P-15",
+      "evidence": "ended up being some sort of viral infection"
+    },
+    {
+      "id": "N_023",
+      "type": "TREATMENT",
+      "text": "Reactine",
+      "turn_id": "P-36",
+      "evidence": "Sometimes she takes like Reactine"
+    },
+    {
+      "id": "N_024",
+      "type": "TREATMENT",
+      "text": "over the counter medications",
+      "turn_id": "P-36",
+      "evidence": "over the counter stuff"
+    },
+    {
+      "id": "N_025",
+      "type": "PROCEDURE",
+      "text": "Physical exam",
+      "turn_id": "D-58",
+      "evidence": "we're just going to do a physical exam"
+    },
+    {
+      "id": "N_026",
+      "type": "LOCATION",
+      "text": "Chest",
+      "turn_id": "P-1",
+      "evidence": "wheezy"
+    },
+    {
+      "id": "N_027",
+      "type": "LOCATION",
+      "text": "backyard",
+      "turn_id": "P-41",
+      "evidence": "running around in the backyard"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "absent change in bowel habits",
+      "turn_id": "P-29"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "SYMPTOM",
+      "text": "absent urinary symptoms",
+      "turn_id": "P-30"
+    },
+    {
+      "id": "A2_N_003",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent alcohol use during pregnancy",
+      "turn_id": "P-24"
+    },
+    {
+      "id": "A2_N_004",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent sick contact exposure",
+      "turn_id": "P-10"
+    },
+    {
+      "id": "A2_N_005",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent pets in household",
+      "turn_id": "P-55"
+    },
+    {
+      "id": "A2_N_006",
+      "type": "MEDICAL_HISTORY",
+      "text": "absent wood burning stove",
+      "turn_id": "P-56"
+    },
+    {
+      "id": "A2_N_007",
+      "type": "MEDICAL_HISTORY",
+      "text": "changed air filters",
+      "turn_id": "P-57"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_021",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_022",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_021",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_022",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_003",
+      "target_id": "N_022",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_021",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_004",
+      "target_id": "N_022",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_023",
+      "target_id": "N_012",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_024",
+      "target_id": "N_012",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_026",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_001",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_002",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_004",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_001",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_002",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_004",
+      "type": "CAUSES"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 27,
+    "agent2_added": 7
+  },
+  "_usage": {
+    "prompt_tokens": 21975,
+    "completion_tokens": 15557
+  }
+}

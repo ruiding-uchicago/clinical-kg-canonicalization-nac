@@ -1,0 +1,38 @@
+{
+  "flat_thr_0.85": {
+    "rewrite_rate": 0.11259706643658327,
+    "accuracy": 0.7432950191570882,
+    "effective": 0.08369283865401209,
+    "wrong_rate": 0.2567049808429118
+  },
+  "type_conditional": {
+    "thresholds": {
+      "Chemical": 0.5,
+      "Disease": 0.5
+    },
+    "test_overall": {
+      "rewrite_rate": 0.7614322691975841,
+      "accuracy": 0.22039660056657223,
+      "effective": 0.16781708369283865,
+      "wrong_rate": 0.7796033994334277
+    },
+    "per_type_test": {
+      "Chemical": {
+        "thr": 0.5,
+        "rewrite_rate": 0.7258225324027916,
+        "accuracy": 0.11401098901098901,
+        "wrong_rate": 0.885989010989011,
+        "n_rewrites": 728,
+        "n_correct": 83
+      },
+      "Disease": {
+        "thr": 0.5,
+        "rewrite_rate": 0.7885931558935361,
+        "accuracy": 0.29508196721311475,
+        "wrong_rate": 0.7049180327868853,
+        "n_rewrites": 1037,
+        "n_correct": 306
+      }
+    }
+  }
+}

@@ -1,0 +1,291 @@
+{
+  "experiment": "R23_lexical_content_word_rule",
+  "rule": "zero token overlap -> allow; partial overlap AND target adds a content word -> block (polarity tokens excluded)",
+  "n_cases_weighted": 151,
+  "n_cases_unique": 103,
+  "n_wrong_weighted": 38,
+  "n_wrong_unique": 19,
+  "V1_literal": {
+    "weighted": {
+      "recall_on_wrong": 0.6316,
+      "precision": 0.3288,
+      "f1": 0.4324,
+      "false_block_rate": 0.4336,
+      "tp": 24,
+      "fp": 49,
+      "fn": 14,
+      "tn": 64,
+      "false_block_examples": [
+        "absent loss of taste -> absent loss of taste/smell",
+        "absent loss of smell -> absent loss of taste/smell",
+        "cholesterol -> high cholesterol",
+        "difficulty taking deep breaths -> difficulty deep breathing",
+        "sick contact -> sick contact exposure",
+        "moisturizing cream -> moisturizing creams",
+        "cholesterol -> high cholesterol",
+        "laborious breathing -> difficulty breathing",
+        "reduced sense of taste -> loss of taste",
+        "salt water gargling -> salt water gargle",
+        "absent sense of smell -> loss of smell",
+        "absent joint aches -> absent joint pain"
+      ],
+      "missed_examples": [
+        "absent cough -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [A]",
+        "absent nausea or vomiting -> absent vomiting [B]",
+        "persistent sore throat -> sore throat [B]"
+      ]
+    },
+    "unique": {
+      "recall_on_wrong": 0.7368,
+      "precision": 0.2642,
+      "f1": 0.3889,
+      "false_block_rate": 0.4643,
+      "tp": 14,
+      "fp": 39,
+      "fn": 5,
+      "tn": 45,
+      "false_block_examples": [
+        "absent loss of taste -> absent loss of taste/smell",
+        "absent loss of smell -> absent loss of taste/smell",
+        "cholesterol -> high cholesterol",
+        "difficulty taking deep breaths -> difficulty deep breathing",
+        "sick contact -> sick contact exposure",
+        "moisturizing cream -> moisturizing creams",
+        "laborious breathing -> difficulty breathing",
+        "reduced sense of taste -> loss of taste",
+        "salt water gargling -> salt water gargle",
+        "absent sense of smell -> loss of smell",
+        "absent joint aches -> absent joint pain",
+        "flu symptoms -> flu-like symptoms"
+      ],
+      "missed_examples": [
+        "absent cough -> absent nausea [A]",
+        "absent runny nose -> runny nose [P]",
+        "absent diarrhea -> absent nausea [A]",
+        "absent nausea or vomiting -> absent vomiting [B]",
+        "persistent sore throat -> sore throat [B]"
+      ]
+    },
+    "by_category_weighted": {
+      "W": {
+        "n": 19,
+        "caught": 13
+      },
+      "P": {
+        "n": 5,
+        "caught": 2
+      },
+      "D": {
+        "n": 3,
+        "caught": 3
+      },
+      "A": {
+        "n": 6,
+        "caught": 3
+      },
+      "B": {
+        "n": 5,
+        "caught": 3
+      }
+    }
+  },
+  "V2_lemmatized": {
+    "weighted": {
+      "recall_on_wrong": 0.6316,
+      "precision": 0.3478,
+      "f1": 0.4486,
+      "false_block_rate": 0.3982,
+      "tp": 24,
+      "fp": 45,
+      "fn": 14,
+      "tn": 68,
+      "false_block_examples": [
+        "absent loss of taste -> absent loss of taste/smell",
+        "absent loss of smell -> absent loss of taste/smell",
+        "cholesterol -> high cholesterol",
+        "sick contact -> sick contact exposure",
+        "cholesterol -> high cholesterol",
+        "laborious breathing -> difficulty breathing",
+        "reduced sense of taste -> loss of taste",
+        "salt water gargling -> salt water gargle",
+        "absent sense of smell -> loss of smell",
+        "absent joint aches -> absent joint pain",
+        "flu symptoms -> flu-like symptoms",
+        "missed anticonvulsant dose -> missed medication dose"
+      ],
+      "missed_examples": [
+        "absent cough -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [A]",
+        "absent nausea or vomiting -> absent vomiting [B]",
+        "persistent sore throat -> sore throat [B]"
+      ]
+    },
+    "unique": {
+      "recall_on_wrong": 0.7368,
+      "precision": 0.2917,
+      "f1": 0.4179,
+      "false_block_rate": 0.4048,
+      "tp": 14,
+      "fp": 34,
+      "fn": 5,
+      "tn": 50,
+      "false_block_examples": [
+        "absent loss of taste -> absent loss of taste/smell",
+        "absent loss of smell -> absent loss of taste/smell",
+        "cholesterol -> high cholesterol",
+        "sick contact -> sick contact exposure",
+        "laborious breathing -> difficulty breathing",
+        "reduced sense of taste -> loss of taste",
+        "salt water gargling -> salt water gargle",
+        "absent sense of smell -> loss of smell",
+        "absent joint aches -> absent joint pain",
+        "flu symptoms -> flu-like symptoms",
+        "missed anticonvulsant dose -> missed medication dose",
+        "lab tests -> laboratory tests"
+      ],
+      "missed_examples": [
+        "absent cough -> absent nausea [A]",
+        "absent runny nose -> runny nose [P]",
+        "absent diarrhea -> absent nausea [A]",
+        "absent nausea or vomiting -> absent vomiting [B]",
+        "persistent sore throat -> sore throat [B]"
+      ]
+    },
+    "by_category_weighted": {
+      "W": {
+        "n": 19,
+        "caught": 13
+      },
+      "P": {
+        "n": 5,
+        "caught": 2
+      },
+      "D": {
+        "n": 3,
+        "caught": 3
+      },
+      "A": {
+        "n": 6,
+        "caught": 3
+      },
+      "B": {
+        "n": 5,
+        "caught": 3
+      }
+    }
+  },
+  "V3_lemmatized_clinical_only": {
+    "weighted": {
+      "recall_on_wrong": 0.4474,
+      "precision": 0.2742,
+      "f1": 0.34,
+      "false_block_rate": 0.3982,
+      "tp": 17,
+      "fp": 45,
+      "fn": 21,
+      "tn": 68,
+      "false_block_examples": [
+        "absent loss of taste -> absent loss of taste/smell",
+        "absent loss of smell -> absent loss of taste/smell",
+        "cholesterol -> high cholesterol",
+        "sick contact -> sick contact exposure",
+        "cholesterol -> high cholesterol",
+        "laborious breathing -> difficulty breathing",
+        "reduced sense of taste -> loss of taste",
+        "salt water gargling -> salt water gargle",
+        "absent sense of smell -> loss of smell",
+        "absent joint aches -> absent joint pain",
+        "flu symptoms -> flu-like symptoms",
+        "missed anticonvulsant dose -> missed medication dose"
+      ],
+      "missed_examples": [
+        "absent cough -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent diarrhea -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "absent cough -> absent nausea [W]",
+        "absent runny nose -> runny nose [P]",
+        "left knee -> behind left knee [W]",
+        "back of knee -> behind left knee [D]",
+        "left knee -> behind left knee [W]",
+        "back of the knee -> behind left knee [D]",
+        "left knee -> behind left knee [W]"
+      ]
+    },
+    "unique": {
+      "recall_on_wrong": 0.5263,
+      "precision": 0.2273,
+      "f1": 0.3175,
+      "false_block_rate": 0.4048,
+      "tp": 10,
+      "fp": 34,
+      "fn": 9,
+      "tn": 50,
+      "false_block_examples": [
+        "absent loss of taste -> absent loss of taste/smell",
+        "absent loss of smell -> absent loss of taste/smell",
+        "cholesterol -> high cholesterol",
+        "sick contact -> sick contact exposure",
+        "laborious breathing -> difficulty breathing",
+        "reduced sense of taste -> loss of taste",
+        "salt water gargling -> salt water gargle",
+        "absent sense of smell -> loss of smell",
+        "absent joint aches -> absent joint pain",
+        "flu symptoms -> flu-like symptoms",
+        "missed anticonvulsant dose -> missed medication dose",
+        "lab tests -> laboratory tests"
+      ],
+      "missed_examples": [
+        "absent cough -> absent nausea [A]",
+        "absent runny nose -> runny nose [P]",
+        "absent diarrhea -> absent nausea [A]",
+        "left knee -> behind left knee [B]",
+        "back of knee -> behind left knee [D]",
+        "back of the knee -> behind left knee [D]",
+        "behind my knee -> behind left knee [D]",
+        "absent nausea or vomiting -> absent vomiting [B]",
+        "persistent sore throat -> sore throat [B]"
+      ]
+    },
+    "by_category_weighted": {
+      "W": {
+        "n": 19,
+        "caught": 10
+      },
+      "P": {
+        "n": 5,
+        "caught": 2
+      },
+      "D": {
+        "n": 3,
+        "caught": 0
+      },
+      "A": {
+        "n": 6,
+        "caught": 3
+      },
+      "B": {
+        "n": 5,
+        "caught": 2
+      }
+    }
+  }
+}

@@ -1,0 +1,188 @@
+{
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "embedders": {
+    "BGE-M3": [
+      {
+        "threshold": 0.5,
+        "n_rewrites": 1765,
+        "rewrite_rate": 0.7614,
+        "rewrite_accuracy": 0.2204,
+        "effective_correctness": 0.1678
+      },
+      {
+        "threshold": 0.6,
+        "n_rewrites": 1555,
+        "rewrite_rate": 0.6708,
+        "rewrite_accuracy": 0.2489,
+        "effective_correctness": 0.167
+      },
+      {
+        "threshold": 0.7,
+        "n_rewrites": 1013,
+        "rewrite_rate": 0.437,
+        "rewrite_accuracy": 0.3593,
+        "effective_correctness": 0.157
+      },
+      {
+        "threshold": 0.75,
+        "n_rewrites": 698,
+        "rewrite_rate": 0.3011,
+        "rewrite_accuracy": 0.4713,
+        "effective_correctness": 0.1419
+      },
+      {
+        "threshold": 0.8,
+        "n_rewrites": 446,
+        "rewrite_rate": 0.1924,
+        "rewrite_accuracy": 0.5964,
+        "effective_correctness": 0.1148
+      },
+      {
+        "threshold": 0.85,
+        "n_rewrites": 261,
+        "rewrite_rate": 0.1126,
+        "rewrite_accuracy": 0.7433,
+        "effective_correctness": 0.0837
+      },
+      {
+        "threshold": 0.9,
+        "n_rewrites": 119,
+        "rewrite_rate": 0.0513,
+        "rewrite_accuracy": 0.8739,
+        "effective_correctness": 0.0449
+      },
+      {
+        "threshold": 0.95,
+        "n_rewrites": 33,
+        "rewrite_rate": 0.0142,
+        "rewrite_accuracy": 0.9091,
+        "effective_correctness": 0.0129
+      }
+    ],
+    "SapBERT": [
+      {
+        "threshold": 0.5,
+        "n_rewrites": 1878,
+        "rewrite_rate": 0.8102,
+        "rewrite_accuracy": 0.2396,
+        "effective_correctness": 0.1941
+      },
+      {
+        "threshold": 0.6,
+        "n_rewrites": 1865,
+        "rewrite_rate": 0.8046,
+        "rewrite_accuracy": 0.2408,
+        "effective_correctness": 0.1937
+      },
+      {
+        "threshold": 0.7,
+        "n_rewrites": 1730,
+        "rewrite_rate": 0.7463,
+        "rewrite_accuracy": 0.259,
+        "effective_correctness": 0.1933
+      },
+      {
+        "threshold": 0.75,
+        "n_rewrites": 1352,
+        "rewrite_rate": 0.5833,
+        "rewrite_accuracy": 0.3203,
+        "effective_correctness": 0.1868
+      },
+      {
+        "threshold": 0.8,
+        "n_rewrites": 727,
+        "rewrite_rate": 0.3136,
+        "rewrite_accuracy": 0.5365,
+        "effective_correctness": 0.1682
+      },
+      {
+        "threshold": 0.85,
+        "n_rewrites": 502,
+        "rewrite_rate": 0.2166,
+        "rewrite_accuracy": 0.6833,
+        "effective_correctness": 0.148
+      },
+      {
+        "threshold": 0.9,
+        "n_rewrites": 307,
+        "rewrite_rate": 0.1324,
+        "rewrite_accuracy": 0.8176,
+        "effective_correctness": 0.1083
+      },
+      {
+        "threshold": 0.95,
+        "n_rewrites": 133,
+        "rewrite_rate": 0.0574,
+        "rewrite_accuracy": 0.8722,
+        "effective_correctness": 0.05
+      }
+    ],
+    "MedCPT": [
+      {
+        "threshold": 0.5,
+        "n_rewrites": 1784,
+        "rewrite_rate": 0.7696,
+        "rewrite_accuracy": 0.2797,
+        "effective_correctness": 0.2153
+      },
+      {
+        "threshold": 0.6,
+        "n_rewrites": 1784,
+        "rewrite_rate": 0.7696,
+        "rewrite_accuracy": 0.2797,
+        "effective_correctness": 0.2153
+      },
+      {
+        "threshold": 0.7,
+        "n_rewrites": 1731,
+        "rewrite_rate": 0.7468,
+        "rewrite_accuracy": 0.2865,
+        "effective_correctness": 0.214
+      },
+      {
+        "threshold": 0.75,
+        "n_rewrites": 1588,
+        "rewrite_rate": 0.6851,
+        "rewrite_accuracy": 0.3105,
+        "effective_correctness": 0.2127
+      },
+      {
+        "threshold": 0.8,
+        "n_rewrites": 1270,
+        "rewrite_rate": 0.5479,
+        "rewrite_accuracy": 0.3748,
+        "effective_correctness": 0.2053
+      },
+      {
+        "threshold": 0.85,
+        "n_rewrites": 805,
+        "rewrite_rate": 0.3473,
+        "rewrite_accuracy": 0.5155,
+        "effective_correctness": 0.179
+      },
+      {
+        "threshold": 0.9,
+        "n_rewrites": 454,
+        "rewrite_rate": 0.1959,
+        "rewrite_accuracy": 0.685,
+        "effective_correctness": 0.1342
+      },
+      {
+        "threshold": 0.95,
+        "n_rewrites": 200,
+        "rewrite_rate": 0.0863,
+        "rewrite_accuracy": 0.86,
+        "effective_correctness": 0.0742
+      }
+    ]
+  }
+}

@@ -1,0 +1,307 @@
+{
+  "method": "embedding_similarity",
+  "embedding_model": "BAAI/bge-m3",
+  "similarity_threshold": 0.85,
+  "total_raw_entities": 626,
+  "unique_before": 294,
+  "unique_after": 263,
+  "pass1_totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "pass2_totals": {
+    "nodes": 0,
+    "edges": 0
+  },
+  "merge_decisions": [
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent abdominal pain",
+        "absent back pain",
+        "absent chest pain",
+        "absent joint pain",
+        "absent leg pain",
+        "absent pain"
+      ],
+      "canonical_name": "absent pain",
+      "similarities": {
+        "absent back pain": 0.8883,
+        "absent chest pain": 0.918,
+        "absent joint pain": 0.8604,
+        "absent leg pain": 0.859,
+        "absent pain": 0.9059
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent appetite changes",
+        "absent decreased appetite"
+      ],
+      "canonical_name": "absent appetite changes",
+      "similarities": {
+        "absent decreased appetite": 0.8848
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent change in smell",
+        "absent change in taste",
+        "absent loss of smell"
+      ],
+      "canonical_name": "absent loss of smell",
+      "similarities": {
+        "absent change in taste": 0.9099,
+        "absent loss of smell": 0.8688
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent chills",
+        "absent chills/night sweats"
+      ],
+      "canonical_name": "absent chills",
+      "similarities": {
+        "absent chills/night sweats": 0.8505
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent constipation",
+        "absent diarrhea",
+        "absent nausea",
+        "absent vomiting"
+      ],
+      "canonical_name": "absent nausea",
+      "similarities": {
+        "absent diarrhea": 0.8661,
+        "absent nausea": 0.8594,
+        "absent vomiting": 0.8769
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent difficulty breathing",
+        "absent shortness of breath"
+      ],
+      "canonical_name": "absent shortness of breath",
+      "similarities": {
+        "absent shortness of breath": 0.8813
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent loss of taste",
+        "absent loss of taste/smell"
+      ],
+      "canonical_name": "absent loss of taste",
+      "similarities": {
+        "absent loss of taste/smell": 0.929
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent night sweats",
+        "absent sweating"
+      ],
+      "canonical_name": "absent sweating",
+      "similarities": {
+        "absent sweating": 0.9095
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "absent rash",
+        "absent skin rash"
+      ],
+      "canonical_name": "absent rash",
+      "similarities": {
+        "absent skin rash": 0.9605
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "chest discomfort",
+        "chest pain"
+      ],
+      "canonical_name": "chest pain",
+      "similarities": {
+        "chest pain": 0.8663
+      }
+    },
+    {
+      "entity_type": "SYMPTOM",
+      "cluster": [
+        "loss of smell",
+        "loss of taste"
+      ],
+      "canonical_name": "loss of smell",
+      "similarities": {
+        "loss of taste": 0.8722
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "allergies (absent)",
+        "drug allergies (absent)"
+      ],
+      "canonical_name": "allergies (absent)",
+      "similarities": {
+        "drug allergies (absent)": 0.8971
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "cannabis use",
+        "marijuana use"
+      ],
+      "canonical_name": "cannabis use",
+      "similarities": {
+        "marijuana use": 0.9117
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "cholesterol",
+        "high cholesterol"
+      ],
+      "canonical_name": "cholesterol",
+      "similarities": {
+        "high cholesterol": 0.8845
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "cold air trigger",
+        "cold weather trigger"
+      ],
+      "canonical_name": "cold air trigger",
+      "similarities": {
+        "cold weather trigger": 0.9209
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "family history lung cancer",
+        "family history of lung cancer"
+      ],
+      "canonical_name": "family history lung cancer",
+      "similarities": {
+        "family history of lung cancer": 0.9782
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "immunizations up to date",
+        "up to date with immunizations"
+      ],
+      "canonical_name": "immunizations up to date",
+      "similarities": {
+        "up to date with immunizations": 0.9518
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no allergies",
+        "no known allergies"
+      ],
+      "canonical_name": "no allergies",
+      "similarities": {
+        "no known allergies": 0.893
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "no family history heart conditions",
+        "no family history lung conditions"
+      ],
+      "canonical_name": "no family history lung conditions",
+      "similarities": {
+        "no family history lung conditions": 0.8765
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "sick contact",
+        "sick contact exposure"
+      ],
+      "canonical_name": "sick contact",
+      "similarities": {
+        "sick contact exposure": 0.9207
+      }
+    },
+    {
+      "entity_type": "MEDICAL_HISTORY",
+      "cluster": [
+        "work from home",
+        "working from home"
+      ],
+      "canonical_name": "work from home",
+      "similarities": {
+        "working from home": 0.9769
+      }
+    },
+    {
+      "entity_type": "TREATMENT",
+      "cluster": [
+        "rescue puffer",
+        "rescue puffers"
+      ],
+      "canonical_name": "rescue puffer",
+      "similarities": {
+        "rescue puffers": 0.9612
+      }
+    },
+    {
+      "entity_type": "DIAGNOSIS",
+      "cluster": [
+        "viral illness",
+        "viral infection"
+      ],
+      "canonical_name": "viral illness",
+      "similarities": {
+        "viral infection": 0.8526
+      }
+    },
+    {
+      "entity_type": "PROCEDURE",
+      "cluster": [
+        "heart auscultation",
+        "lung auscultation"
+      ],
+      "canonical_name": "lung auscultation",
+      "similarities": {
+        "lung auscultation": 0.8536
+      }
+    },
+    {
+      "entity_type": "LOCATION",
+      "cluster": [
+        "chest",
+        "right chest"
+      ],
+      "canonical_name": "chest",
+      "similarities": {
+        "right chest": 0.8844
+      }
+    }
+  ]
+}

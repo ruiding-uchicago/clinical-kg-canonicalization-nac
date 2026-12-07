@@ -1,0 +1,194 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-1",
+      "evidence": "pretty bad cough"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "hemoptysis",
+      "turn_id": "P-4",
+      "evidence": "spots of red kind of the the gunk"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "fever",
+      "turn_id": "P-5",
+      "evidence": "started getting fever"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "yellow sputum",
+      "turn_id": "P-6",
+      "evidence": "yellow custard"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "chills",
+      "turn_id": "P-9",
+      "evidence": "getting the chills"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-10",
+      "evidence": "feel a little winded"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "throat",
+      "turn_id": "P-15",
+      "evidence": "sore throat"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "runny nose",
+      "turn_id": "P-16",
+      "evidence": "runny nose"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "chest pain",
+      "turn_id": "P-17",
+      "evidence": "pain kinda on the right"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "weight loss",
+      "turn_id": "P-22",
+      "evidence": "weight loss"
+    },
+    {
+      "id": "N_011",
+      "type": "LOCATION",
+      "text": "right chest",
+      "turn_id": "P-17",
+      "evidence": "kinda on the right"
+    },
+    {
+      "id": "N_012",
+      "type": "MEDICAL_HISTORY",
+      "text": "cholesterol",
+      "turn_id": "P-25",
+      "evidence": "pill for a cholesterol"
+    },
+    {
+      "id": "N_013",
+      "type": "TREATMENT",
+      "text": "Tylenol",
+      "turn_id": "P-14",
+      "evidence": "Tylenol at home"
+    },
+    {
+      "id": "N_014",
+      "type": "TREATMENT",
+      "text": "Lipitor",
+      "turn_id": "P-26",
+      "evidence": "Lipitor"
+    },
+    {
+      "id": "N_015",
+      "type": "MEDICAL_HISTORY",
+      "text": "wisdom teeth removal",
+      "turn_id": "P-28",
+      "evidence": "wisdom teeth out"
+    },
+    {
+      "id": "N_016",
+      "type": "MEDICAL_HISTORY",
+      "text": "no allergies",
+      "turn_id": "P-29",
+      "evidence": "No"
+    },
+    {
+      "id": "N_017",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-35",
+      "evidence": "drink alcohol"
+    },
+    {
+      "id": "N_018",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking",
+      "turn_id": "P-36",
+      "evidence": "Yeah"
+    },
+    {
+      "id": "N_019",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking history",
+      "turn_id": "P-38",
+      "evidence": "picked it up when I was 15"
+    },
+    {
+      "id": "N_020",
+      "type": "MEDICAL_HISTORY",
+      "text": "cannabis use",
+      "turn_id": "P-40",
+      "evidence": "Smoke the odd joint"
+    },
+    {
+      "id": "N_021",
+      "type": "MEDICAL_HISTORY",
+      "text": "family history lung cancer",
+      "turn_id": "P-42",
+      "evidence": "grandpa died of lung cancer"
+    },
+    {
+      "id": "N_022",
+      "type": "MEDICAL_HISTORY",
+      "text": "chemical plant work",
+      "turn_id": "P-33",
+      "evidence": "consultant for the chemical plant"
+    },
+    {
+      "id": "N_023",
+      "type": "MEDICAL_HISTORY",
+      "text": "travel to Sarnia",
+      "turn_id": "P-23",
+      "evidence": "Went to Sarnia"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_009",
+      "target_id": "N_011",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_013",
+      "target_id": "N_003",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_014",
+      "target_id": "N_012",
+      "type": "TAKEN_FOR"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 23,
+    "agent2_added": 0
+  },
+  "_usage": {
+    "prompt_tokens": 19901,
+    "completion_tokens": 10495
+  }
+}

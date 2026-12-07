@@ -1,0 +1,40 @@
+{
+  "n_questions_aligned": 837,
+  "per_avg_pair_spearman": {
+    "gpt-claude": 0.8985339248942864,
+    "gpt-gemini": 0.9173840466736073,
+    "gpt-grok": 0.9198484678627795,
+    "claude-gemini": 0.8736770847159798,
+    "claude-grok": 0.8667838966836903,
+    "gemini-grok": 0.9050228326761911
+  },
+  "per_avg_pair_qkappa": {
+    "gpt-claude": 0.8151324954217471,
+    "gpt-gemini": 0.8231936222694967,
+    "gpt-grok": 0.861283692524517,
+    "claude-gemini": 0.7552250177486104,
+    "claude-grok": 0.7893550118874146,
+    "gemini-grok": 0.8236836005956083
+  },
+  "per_dim_mean_spearman": {
+    "correctness": 0.7923888302984379,
+    "completeness": 0.7858439617802802,
+    "faithfulness": 0.7549663541828977,
+    "relevance": 0.6180568286307556
+  },
+  "per_dim_mean_qkappa": {
+    "correctness": 0.8278505317872499,
+    "completeness": 0.8270292805248974,
+    "faithfulness": 0.7941986835598062,
+    "relevance": 0.6595769891139308
+  },
+  "icc_3k": 0.8856444802413935,
+  "per_question_std": {
+    "mean": 0.33620600203355727,
+    "median": 0.3145764348029479,
+    "max": 0.9682458365518543,
+    "p95": 0.7071067811865476
+  },
+  "frac_all4_agree_rounded": 0.3130227001194743,
+  "frac_3of4_agree_rounded": 0.9115890083632019
+}

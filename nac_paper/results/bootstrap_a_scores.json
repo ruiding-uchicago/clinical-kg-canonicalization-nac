@@ -1,0 +1,146 @@
+{
+  "n_boot": 1000,
+  "seed": 42,
+  "conditions": [
+    {
+      "condition": "team1 orig",
+      "f1": 0.6809,
+      "matched": 169,
+      "student_total": 263,
+      "baseline_total": 221,
+      "f1_ci_low": 0.6537343148298536,
+      "f1_ci_high": 0.7370137756341303,
+      "composite": 0.8281
+    },
+    {
+      "condition": "team2 orig",
+      "f1": 0.5371,
+      "matched": 165,
+      "student_total": 368,
+      "baseline_total": 221,
+      "f1_ci_low": 0.517746734357545,
+      "f1_ci_high": 0.6014050091631032,
+      "composite": 0.8843
+    },
+    {
+      "condition": "team3 orig",
+      "f1": 0.5603,
+      "matched": 154,
+      "student_total": 310,
+      "baseline_total": 221,
+      "f1_ci_low": 0.5372416602068032,
+      "f1_ci_high": 0.6247918045129937,
+      "composite": 0.8729
+    },
+    {
+      "condition": "team4 orig",
+      "f1": 0.4726,
+      "matched": 115,
+      "student_total": 235,
+      "baseline_total": 221,
+      "f1_ci_low": 0.4561647883162382,
+      "f1_ci_high": 0.5473566159076174,
+      "composite": 0.7961
+    },
+    {
+      "condition": "team5_v3 orig",
+      "f1": 0.5164,
+      "matched": 124,
+      "student_total": 246,
+      "baseline_total": 221,
+      "f1_ci_low": 0.4863495424638887,
+      "f1_ci_high": 0.5756641479895845,
+      "composite": 0.816
+    },
+    {
+      "condition": "team6 orig",
+      "f1": 0.7543,
+      "matched": 201,
+      "student_total": 304,
+      "baseline_total": 221,
+      "f1_ci_low": 0.7263368544717794,
+      "f1_ci_high": 0.8022051483987949,
+      "composite": 0.9356
+    },
+    {
+      "condition": "LCGT",
+      "f1": 0.3609,
+      "matched": 108,
+      "student_total": 355,
+      "baseline_total": 221,
+      "f1_ci_low": 0.3311847480708125,
+      "f1_ci_high": 0.41536790819171726,
+      "composite": 0.8402
+    },
+    {
+      "condition": "medspaCy",
+      "f1": 0.2287,
+      "matched": 118,
+      "student_total": 766,
+      "baseline_total": 221,
+      "f1_ci_low": 0.2076150224298373,
+      "f1_ci_high": 0.27017109974217846,
+      "composite": 0.8072
+    },
+    {
+      "condition": "NAC+pol team1",
+      "f1": 0.6981,
+      "matched": 172,
+      "student_total": 261,
+      "baseline_total": 221,
+      "f1_ci_low": 0.6730858349209619,
+      "f1_ci_high": 0.7544131310003097,
+      "composite": 0.8324
+    },
+    {
+      "condition": "NAC+pol team2",
+      "f1": 0.572,
+      "matched": 174,
+      "student_total": 365,
+      "baseline_total": 221,
+      "f1_ci_low": 0.5504365149729329,
+      "f1_ci_high": 0.6365555086534402,
+      "composite": 0.893
+    },
+    {
+      "condition": "NAC+pol team3",
+      "f1": 0.5879,
+      "matched": 160,
+      "student_total": 307,
+      "baseline_total": 221,
+      "f1_ci_low": 0.5610026971283516,
+      "f1_ci_high": 0.6502704266731955,
+      "composite": 0.8798
+    },
+    {
+      "condition": "NAC+pol team4",
+      "f1": 0.5029,
+      "matched": 119,
+      "student_total": 232,
+      "baseline_total": 221,
+      "f1_ci_low": 0.48055049585104237,
+      "f1_ci_high": 0.5692165393443184,
+      "composite": 0.8037
+    },
+    {
+      "condition": "NAC+pol team5",
+      "f1": 0.539,
+      "matched": 128,
+      "student_total": 245,
+      "baseline_total": 221,
+      "f1_ci_low": 0.5015645131603167,
+      "f1_ci_high": 0.5967567567567568,
+      "composite": 0.8217
+    },
+    {
+      "condition": "NAC+pol team6",
+      "f1": 0.733,
+      "matched": 204,
+      "student_total": 323,
+      "baseline_total": 221,
+      "f1_ci_low": 0.7102297645152065,
+      "f1_ci_high": 0.7883014662348066,
+      "composite": 0.9302
+    }
+  ]
+}

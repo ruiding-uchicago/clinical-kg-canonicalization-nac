@@ -1,0 +1,466 @@
+{
+  "nodes": [
+    {
+      "id": "N_001",
+      "type": "SYMPTOM",
+      "text": "shortness of breath",
+      "turn_id": "P-1",
+      "evidence": "feeling just a bit short of breath"
+    },
+    {
+      "id": "N_002",
+      "type": "SYMPTOM",
+      "text": "cough",
+      "turn_id": "P-1",
+      "evidence": "I normally have a cough"
+    },
+    {
+      "id": "N_003",
+      "type": "SYMPTOM",
+      "text": "phlegm",
+      "turn_id": "P-6",
+      "evidence": "bringing up ... phlem... yellow in color"
+    },
+    {
+      "id": "N_004",
+      "type": "SYMPTOM",
+      "text": "chest discomfort",
+      "turn_id": "P-13",
+      "evidence": "I feel some discomfort"
+    },
+    {
+      "id": "N_005",
+      "type": "SYMPTOM",
+      "text": "chills",
+      "turn_id": "P-29",
+      "evidence": "feeling a bit chilly"
+    },
+    {
+      "id": "N_006",
+      "type": "SYMPTOM",
+      "text": "fatigue",
+      "turn_id": "P-32",
+      "evidence": "Fatigue"
+    },
+    {
+      "id": "N_007",
+      "type": "SYMPTOM",
+      "text": "absent palpitations",
+      "turn_id": "P-14",
+      "evidence": "Uh no... feeling like your heart's racing"
+    },
+    {
+      "id": "N_008",
+      "type": "SYMPTOM",
+      "text": "absent hemoptysis",
+      "turn_id": "P-7",
+      "evidence": "No notice any blood"
+    },
+    {
+      "id": "N_009",
+      "type": "SYMPTOM",
+      "text": "absent headache",
+      "turn_id": "P-19",
+      "evidence": "No"
+    },
+    {
+      "id": "N_010",
+      "type": "SYMPTOM",
+      "text": "absent nausea",
+      "turn_id": "P-21",
+      "evidence": "Uh, no... nausea or vomiting"
+    },
+    {
+      "id": "N_011",
+      "type": "SYMPTOM",
+      "text": "absent appetite changes",
+      "turn_id": "P-22",
+      "evidence": "Eating about the same"
+    },
+    {
+      "id": "N_012",
+      "type": "SYMPTOM",
+      "text": "absent runny nose",
+      "turn_id": "P-24",
+      "evidence": "Uh, no... Runny nose or stuffy nose"
+    },
+    {
+      "id": "N_013",
+      "type": "SYMPTOM",
+      "text": "absent sore throat",
+      "turn_id": "P-25",
+      "evidence": "No... sore throat"
+    },
+    {
+      "id": "N_014",
+      "type": "SYMPTOM",
+      "text": "absent vision changes",
+      "turn_id": "P-26",
+      "evidence": "No... changes in your vision"
+    },
+    {
+      "id": "N_015",
+      "type": "SYMPTOM",
+      "text": "absent hearing changes",
+      "turn_id": "P-26",
+      "evidence": "No... changes in your vision or hearing"
+    },
+    {
+      "id": "N_016",
+      "type": "SYMPTOM",
+      "text": "absent change in smell",
+      "turn_id": "P-27",
+      "evidence": "No... changes in your smell or taste"
+    },
+    {
+      "id": "N_017",
+      "type": "SYMPTOM",
+      "text": "absent change in taste",
+      "turn_id": "P-27",
+      "evidence": "No... changes in your smell or taste"
+    },
+    {
+      "id": "N_018",
+      "type": "SYMPTOM",
+      "text": "absent weight loss",
+      "turn_id": "P-28",
+      "evidence": "No... weight loss"
+    },
+    {
+      "id": "N_019",
+      "type": "SYMPTOM",
+      "text": "absent confusion",
+      "turn_id": "P-18",
+      "evidence": "No... Confusion"
+    },
+    {
+      "id": "N_020",
+      "type": "SYMPTOM",
+      "text": "absent dizziness",
+      "turn_id": "P-16",
+      "evidence": "Uhm, No... dizziness"
+    },
+    {
+      "id": "N_021",
+      "type": "SYMPTOM",
+      "text": "absent constipation",
+      "turn_id": "P-20",
+      "evidence": "No... Changes in your bowel movements"
+    },
+    {
+      "id": "N_022",
+      "type": "SYMPTOM",
+      "text": "absent fever",
+      "turn_id": "P-30",
+      "evidence": "don't know if I have a fever"
+    },
+    {
+      "id": "N_023",
+      "type": "SYMPTOM",
+      "text": "absent leg pain",
+      "turn_id": "P-15",
+      "evidence": "No calves hurt after you walk"
+    },
+    {
+      "id": "N_024",
+      "type": "SYMPTOM",
+      "text": "absent numbness",
+      "turn_id": "P-17",
+      "evidence": "No... Numbness or tingling"
+    },
+    {
+      "id": "N_025",
+      "type": "MEDICAL_HISTORY",
+      "text": "COPD",
+      "turn_id": "P-1",
+      "evidence": "I do have a COPD diagnosis"
+    },
+    {
+      "id": "N_026",
+      "type": "MEDICAL_HISTORY",
+      "text": "high cholesterol",
+      "turn_id": "P-33",
+      "evidence": "I have a like high cholesterol"
+    },
+    {
+      "id": "N_027",
+      "type": "MEDICAL_HISTORY",
+      "text": "diuretic",
+      "turn_id": "P-35",
+      "evidence": "I was on like a diuretic"
+    },
+    {
+      "id": "N_028",
+      "type": "MEDICAL_HISTORY",
+      "text": "atorvastatin",
+      "turn_id": "P-38",
+      "evidence": "Just a Torva Staten"
+    },
+    {
+      "id": "N_029",
+      "type": "MEDICAL_HISTORY",
+      "text": "shingles vaccine",
+      "turn_id": "P-41",
+      "evidence": "I got them... shingles vaccine"
+    },
+    {
+      "id": "N_030",
+      "type": "MEDICAL_HISTORY",
+      "text": "pneumococcal vaccine",
+      "turn_id": "P-41",
+      "evidence": "got the pneumococcal vaccine"
+    },
+    {
+      "id": "N_031",
+      "type": "MEDICAL_HISTORY",
+      "text": "family history of lung cancer",
+      "turn_id": "P-43",
+      "evidence": "My father had lung cancer"
+    },
+    {
+      "id": "N_032",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking",
+      "turn_id": "P-43",
+      "evidence": "I also smoke"
+    },
+    {
+      "id": "N_033",
+      "type": "MEDICAL_HISTORY",
+      "text": "smoking history",
+      "turn_id": "P-44",
+      "evidence": "half a pack a day"
+    },
+    {
+      "id": "N_034",
+      "type": "MEDICAL_HISTORY",
+      "text": "alcohol use",
+      "turn_id": "P-46",
+      "evidence": "Um just probably maybe like a couple times a month"
+    },
+    {
+      "id": "N_035",
+      "type": "MEDICAL_HISTORY",
+      "text": "Coronavirus vaccine",
+      "turn_id": "P-40",
+      "evidence": "I even got the coronavirus vaccine"
+    },
+    {
+      "id": "N_036",
+      "type": "TREATMENT",
+      "text": "Ventolin",
+      "turn_id": "P-11",
+      "evidence": "Ventilin"
+    },
+    {
+      "id": "N_037",
+      "type": "TREATMENT",
+      "text": "Spiriva",
+      "turn_id": "P-11",
+      "evidence": "It's called spiriva"
+    },
+    {
+      "id": "N_038",
+      "type": "TREATMENT",
+      "text": "bronchodilator puffer",
+      "turn_id": "D-52",
+      "evidence": "your bronchodilators"
+    },
+    {
+      "id": "N_039",
+      "type": "TREATMENT",
+      "text": "oxygen",
+      "turn_id": "D-52",
+      "evidence": "give you some extra oxygen"
+    },
+    {
+      "id": "N_040",
+      "type": "TREATMENT",
+      "text": "steroids",
+      "turn_id": "D-52",
+      "evidence": "give you some steroids"
+    },
+    {
+      "id": "N_041",
+      "type": "TREATMENT",
+      "text": "antibiotics",
+      "turn_id": "D-52",
+      "evidence": "some antibiotics"
+    },
+    {
+      "id": "N_042",
+      "type": "DIAGNOSIS",
+      "text": "COPD exacerbation",
+      "turn_id": "D-52",
+      "evidence": "sounds like you have a COPD exacerbation"
+    },
+    {
+      "id": "N_043",
+      "type": "PROCEDURE",
+      "text": "CBC",
+      "turn_id": "D-52",
+      "evidence": "basic blood work like CBC"
+    },
+    {
+      "id": "N_044",
+      "type": "PROCEDURE",
+      "text": "electrolytes",
+      "turn_id": "D-52",
+      "evidence": "electrolytes"
+    },
+    {
+      "id": "N_045",
+      "type": "PROCEDURE",
+      "text": "kidney function test",
+      "turn_id": "D-52",
+      "evidence": "your kidney function"
+    },
+    {
+      "id": "N_046",
+      "type": "PROCEDURE",
+      "text": "ABG",
+      "turn_id": "D-52",
+      "evidence": "ABG’s"
+    },
+    {
+      "id": "N_047",
+      "type": "PROCEDURE",
+      "text": "chest X-ray",
+      "turn_id": "D-52",
+      "evidence": "chest X Ray"
+    },
+    {
+      "id": "N_048",
+      "type": "PROCEDURE",
+      "text": "pulse oximetry",
+      "turn_id": "D-52",
+      "evidence": "take your oxygen saturation"
+    },
+    {
+      "id": "N_049",
+      "type": "PROCEDURE",
+      "text": "covid test",
+      "turn_id": "D-52",
+      "evidence": "covid swab"
+    },
+    {
+      "id": "N_050",
+      "type": "LOCATION",
+      "text": "chest",
+      "turn_id": "P-1",
+      "evidence": "short of breath... over the last few days"
+    },
+    {
+      "id": "N_051",
+      "type": "LOCATION",
+      "text": "lungs",
+      "turn_id": "P-6",
+      "evidence": "clear to white material... yellow in color"
+    },
+    {
+      "id": "N_052",
+      "type": "LOCATION",
+      "text": "nose",
+      "turn_id": "P-24",
+      "evidence": "Runny nose or stuffy nose"
+    },
+    {
+      "id": "N_053",
+      "type": "LOCATION",
+      "text": "throat",
+      "turn_id": "P-25",
+      "evidence": "sore throat"
+    },
+    {
+      "id": "A2_N_001",
+      "type": "SYMPTOM",
+      "text": "yellow phlegm",
+      "turn_id": "P-6"
+    },
+    {
+      "id": "A2_N_002",
+      "type": "SYMPTOM",
+      "text": "increased use of Ventolin",
+      "turn_id": "P-12"
+    }
+  ],
+  "edges": [
+    {
+      "source_id": "N_001",
+      "target_id": "N_042",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_002",
+      "target_id": "N_042",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "A2_N_002",
+      "target_id": "N_042",
+      "type": "INDICATES"
+    },
+    {
+      "source_id": "N_036",
+      "target_id": "N_042",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_037",
+      "target_id": "N_042",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_038",
+      "target_id": "N_042",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_039",
+      "target_id": "N_042",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_040",
+      "target_id": "N_042",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_041",
+      "target_id": "N_042",
+      "type": "TAKEN_FOR"
+    },
+    {
+      "source_id": "N_047",
+      "target_id": "N_050",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_001",
+      "target_id": "N_050",
+      "type": "LOCATED_AT"
+    },
+    {
+      "source_id": "N_025",
+      "target_id": "N_042",
+      "type": "CAUSES"
+    },
+    {
+      "source_id": "N_032",
+      "target_id": "N_025",
+      "type": "CAUSES"
+    }
+  ],
+  "_meta": {
+    "pipeline": "v9_node_three_agent",
+    "agent1": "z-ai/glm-4.7-flash",
+    "agent2": "deepseek/deepseek-r1-distill-qwen-32b",
+    "agent3": "qwen/qwen3-14b",
+    "agent1_nodes": 53,
+    "agent2_added": 2
+  },
+  "_usage": {
+    "prompt_tokens": 22373,
+    "completion_tokens": 10824
+  }
+}

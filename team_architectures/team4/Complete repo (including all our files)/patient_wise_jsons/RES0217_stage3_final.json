@@ -1,0 +1,265 @@
+{
+  "nodes": [
+    {
+      "id": "N_000",
+      "text": "Erythema",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "the back of my knee was starting to just feel a bit sore, um not the joint itself, but just kind of the skin, the whole area back there. Um and I found this tick"
+    },
+    {
+      "id": "N_001",
+      "text": "Tenderness",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "it's still kind of red and tender there."
+    },
+    {
+      "id": "N_002",
+      "text": "Pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-1",
+      "evidence": "the back of my knee was starting to just feel a bit sore"
+    },
+    {
+      "id": "N_003",
+      "text": "Left Knee",
+      "type": "LOCATION",
+      "turn_id": "P-1",
+      "evidence": "behind my left uh knee"
+    },
+    {
+      "id": "N_004",
+      "text": "Joint",
+      "type": "LOCATION",
+      "turn_id": "P-1",
+      "evidence": "kind of in like the joint behind where it bends"
+    },
+    {
+      "id": "N_005",
+      "text": "Back of the Knee",
+      "type": "LOCATION",
+      "turn_id": "P-1",
+      "evidence": "the back of my knee"
+    },
+    {
+      "id": "N_006",
+      "text": "Absent Joint Pain",
+      "type": "SYMPTOM",
+      "turn_id": "P-7",
+      "evidence": "Do you have any joint pain?"
+    },
+    {
+      "id": "N_007",
+      "text": "Absent Fever",
+      "type": "SYMPTOM",
+      "turn_id": "P-8",
+      "evidence": "Have you been feeling ill or have been feverish in the last little while?"
+    },
+    {
+      "id": "N_008",
+      "text": "Absent Feeling Ill",
+      "type": "SYMPTOM",
+      "turn_id": "P-8",
+      "evidence": "Have you been feeling ill or have been feverish in the last little while?"
+    },
+    {
+      "id": "N_009",
+      "text": "Absent Headaches",
+      "type": "SYMPTOM",
+      "turn_id": "P-19",
+      "evidence": "Do you have any headaches?"
+    },
+    {
+      "id": "N_010",
+      "text": "Absent Larger Circle Rash",
+      "type": "SYMPTOM",
+      "turn_id": "P-6",
+      "evidence": "I don't see that like larger circle rash."
+    },
+    {
+      "id": "N_011",
+      "text": "Past Tick Bite",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-3",
+      "evidence": "I actually had that kind of target rash thing that they talk about. And, uh at that time I remember I had to take antibiotics for a bit."
+    },
+    {
+      "id": "N_012",
+      "text": "Statin",
+      "type": "TREATMENT",
+      "turn_id": "P-15",
+      "evidence": "I take a uh statin"
+    },
+    {
+      "id": "N_013",
+      "text": "Antibiotics",
+      "type": "TREATMENT",
+      "turn_id": "D-6",
+      "evidence": "we're likely going to have to put you on antibiotics"
+    },
+    {
+      "id": "N_014",
+      "text": "High Cholesterol",
+      "type": "DIAGNOSIS",
+      "turn_id": "P-14",
+      "evidence": "I've been seeing the family physician for my cholesterol"
+    },
+    {
+      "id": "N_015",
+      "text": "Laboratory Tests",
+      "type": "PROCEDURE",
+      "turn_id": "D-18",
+      "evidence": "send some blood work just to see if there's any titres or any serology"
+    },
+    {
+      "id": "N_016",
+      "text": "No Drug Allergies",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-16",
+      "evidence": "no drug allergies"
+    },
+    {
+      "id": "N_017",
+      "text": "Hiking Exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-12",
+      "evidence": "hiking on Friday"
+    },
+    {
+      "id": "N_018",
+      "text": "Gardening Exposure",
+      "type": "MEDICAL_HISTORY",
+      "turn_id": "P-12",
+      "evidence": "Saturday I was out in my garden"
+    }
+  ],
+  "edges": [
+    {
+      "id": "E_000",
+      "source_id": "N_012",
+      "target_id": "N_014",
+      "type": "TAKEN_FOR",
+      "evidence": "statin for high cholesterol"
+    },
+    {
+      "id": "E_001",
+      "source_id": "N_011",
+      "target_id": "N_000",
+      "type": "CAUSES",
+      "evidence": "past tick bite causes erythema"
+    },
+    {
+      "id": "E_002",
+      "source_id": "N_011",
+      "target_id": "N_001",
+      "type": "CAUSES",
+      "evidence": "past tick bite causes tenderness"
+    },
+    {
+      "id": "E_003",
+      "source_id": "N_011",
+      "target_id": "N_002",
+      "type": "CAUSES",
+      "evidence": "past tick bite causes pain"
+    },
+    {
+      "id": "E_004",
+      "source_id": "N_013",
+      "target_id": "N_011",
+      "type": "TAKEN_FOR",
+      "evidence": "antibiotics for past tick bite"
+    },
+    {
+      "id": "E_005",
+      "source_id": "N_017",
+      "target_id": "N_011",
+      "type": "CAUSES",
+      "evidence": "hiking could cause tick bite"
+    },
+    {
+      "id": "E_006",
+      "source_id": "N_018",
+      "target_id": "N_011",
+      "type": "CAUSES",
+      "evidence": "gardening could cause tick bite"
+    },
+    {
+      "id": "E_007",
+      "source_id": "N_000",
+      "target_id": "N_003",
+      "type": "LOCATED_AT",
+      "evidence": "erythema at the back of the left knee"
+    },
+    {
+      "id": "E_008",
+      "source_id": "N_000",
+      "target_id": "N_004",
+      "type": "LOCATED_AT",
+      "evidence": "erythema in the joint area"
+    },
+    {
+      "id": "E_009",
+      "source_id": "N_000",
+      "target_id": "N_005",
+      "type": "LOCATED_AT",
+      "evidence": "erythema on the back of the knee"
+    },
+    {
+      "id": "E_010",
+      "source_id": "N_001",
+      "target_id": "N_005",
+      "type": "LOCATED_AT",
+      "evidence": "tenderness at the back of the knee"
+    },
+    {
+      "id": "E_011",
+      "source_id": "N_002",
+      "target_id": "N_005",
+      "type": "LOCATED_AT",
+      "evidence": "pain at the back of the knee"
+    },
+    {
+      "id": "E_012",
+      "source_id": "N_006",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "absence of joint pain suggests no joint involvement"
+    },
+    {
+      "id": "E_013",
+      "source_id": "N_007",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "absence of fever suggests no systemic involvement"
+    },
+    {
+      "id": "E_014",
+      "source_id": "N_008",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "absence of feeling ill suggests no systemic symptoms"
+    },
+    {
+      "id": "E_015",
+      "source_id": "N_010",
+      "target_id": "N_004",
+      "type": "INDICATES",
+      "evidence": "absence of larger rash suggests no Lyme disease rash"
+    }
+  ],
+  "_usage": {
+    "stage1": {
+      "prompt_tokens": 8540,
+      "completion_tokens": 5294
+    },
+    "stage2": {
+      "prompt_tokens": 3335,
+      "completion_tokens": 2804
+    },
+    "stage3": {
+      "prompt_tokens": 2776,
+      "completion_tokens": 2535
+    }
+  }
+}

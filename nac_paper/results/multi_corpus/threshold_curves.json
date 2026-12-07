@@ -1,0 +1,201 @@
+{
+  "thresholds": [
+    0.5,
+    0.6,
+    0.7,
+    0.75,
+    0.8,
+    0.85,
+    0.9,
+    0.95
+  ],
+  "corpora": {
+    "BC5CDR": {
+      "kb_size": 1316,
+      "n_mentions": 2318,
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.7614322691975841,
+          "rewrite_accuracy": 0.22039660056657223,
+          "wrong_concept_rate": 0.7796033994334277,
+          "effective_correctness": 0.16781708369283865
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.6708369283865401,
+          "rewrite_accuracy": 0.24887459807073956,
+          "wrong_concept_rate": 0.7511254019292605,
+          "effective_correctness": 0.16695427092320966
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.4365832614322692,
+          "rewrite_accuracy": 0.35968379446640314,
+          "wrong_concept_rate": 0.6403162055335969,
+          "effective_correctness": 0.15703192407247626
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.3011216566005177,
+          "rewrite_accuracy": 0.4713467048710602,
+          "wrong_concept_rate": 0.5286532951289398,
+          "effective_correctness": 0.14193270060396893
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.19240724762726488,
+          "rewrite_accuracy": 0.5964125560538116,
+          "wrong_concept_rate": 0.4035874439461884,
+          "effective_correctness": 0.11475409836065574
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.11259706643658327,
+          "rewrite_accuracy": 0.7432950191570882,
+          "wrong_concept_rate": 0.2567049808429118,
+          "effective_correctness": 0.08369283865401209
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.05133735979292493,
+          "rewrite_accuracy": 0.8739495798319328,
+          "wrong_concept_rate": 0.12605042016806722,
+          "effective_correctness": 0.04486626402070751
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.014236410698878344,
+          "rewrite_accuracy": 0.9090909090909091,
+          "wrong_concept_rate": 0.09090909090909094,
+          "effective_correctness": 0.012942191544434857
+        }
+      ]
+    },
+    "NCBI-Disease": {
+      "kb_size": 907,
+      "n_mentions": 466,
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.7639484978540773,
+          "rewrite_accuracy": 0.2696629213483146,
+          "wrong_concept_rate": 0.7303370786516854,
+          "effective_correctness": 0.20600858369098712
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.648068669527897,
+          "rewrite_accuracy": 0.304635761589404,
+          "wrong_concept_rate": 0.695364238410596,
+          "effective_correctness": 0.19742489270386265
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.4313304721030043,
+          "rewrite_accuracy": 0.38308457711442784,
+          "wrong_concept_rate": 0.6169154228855722,
+          "effective_correctness": 0.16523605150214593
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.3111587982832618,
+          "rewrite_accuracy": 0.47586206896551725,
+          "wrong_concept_rate": 0.5241379310344827,
+          "effective_correctness": 0.148068669527897
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.18669527896995708,
+          "rewrite_accuracy": 0.6206896551724138,
+          "wrong_concept_rate": 0.3793103448275862,
+          "effective_correctness": 0.11587982832618025
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.0944206008583691,
+          "rewrite_accuracy": 0.6363636363636364,
+          "wrong_concept_rate": 0.36363636363636365,
+          "effective_correctness": 0.060085836909871244
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.045064377682403435,
+          "rewrite_accuracy": 0.7142857142857143,
+          "wrong_concept_rate": 0.2857142857142857,
+          "effective_correctness": 0.032188841201716736
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.023605150214592276,
+          "rewrite_accuracy": 0.9090909090909091,
+          "wrong_concept_rate": 0.09090909090909094,
+          "effective_correctness": 0.02145922746781116
+        }
+      ]
+    },
+    "MedMentions-ST21pv": {
+      "kb_size": 25419,
+      "n_mentions": 1500,
+      "summary": [
+        {
+          "threshold": 0.5,
+          "rewrite_rate": 0.5773333333333334,
+          "rewrite_accuracy": 0.37759815242494227,
+          "wrong_concept_rate": 0.6224018475750577,
+          "effective_correctness": 0.218
+        },
+        {
+          "threshold": 0.6,
+          "rewrite_rate": 0.5446666666666666,
+          "rewrite_accuracy": 0.3953488372093023,
+          "wrong_concept_rate": 0.6046511627906976,
+          "effective_correctness": 0.21533333333333332
+        },
+        {
+          "threshold": 0.7,
+          "rewrite_rate": 0.4166666666666667,
+          "rewrite_accuracy": 0.4688,
+          "wrong_concept_rate": 0.5312,
+          "effective_correctness": 0.19533333333333333
+        },
+        {
+          "threshold": 0.75,
+          "rewrite_rate": 0.32466666666666666,
+          "rewrite_accuracy": 0.5051334702258727,
+          "wrong_concept_rate": 0.49486652977412726,
+          "effective_correctness": 0.164
+        },
+        {
+          "threshold": 0.8,
+          "rewrite_rate": 0.216,
+          "rewrite_accuracy": 0.5709876543209876,
+          "wrong_concept_rate": 0.42901234567901236,
+          "effective_correctness": 0.12333333333333334
+        },
+        {
+          "threshold": 0.85,
+          "rewrite_rate": 0.12933333333333333,
+          "rewrite_accuracy": 0.6443298969072165,
+          "wrong_concept_rate": 0.35567010309278346,
+          "effective_correctness": 0.08333333333333333
+        },
+        {
+          "threshold": 0.9,
+          "rewrite_rate": 0.06,
+          "rewrite_accuracy": 0.7444444444444445,
+          "wrong_concept_rate": 0.25555555555555554,
+          "effective_correctness": 0.04466666666666667
+        },
+        {
+          "threshold": 0.95,
+          "rewrite_rate": 0.013333333333333334,
+          "rewrite_accuracy": 0.8,
+          "wrong_concept_rate": 0.19999999999999996,
+          "effective_correctness": 0.010666666666666666
+        }
+      ]
+    }
+  },
+  "bc5cdr_rows_for_lr": []
+}

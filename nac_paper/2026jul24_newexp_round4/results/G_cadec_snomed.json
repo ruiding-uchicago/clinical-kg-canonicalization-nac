@@ -1,0 +1,223 @@
+{
+  "experiment": "G_cadec_lay_language_snomed",
+  "embedder": "BGE-M3 (== paper path)",
+  "kb": {
+    "snomed_concepts": 372524,
+    "surface_forms": 988224
+  },
+  "cadec": {
+    "total_mentions": 8664,
+    "unique_surface_gold_pairs": 3774,
+    "closed_set_gold_in_kb": 3321,
+    "closed_set_coverage": 0.88,
+    "conceptless_unique": 371
+  },
+  "sweep_closed_set": [
+    {
+      "threshold": 0.5,
+      "n_rewrites": 2928,
+      "rewrite_rate": 0.8817,
+      "wrong_rate": 0.6335,
+      "effective_correctness": 0.3231
+    },
+    {
+      "threshold": 0.6,
+      "n_rewrites": 2928,
+      "rewrite_rate": 0.8817,
+      "wrong_rate": 0.6335,
+      "effective_correctness": 0.3231
+    },
+    {
+      "threshold": 0.7,
+      "n_rewrites": 2838,
+      "rewrite_rate": 0.8546,
+      "wrong_rate": 0.6247,
+      "effective_correctness": 0.3207
+    },
+    {
+      "threshold": 0.75,
+      "n_rewrites": 2566,
+      "rewrite_rate": 0.7727,
+      "wrong_rate": 0.6009,
+      "effective_correctness": 0.3083
+    },
+    {
+      "threshold": 0.8,
+      "n_rewrites": 1970,
+      "rewrite_rate": 0.5932,
+      "wrong_rate": 0.5558,
+      "effective_correctness": 0.2635
+    },
+    {
+      "threshold": 0.85,
+      "n_rewrites": 1112,
+      "rewrite_rate": 0.3348,
+      "wrong_rate": 0.4811,
+      "effective_correctness": 0.1737
+    },
+    {
+      "threshold": 0.9,
+      "n_rewrites": 464,
+      "rewrite_rate": 0.1397,
+      "wrong_rate": 0.3879,
+      "effective_correctness": 0.0855
+    },
+    {
+      "threshold": 0.95,
+      "n_rewrites": 77,
+      "rewrite_rate": 0.0232,
+      "wrong_rate": 0.2857,
+      "effective_correctness": 0.0166
+    }
+  ],
+  "forced_linking_conceptless": [
+    {
+      "threshold": 0.5,
+      "n_forced_links": 371,
+      "forced_link_rate": 1.0
+    },
+    {
+      "threshold": 0.6,
+      "n_forced_links": 369,
+      "forced_link_rate": 0.9946
+    },
+    {
+      "threshold": 0.7,
+      "n_forced_links": 315,
+      "forced_link_rate": 0.8491
+    },
+    {
+      "threshold": 0.75,
+      "n_forced_links": 239,
+      "forced_link_rate": 0.6442
+    },
+    {
+      "threshold": 0.8,
+      "n_forced_links": 150,
+      "forced_link_rate": 0.4043
+    },
+    {
+      "threshold": 0.85,
+      "n_forced_links": 72,
+      "forced_link_rate": 0.1941
+    },
+    {
+      "threshold": 0.9,
+      "n_forced_links": 37,
+      "forced_link_rate": 0.0997
+    },
+    {
+      "threshold": 0.95,
+      "n_forced_links": 11,
+      "forced_link_rate": 0.0296
+    }
+  ],
+  "examples_wrong_at_085": [
+    {
+      "surface": "week",
+      "gold": "13791008",
+      "best_code": "258705008",
+      "best_label": "week",
+      "best_score": 1.0000001192092896
+    },
+    {
+      "surface": "ms",
+      "gold": "24700007",
+      "best_code": "258697002",
+      "best_label": "ms",
+      "best_score": 0.9999997019767761
+    },
+    {
+      "surface": "blood clots in urine",
+      "gold": "34436003",
+      "best_code": "37771000087101",
+      "best_label": "Blood clots in urine",
+      "best_score": 0.9953422546386719
+    },
+    {
+      "surface": "back pain",
+      "gold": "76948002",
+      "best_code": "161891005",
+      "best_label": "Back pain",
+      "best_score": 0.9909412264823914
+    },
+    {
+      "surface": "unexplained cough",
+      "gold": "49727002",
+      "best_code": "315246003",
+      "best_label": "Unexplained cough",
+      "best_score": 0.9907824993133545
+    },
+    {
+      "surface": "pain in left foot",
+      "gold": "47933007",
+      "best_code": "316751000119107",
+      "best_label": "Pain in left foot",
+      "best_score": 0.988804817199707
+    },
+    {
+      "surface": "general weakness",
+      "gold": "162076009",
+      "best_code": "13791008",
+      "best_label": "General weakness",
+      "best_score": 0.9875029921531677
+    },
+    {
+      "surface": "pain in both legs",
+      "gold": "10601006",
+      "best_code": "15634511000119108",
+      "best_label": "Pain in both legs",
+      "best_score": 0.9873244166374207
+    },
+    {
+      "surface": "change in personality",
+      "gold": "102943000",
+      "best_code": "192073007",
+      "best_label": "Change in personality",
+      "best_score": 0.9872243404388428
+    },
+    {
+      "surface": "hot flashes",
+      "gold": "238810007",
+      "best_code": "198436008",
+      "best_label": "Hot flashes",
+      "best_score": 0.9865673184394836
+    },
+    {
+      "surface": "blurred vision",
+      "gold": "246636008",
+      "best_code": "111516008",
+      "best_label": "Blurred vision",
+      "best_score": 0.9865273237228394
+    },
+    {
+      "surface": "memory lapses",
+      "gold": "386807006",
+      "best_code": "225038006",
+      "best_label": "Memory lapses",
+      "best_score": 0.9860211610794067
+    },
+    {
+      "surface": "skin condition",
+      "gold": "95320005",
+      "best_code": "422000003",
+      "best_label": "Skin condition",
+      "best_score": 0.9852492213249207
+    },
+    {
+      "surface": "blurry vision",
+      "gold": "246636008",
+      "best_code": "111516008",
+      "best_label": "Blurry vision",
+      "best_score": 0.984009861946106
+    },
+    {
+      "surface": "congestion",
+      "gold": "418092006",
+      "best_code": "85804007",
+      "best_label": "Congestion",
+      "best_score": 0.9830701947212219
+    }
+  ],
+  "runtime_sec": 1074.7
+}
